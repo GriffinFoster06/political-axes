@@ -7,6 +7,10 @@
    "1": "Yes, but only if they arrive within less than a week"
   }
  },
+ "auto_registration": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should citizens be signed up to vote automatically when they get a driver's license or use other government services?"
+ },
  "congress_term_limits": {
   "why": "Ambiguity pass: '12 years or less' and 'about 18 to 24' left 13 to 17 years and more than 24 with no option.",
   "options": {

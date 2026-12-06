@@ -18,6 +18,10 @@
    "3": "The president should be able to fire any agency leader, including at the Federal Reserve"
   }
  },
+ "prosecute_opponents": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should a president help decide whether the Justice Department investigates specific people?"
+ },
  "checks_vs_action": {
   "why": "'Checks' and 'act quickly' had no examples.",
   "scope": "The federal government in general, whichever party is in charge. Checks include Congress approving laws and spending, courts reviewing actions, and the Senate confirming appointments."

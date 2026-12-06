@@ -709,9 +709,10 @@
    ]
   },
   {
-   "t": "Most legal immigrants should get Medicaid after 5 years, as today.",
+   "t": "Green card holders should get Medicaid after 5 years, as today.",
    "yes": [
-    "Today's 5-year wait"
+    "Today's 5-year wait for green card holders",
+    "No Medicaid for refugees and asylees until they get green cards"
    ],
    "no": [
     "Covering people without legal status",

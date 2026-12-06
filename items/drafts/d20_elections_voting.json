@@ -87,7 +87,7 @@
     "VOTING"
    ],
    "format": "position",
-   "stem": "Should eligible citizens be registered to vote automatically when they deal with government agencies, like getting a driver's license?",
+   "stem": "Should citizens be signed up to vote automatically when they get a driver's license or use other government services?",
    "scope": "Only people the agency confirms are eligible citizens.",
    "options": [
     "Yes, unless they choose to opt out",

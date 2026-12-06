@@ -196,12 +196,13 @@ T["short_term_rentals"] = [
 ]
 
 C["mortgage_deduction"] = {
-    "why": "Ambiguity pass: option 0 bundled what to do with the savings, and 'smaller mortgages' had no threshold.",
+    "why": "Ambiguity pass: option 0 bundled what to do with the savings, and 'smaller mortgages' had no threshold. Overhaul: plainer wording; the meaning is unchanged.",
     "context": "Today the deduction covers interest on up to $750,000 of mortgage debt.",
     "options": {
         "0": "No; end it",
         "1": "Keep it, but only for mortgages smaller than today's $750,000 limit",
     },
+    "scope": "Today this tax break mostly helps higher-income homeowners who list their deductions.",
 }
 T["mortgage_deduction"] = [
     S("End the mortgage interest deduction.",

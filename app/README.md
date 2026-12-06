@@ -141,16 +141,32 @@ the same tokens (`app/src/style.css`).
 Netlify runs `scripts/build_app.py`, publishes `app/dist`, and deploys two
 functions:
 
-- `/api/submit` saves each finished quiz to Netlify Blobs (on by default:
-  `submitUrl: "auto"` in `app/src/config.js`).
-- `/api/export?key=…` downloads all responses as JSON lines. Set an
-  `EXPORT_KEY` environment variable in Netlify first (Site configuration →
-  Environment variables); add `&what=feedback` for results-page feedback.
-  Then: `python3 scripts/pilot_responses.py responses.jsonl`.
+- `/api/submit` saves a finished quiz to Netlify Blobs, but only when the
+  person ticked the consent box on the "Before you start" screen (unticked by
+  default) and didn't say they're under 18. It checks the shape and size of
+  what it receives and allows 20 saves per visitor per hour, counted by a
+  salted hash of the IP address that is never stored. Optional: set a
+  `RATE_SALT` environment variable to any random string.
+- `/api/export` downloads saved responses as JSON lines. Set an `EXPORT_KEY`
+  environment variable in Netlify first (Site configuration → Environment
+  variables), then send it in a header:
 
-Opened as a local file, the app keeps answers on the device.
-Set `experiments: false` in `config.js` to turn off the built-in experiments
-(random hiding of background lines, the "Torn" option for half of people).
+  ```
+  curl -H "Authorization: Bearer YOUR_KEY" https://YOUR-SITE.netlify.app/api/export > responses.jsonl
+  curl -H "Authorization: Bearer YOUR_KEY" "https://YOUR-SITE.netlify.app/api/export?what=feedback" > feedback.jsonl
+  ```
+
+  More than 500 responses come back in pages: when the reply has an
+  `x-next-cursor` header, repeat the request with `&cursor=THAT_VALUE`
+  (`?cursor=` if it's the only parameter). Then:
+  `python3 scripts/pilot_responses.py responses.jsonl`.
+
+Opened as a local file, the app keeps answers on the device and doesn't show
+the consent box. See `docs/privacy-notice.md` for exactly what is stored.
+
+The built-in experiments (random hiding of background lines, a "Torn" option
+for half of people, top-tax question order) are off (`experiments: false` in
+`config.js`), so everyone sees the same quiz. Turn them on only for a pilot.
 
 ## Data it records
 

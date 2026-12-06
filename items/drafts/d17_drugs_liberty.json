@@ -164,7 +164,7 @@
    "format": "position",
    "stem": "Should doctors be allowed to prescribe medicine that a dying adult can choose to take to end their life?",
    "scope": "Think of an adult who is mentally capable and expected to die within 6 months. Other situations come next.",
-   "context": "About a dozen states and Washington, DC allow this.",
+   "context": "13 states and Washington, DC allow this.",
    "options": [
     "Yes, with one doctor's approval and a waiting period of about two weeks or less",
     "Yes, with stricter safeguards: two doctors' approval and a longer wait",
@@ -174,11 +174,10 @@
    "followup": "aid_in_dying_cases",
    "facts": [
     {
-     "claim": "Medical aid in dying authorized in about 12-13 jurisdictions including DC; New York and Illinois enacted laws in 2025-26",
-     "source": "Death with Dignity National Center; news reports (Dec 2025)",
-     "checked": "2026-10-12",
-     "verify": true,
-     "note": "Count changes often; recount before release and adjust 'about a dozen'."
+     "claim": "Medical aid in dying is authorized in 13 states and DC, including Delaware (2025), Illinois (2025) and New York (2026)",
+     "source": "Compassion & Choices (2026); CNN fact sheet",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

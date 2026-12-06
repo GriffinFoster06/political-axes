@@ -84,7 +84,7 @@
    "format": "position",
    "stem": "Should the Ten Commandments be displayed in public school classrooms?",
    "scope": "Public K-12 classrooms.",
-   "context": "Several states have recently passed laws requiring this; courts are divided on them.",
+   "context": "Several states, including Louisiana, Texas and Arkansas, have passed laws requiring this. In 2026 a federal appeals court let the Texas and Louisiana laws take effect.",
    "options": [
     "No",
     "Only as part of a display on the history of law, alongside other documents",
@@ -93,10 +93,10 @@
    "high_pole": "every classroom",
    "facts": [
     {
-     "claim": "Louisiana (2024), Arkansas and Texas (2025) passed classroom display laws; federal courts have blocked some",
-     "source": "State statutes; Roake v. Brumley (5th Cir.)",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Louisiana, Texas and Arkansas passed classroom display laws; the en banc Fifth Circuit let Louisiana's law take effect (Feb. 2026) and upheld Texas's 9-8 (Apr. 2026)",
+     "source": "Roake v. Brumley (5th Cir. 2026); Nathan v. Alamo Heights ISD (5th Cir. 2026)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

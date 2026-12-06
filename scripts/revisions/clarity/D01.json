@@ -95,6 +95,10 @@
   "why": "'The gap' and the ways to reduce it were abstract.",
   "scope": "Today the top 10% of earners take home nearly half of all income. Reducing the gap would mean things like higher taxes on top earners and more aid for low earners."
  },
+ "deficit_approach": {
+  "why": "Overhaul: context updated to the fiscal 2026 deficit (CBO, Nov 2026).",
+  "context": "In fiscal year 2026 the federal government spent about $2 trillion more than it collected."
+ },
  "poverty_cause": {
   "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight.",
   "options": {

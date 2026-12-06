@@ -185,7 +185,7 @@
    "format": "position",
    "stem": "What should the minimum age be to buy a gun?",
    "scope": "Purchases from any seller.",
-   "context": "Under federal law, licensed dealers can sell handguns only to people 21 and older, and rifles and shotguns to people 18 and older.",
+   "context": "Under federal law, licensed dealers can sell handguns only to people 21 and older, and rifles and shotguns to people 18 and older. In 2025 a federal appeals court covering Texas, Louisiana and Mississippi struck down the handgun limit; other courts have upheld it.",
    "options": [
     "21 for any gun",
     "21 for handguns and semi-automatic rifles; 18 for hunting rifles and shotguns",
@@ -195,11 +195,10 @@
    "high_pole": "18",
    "facts": [
     {
-     "claim": "18 U.S.C. 922(b)(1): dealers may not sell handguns to under-21 or long guns to under-18",
-     "source": "18 U.S.C. sec. 922(b)(1)",
-     "checked": "2026-10-12",
-     "verify": true,
-     "note": "A 2025 Fifth Circuit ruling (Reese v. ATF) held the dealer handgun age limit unconstitutional in that circuit; confirm status and add 'in most of the country' if it stands."
+     "claim": "18 U.S.C. 922(b)(1) bars dealer handgun sales under 21; the Fifth Circuit held this unconstitutional for 18-to-20-year-olds (Jan. 2025) and DOJ did not seek review; the Fourth Circuit upheld it",
+     "source": "Reese v. ATF, 127 F.4th 583 (5th Cir. 2025); McCoy v. ATF (4th Cir. 2025)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

@@ -54,6 +54,10 @@ T["mail_ballot_deadline"] = [
       yes=["Election Day receipt deadlines"], no=["Counting ballots that arrive later"]),
 ]
 
+C["auto_registration"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should citizens be signed up to vote automatically when they get a driver's license or use other government services?",
+}
 T["auto_registration"] = [
     S("Register eligible citizens automatically at agencies like the DMV, unless they opt out.",
       yes=["Automatic voter registration"], no=["Requiring people to sign up themselves"]),

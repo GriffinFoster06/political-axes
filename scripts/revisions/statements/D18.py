@@ -108,6 +108,10 @@ T["library_book_decisions"] = [
       yes=["Pulling books on a single objection pending review"], no=["Keeping books available during review"]),
 ]
 
+C["library_explicit"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should high school libraries have novels with explicit sex scenes?",
+}
 T["library_explicit"] = [
     S("High school libraries should carry literary novels with explicit sex, freely available.",
       yes=["Open access to these books"], no=["Permission slips or removal"]),

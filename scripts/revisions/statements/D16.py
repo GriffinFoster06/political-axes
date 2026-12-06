@@ -86,6 +86,10 @@ T["red_flag"] = [
 ]
 T["red_flag_cases"] = existing("D16", "red_flag_cases")
 
+C["gun_purchase_age"] = {
+    "why": "Overhaul: the context didn't mention that a federal appeals court struck down the handgun age limit in 2025.",
+    "context": "Under federal law, licensed dealers can sell handguns only to people 21 and older, and rifles and shotguns to people 18 and older. In 2025 a federal appeals court covering Texas, Louisiana and Mississippi struck down the handgun limit; other courts have upheld it.",
+}
 T["gun_purchase_age"] = [
     S("21 to buy any gun.", yes=["Raising the minimum age for rifles and shotguns to 21"], no=["Gun purchases at 18"]),
     S("21 for handguns and semi-automatic rifles; 18 for hunting rifles and shotguns.",

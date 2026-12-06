@@ -334,7 +334,10 @@
       '<div class="options"><div class="opt"><span class="oval"></span><span class="otext">Somewhat bigger</span></div><div class="opt is-on"><span class="oval"></span><span class="otext">About the same as now</span></div><div class="opt"><span class="oval"></span><span class="otext">Somewhat smaller</span></div></div>' +
       '<div class="say"><p class="say-h">What you\'d be saying</p>' + statementHtml(statementFor(B.items.federal_size, { c: 2 })) + '</div></div></div></div>' +
       '<p class="scope keys-hint">On a keyboard, number keys pick an answer and ← goes back.</p>' +
+      (submitUrl() ? '<label class="consent"><input type="checkbox" id="consent"' + (S.consent ? " checked" : "") + '> <span>Save my answers anonymously to help improve the quiz (18 or older only). They\'re stored under a random code, with no name, email or IP address. Leave this unticked and they stay on this device.</span></label>' : "") +
       '<div class="nav"><button class="link" id="bk">← Back</button><button class="btn big" id="go">Begin</button></div>');
+    var cb = document.getElementById("consent");
+    if (cb) cb.addEventListener("change", function () { S.consent = cb.checked; save(); });
     bind("#bk", function () { S.phase = "home"; save(); render(); });
     bind("#go", function () {
       if (!S.queue.length || S.queueMode !== S.mode) { buildQueue(); S.queueMode = S.mode; }
@@ -430,7 +433,7 @@
     a.d = dir;
     var rich = richFactory(it);
     var html = '<article class="q q-' + it.format + '">' + topicLine(e, it, isRep) + '<div class="q-box">';
-    html += '<h2 class="stem">' + rich(it.stem) + "</h2>";
+    html += '<h1 class="stem">' + rich(it.stem) + "</h1>";
     if (it.scope) html += '<p class="scope">' + rich(it.scope) + "</p>";
     if (it.context) {
       if (a.cx == null) a.cx = (S.exp && S.exp.context && !isRep) ? hash(S.rid + "|cx|" + it.id) % 2 : 1;
@@ -577,8 +580,8 @@
       codes.map(function (code) { return "<span>" + esc(it.options[code]) + "</span>"; }).join("") + "<span>Not sure</span></div>" +
       '<div class="cases">' + it.cases.map(function (c) {
         return '<div class="case" data-case="' + esc(c.id) + '"><div class="case-text">' + rich(c.text) + '</div><div class="case-opts" role="radiogroup" aria-label="' + esc(c.text) + '">' +
-          codes.map(function (code, p) { return '<button type="button" class="chip" role="radio" data-code="' + code + '" data-pos="' + p + '" aria-label="' + esc(it.options[code]) + '"><span class="oval" aria-hidden="true"></span><span class="chip-l">' + esc(it.options[code]) + "</span></button>"; }).join("") +
-          '<button type="button" class="chip esc" data-esc="2" aria-label="Not sure"><span class="oval" aria-hidden="true"></span><span class="chip-l">Not sure</span></button></div></div>';
+          codes.map(function (code, p) { return '<button type="button" class="chip" role="radio" aria-checked="false" data-code="' + code + '" data-pos="' + p + '" aria-label="' + esc(it.options[code]) + '"><span class="oval" aria-hidden="true"></span><span class="chip-l">' + esc(it.options[code]) + "</span></button>"; }).join("") +
+          '<button type="button" class="chip esc" role="radio" aria-checked="false" data-esc="2" aria-label="Not sure"><span class="oval" aria-hidden="true"></span><span class="chip-l">Not sure</span></button></div></div>';
       }).join("") + "</div></div>";
   }
   function wireCases(it) {
@@ -633,7 +636,7 @@
     var rec = S.qc[q.id] || (S.qc[q.id] = {});
     var fake = { id: q.id, format: q.format, options: q.options, sides: q.sides, stem: q.stem, scope: q.scope, domain: e.d };
     var dir = displayDir(fake, false);
-    show('<article class="q q-' + q.format + '"><p class="contest"><span>' + esc(domain(e.d).name.replace(/\s*\(.*\)$/, "")) + '</span></p><div class="q-box"><h2 class="stem">' + esc(q.stem) + '</h2><p class="scope">' + esc(q.scope) + "</p>" +
+    show('<article class="q q-' + q.format + '"><p class="contest"><span>' + esc(domain(e.d).name.replace(/\s*\(.*\)$/, "")) + '</span></p><div class="q-box"><h1 class="stem">' + esc(q.stem) + '</h1><p class="scope">' + esc(q.scope) + "</p>" +
       (q.format === "tradeoff" ? tradeoffHtml(fake, dir, esc) : optionsHtml(fake, dir, esc)) + "</div></article>" + navHtml(rec.c != null, false));
     function leave() { rec.ms = (rec.ms || 0) + spend(); }
     screen.querySelectorAll(".opt[data-code]").forEach(function (b) {
@@ -660,7 +663,7 @@
     var preview = "";
     var done = topicsInQueue().filter(function (d) { return S.queue.slice(S.pos).every(function (e) { return e.d !== d || e.k !== "item"; }); }).length;
     show("<h1>" + pct + "% done</h1>" +
-      '<p class="lede">' + done + " of " + topicsInQueue().length + " topics finished, about " + minutesLeft() + " minutes to go. Your answers are saved if you want to stop here.</p>" + preview +
+      '<p class="lede">' + done + " of " + topicsInQueue().length + " topics finished, about " + minutesLeft() + " minutes to go. Your progress is kept on this device if you want to stop here.</p>" + preview +
       '<div class="nav"><span></span><button class="btn big" id="go">Keep going</button></div>');
     bind("#go", function () { spend(); S.phase = "quiz"; save(); render(); });
   }
@@ -760,7 +763,7 @@
   }
   function renderHonesty() {
     var q = B.quality.self_report;
-    show('<article class="q"><p class="contest"><span>Last question</span></p><div class="q-box"><h2 class="stem">' + esc(q.stem) + '</h2><p class="scope">' + esc(q.scope) + '</p><div class="options" role="radiogroup">' +
+    show('<article class="q"><p class="contest"><span>Last question</span></p><div class="q-box"><h1 class="stem">' + esc(q.stem) + '</h1><p class="scope">' + esc(q.scope) + '</p><div class="options" role="radiogroup">' +
       q.options.map(function (o, k) { return '<button type="button" class="opt" role="radio" data-k="' + k + '" aria-checked="' + (S.honesty === k) + '"><span class="oval" aria-hidden="true"></span><span class="otext">' + esc(o) + "</span></button>"; }).join("") +
       '</div></div></article><div class="nav"><span></span><button class="btn big" id="go"' + (S.honesty == null ? " disabled" : "") + ">See my results</button></div>");
     screen.querySelectorAll("[data-k]").forEach(function (b) {
@@ -796,6 +799,7 @@
   function submit() {
     if (S.minor) { S.submitted = "minor"; save(); return Promise.resolve(); }
     if (!submitUrl()) { S.submitted = "local"; save(); return Promise.resolve(); }
+    if (!S.consent) { S.submitted = "declined"; save(); return Promise.resolve(); }
     S.submitted = "sending";
     return post(JSON.stringify(payload()))
       .then(function () { S.submitted = "sent"; save(); })
@@ -813,7 +817,7 @@
   }
   var fbTimer = null;
   function sendFeedback() {
-    if (!submitUrl() || S.minor) return;
+    if (!submitUrl() || S.minor || !S.consent) return;
     clearTimeout(fbTimer);
     fbTimer = setTimeout(function () {
       post(JSON.stringify({ v: S.v, rid: S.rid, feedback: true, result_fit: S.resultFit, result_fit_text: S.resultFitText || null })).catch(function () {});
@@ -1219,7 +1223,7 @@
         var lead = Math.abs(ty - q.cy - 3.5) > 1 ? '<line x1="' + q.cx + '" y1="' + q.cy + '" x2="' + (right ? x0 + w : x0).toFixed(1) + '" y2="' + (ty - 3).toFixed(1) + '"/>' : "";
         label = lead + '<text x="' + x0.toFixed(1) + '" y="' + ty.toFixed(1) + '">' + esc(q.p.short) + "</text>";
       }
-      return '<g class="pdot' + (q.on ? "" : " off") + (q.lab ? " lab" : "") + '" data-pid="' + q.p.id + '" tabindex="' + (q.on ? 0 : -1) + '" role="button" aria-label="' + esc(q.p.name) + '"><title>' + esc(q.p.name + " (" + q.p.era + ")") + '</title><circle class="hit" cx="' + q.cx + '" cy="' + q.cy + '" r="9"/><circle cx="' + q.cx + '" cy="' + q.cy + '" r="' + (q.lab ? 3.6 : 3) + '"/>' + label + "</g>";
+      return '<g class="pdot' + (q.on ? "" : " off") + (q.lab ? " lab" : "") + '" data-pid="' + q.p.id + '" tabindex="' + (q.on ? 0 : -1) + '" role="button" aria-label="' + esc((q.lab ? q.p.short + ": " : "") + q.p.name + " (" + q.p.era + ")") + '">' + (q.lab ? "" : "<title>" + esc(q.p.name + " (" + q.p.era + ")") + "</title>") + '<circle class="hit" cx="' + q.cx + '" cy="' + q.cy + '" r="9"/><circle cx="' + q.cx + '" cy="' + q.cy + '" r="' + (q.lab ? 3.6 : 3) + '"/>' + label + "</g>";
     }).join("");
     var odot = o.other ? '<g class="odot"><circle cx="' + X(o.other.x) + '" cy="' + Y(o.other.y) + '" r="7.5"/><text x="' + X(o.other.x) + '" y="' + (Y(o.other.y) + 20) + '" text-anchor="middle">' + esc(o.otherLabel || "Them") + "</text></g>" : "";
     var udot = o.user ? '<g class="udot"><circle class="ring" cx="' + X(o.user.x) + '" cy="' + Y(o.user.y) + '" r="13"/><circle cx="' + X(o.user.x) + '" cy="' + Y(o.user.y) + '" r="8"/><text x="' + X(o.user.x) + '" y="' + (Y(o.user.y) - 17) + '" text-anchor="middle">' + esc(o.userLabel || "You") + "</text></g>" : "";
@@ -1609,24 +1613,25 @@
     var prevRec = previousResult(), prev = prevRec ? decodeScores(prevRec.c) : null;
     ctx = { sc: sc, own: true, they: false, other: compare && compare.scores, otherLabel: compare && compare.label, prev: compare ? null : prev, prevRec: prevRec, kicker: "Your results" };
     var status = {
-      sent: "Your answers were saved anonymously.",
+      sent: "Your answers were saved anonymously under code " + S.code + ". To have them deleted, give this code to the person who shared the quiz with you.",
       sending: "Saving your answers…",
       failed: "Your answers couldn't be saved. They're still on this device.",
       local: "Your answers stay on this device.",
+      declined: "Your answers stay on this device. You can still save them anonymously (18 or older only).",
       minor: "Because you're under 18, your answers weren't saved.",
     }[S.submitted] || "";
     var html = reportHeadHtml(ctx) + tabsHtml(ctx) + '<div id="panel" class="panel" role="tabpanel"></div>';
     html += '<section class="results-block share"><div class="share-grid"><div class="share-col"><h2>Share your results</h2>' +
-      (link ? '<p class="scope">Scores only, never your answers.</p><div class="copyrow"><input type="text" id="sharelink" readonly value="' + esc(link) + '"><button class="btn ghost" id="copylink">Copy link</button></div>'
-        : '<p class="scope">Paste this code into the quiz site. It holds your scores only.</p><div class="copyrow"><input type="text" id="sharelink" readonly value="' + esc(code) + '"><button class="btn ghost" id="copylink">Copy code</button></div>') +
+      (link ? '<p class="scope">Scores only, never your answers.</p><div class="copyrow"><input type="text" id="sharelink" readonly aria-label="Link to your results" value="' + esc(link) + '"><button class="btn ghost" id="copylink">Copy link</button></div>'
+        : '<p class="scope">Paste this code into the quiz site. It holds your scores only.</p><div class="copyrow"><input type="text" id="sharelink" readonly aria-label="Your results code" value="' + esc(code) + '"><button class="btn ghost" id="copylink">Copy code</button></div>') +
       '</div><div class="share-col"><h2>Compare with a friend</h2><label for="cmpin" class="scope">Their scores show as magenta dots.</label><div class="copyrow"><input type="text" id="cmpin" placeholder="Their link or code" value=""><button class="btn ghost" id="cmpgo">Compare</button></div></div></div>' +
       (compare ? '<p class="scope">Comparing with ' + esc(compare.label) + ". " + (function () { var m = matchOne(sc, scoresToPos(compare.scores)); return m ? "You two are a " + m.match + "% match." : ""; })() + ' <button class="link" id="cmpclear">Stop comparing</button></p>' : "") +
       '<p class="scope" id="cmpmsg"></p></section>';
-    if (status) html += '<p class="notice' + (S.submitted === "failed" ? " warn" : "") + '">' + esc(status) + (S.submitted === "failed" ? ' <button class="link" id="retry">Try again</button>' : "") + "</p>";
+    if (status) html += '<p class="notice' + (S.submitted === "failed" ? " warn" : "") + '">' + esc(status) + (S.submitted === "failed" ? ' <button class="link" id="retry">Try again</button>' : "") + (S.submitted === "declined" ? ' <button class="link" id="optin">Save anonymously</button>' : "") + "</p>";
     var fit = B.about.items.filter(function (q) { return q.id === "result_fit"; })[0];
     if (fit) {
       html += '<section class="results-block feedback"><h2>' + esc(fit.stem) + '</h2><div class="fit-row" role="radiogroup">' + fit.options.map(function (o, k) {
-        return '<button type="button" class="chip" role="radio" data-fit="' + k + '" aria-pressed="' + (S.resultFit === k) + '"><span class="oval" aria-hidden="true"></span>' + esc(o) + "</button>";
+        return '<button type="button" class="chip" role="radio" data-fit="' + k + '" aria-checked="' + (S.resultFit === k) + '"><span class="oval" aria-hidden="true"></span>' + esc(o) + "</button>";
       }).join("") + '</div><label for="fittext" class="scope">' + esc(fit.free_text) + '</label><textarea id="fittext" maxlength="800">' + esc(S.resultFitText || "") + "</textarea></section>";
     }
     html += '<p class="scope">Scores are early estimates. <button type="button" class="link" id="method">How scoring works</button></p>' +
@@ -1636,7 +1641,7 @@
     screen.querySelectorAll("[data-fit]").forEach(function (b) {
       b.addEventListener("click", function () {
         S.resultFit = +b.getAttribute("data-fit");
-        screen.querySelectorAll("[data-fit]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        screen.querySelectorAll("[data-fit]").forEach(function (x) { x.setAttribute("aria-checked", String(x === b)); });
         save(); if (S.submitted === "sent" || S.submitted === "failed") sendFeedback();
       });
     });
@@ -1645,6 +1650,7 @@
     bind("#method", openAbout);
     bind("#explore-btn", function () { openExplore("groups"); });
     bind("#retry", function () { submit().then(render); });
+    bind("#optin", function () { S.consent = true; save(); submit().then(render); });
     bind("#copylink", function () { copyText(document.getElementById("sharelink").value, document.getElementById("copylink")); });
     bind("#cmpgo", function () {
       var cd = codeFromInput(document.getElementById("cmpin").value), s = decodeScores(cd);
@@ -1825,7 +1831,7 @@
       "<dt>Priorities</dt><dd>A second match weights the axes behind the issues you ranked.</dd>" +
       "<dt>Map</dt><dd>Overall left–right against liberty vs. authority, the biggest dimension left once left–right is removed in a test with 135 simulated politicians. Economics against culture is mostly a diagonal line, so it's an option rather than the default.</dd></dl>" +
       "<h2 id=ab-groups>Axes and groups</h2><p>Every axis and all " + B.profiles.length + " groups, with their positions and how each was placed, are in " + (canExplore() ? '<button type="button" class="link" id="ab-explore">Explore</button>.' : "Explore, which opens once you've finished the quiz so the groups' positions can't steer your answers.") + "</p>" +
-      "<h2 id=ab-privacy>Privacy</h2><p>No account, and no names, emails or IP addresses. Answers are saved under a random code. The questions about you are optional and don't change your results. Share links hold scores only. Answers from people under 18 aren't saved.</p>" +
+      "<h2 id=ab-privacy>Privacy</h2><p>No account, and no names, emails or IP addresses. Your answers stay on your device unless you tick the box before you start to save them anonymously; saved answers carry only a random code. Answers from people under 18 are never saved. The questions about you are optional and don't change your results. Share links hold scores only.</p>" +
       "<h2 id=ab-limits>Limits</h2><p>US politics only. The questions are still being reviewed; “Report a problem” under each one flags it. Scores are approximate until there's enough data to calibrate them.</p>" +
       '</section>' +
       '<div class="nav"><span></span><button class="btn" id="back">Back</button></div>';
@@ -1895,7 +1901,7 @@
     render();
   }
   window.__wys = {
-    state: function () { return S; }, bank: B, render: function () { render(); }, payload: function () { return payload(); },
+    state: function () { return S; }, bank: B, render: function () { render(); }, payload: function () { return payload(); }, finish: function () { finish(); },
     scores: function () { return computeScores(S.ans); }, score: computeScores, archetype: archetype, encode: function (sc) { return encodeScores(sc); }, decode: decodeScores,
   };
   start();

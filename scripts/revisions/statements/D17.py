@@ -99,11 +99,12 @@ T["adult_content"] = [
 ]
 
 C["aid_in_dying"] = {
-    "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example.",
+    "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example. Overhaul: count updated (Delaware, Illinois and New York passed laws in 2025-26).",
     "options": {
         "0": "Yes, with one doctor's approval and a waiting period of about two weeks or less",
         "1": "Yes, with stricter safeguards: two doctors' approval and a longer wait",
     },
+    "context": "13 states and Washington, DC allow this.",
 }
 T["aid_in_dying"] = [
     S("Doctors should be able to prescribe life-ending medicine to a dying, mentally capable adult, with one doctor's approval and a wait of about two weeks or less.",

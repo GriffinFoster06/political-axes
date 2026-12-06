@@ -47,16 +47,16 @@
   "scope": "Examples: refusing to fight in a war you think is unjust, hiding someone from deportation, a clerk refusing marriage licenses they object to, blocking a road in protest. Think about laws in general."
  },
  "tradition_wisdom": {
-  "why": "No examples of which customs and traditions.",
-  "scope": "Customs such as marriage before having children, regular religious worship, respect for elders, family meals, traditional roles for men and women, and national rituals like the Pledge of Allegiance."
+  "why": "No examples of which customs and traditions. Overhaul: plainer wording; the meaning is unchanged.",
+  "scope": "For example: marriage before having children. Regular worship. Respect for elders. Family meals. Traditional roles for men and women. Rituals like the Pledge of Allegiance."
  },
  "progress_by_questioning": {
-  "why": "No examples of progress or of traditional ways.",
-  "scope": "Changes such as ending slavery, women voting and working outside the home, modern medicine replacing folk remedies, same-sex marriage, and new industries replacing old ones."
+  "why": "No examples of progress or of traditional ways. Overhaul: plainer wording; the meaning is unchanged.",
+  "scope": "For example: ending slavery. Women voting and working outside the home. Modern medicine replacing folk remedies. Same-sex marriage. New industries replacing old ones."
  },
  "pace_of_change": {
-  "why": "Didn't say what kind of change.",
-  "scope": "Changes of any kind and in any direction, such as legalizing or banning drugs, changing who can marry, raising or cutting taxes and programs, new rules on immigration or guns, and new technology at school and work."
+  "why": "Didn't say what kind of change. Overhaul: plainer wording; the meaning is unchanged.",
+  "scope": "Changes of any kind, in any direction. For example: legalizing or banning drugs, changing who can marry, raising or cutting taxes, new rules on guns or immigration, or new technology at school and work."
  },
  "moral_rules": {
   "why": "No examples of basic moral questions.",
@@ -139,7 +139,7 @@
  },
  "sacred_limits": {
   "why": "'Sacred or natural' had no examples or definition.",
-  "scope": "Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees.",
+  "scope": "Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees.",
   "definitions": [
    {
     "term": "sacred",
@@ -153,7 +153,7 @@
  },
  "harm_only": {
   "why": "No examples of acts that harm nobody.",
-  "scope": "Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees."
+  "scope": "Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees."
  },
  "gov_role_values": {
   "why": "'Social problem' and 'makes things worse' had no examples.",

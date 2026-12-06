@@ -1,4 +1,14 @@
 {
+ "ai_licensing": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should companies need government approval before they release the most powerful AI systems?",
+  "scope": "Only systems far more capable than typical chatbots, built with huge amounts of computing power."
+ },
+ "platform_liability": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should social media companies be legally responsible for harmful posts by their users?",
+  "scope": "Posts like false claims that damage someone's reputation, or dangerous stunts. Not illegal material such as child abuse images."
+ },
  "election_deepfakes": {
   "why": "Ambiguity pass: 'in the months before an election' had no length.",
   "options": {

@@ -4,12 +4,29 @@
   "scope": "Agencies like the FDA, EPA, IRS and Social Security, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision."
  },
  "hidden_power": {
-  "why": "'A small group of powerful people' was undefined.",
-  "scope": "Think about national decisions in general. A small group means people like major donors, corporate executives, bankers or unelected officials acting out of public view."
+  "why": "'A small group of powerful people' was undefined. Overhaul: plainer wording; the meaning is unchanged.",
+  "scope": "Think about national decisions in general. A small group means people like big donors, company bosses, bankers or unelected officials, out of public view.",
+  "stem": "How often are big government decisions really made by a small group of powerful people behind the scenes, not by voters and the officials they elect?"
  },
  "expertise_vs_experience": {
   "why": "'The country's problems' had no examples.",
   "scope": "National problems like inflation, health care costs, crime, failing schools or a pandemic."
+ },
+ "trust_military": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "How often do top US military leaders tell the public and elected officials the truth about how things are going?"
+ },
+ "gov_big_projects": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "When the federal government takes on a big project, like a highway or a new program, how often does it run far over budget or late?"
+ },
+ "trust_university_research": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "When big universities publish research on social issues, like crime or poverty, how often is it slanted by the researchers' own politics?"
+ },
+ "economy_rigged": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "When the government sets rules for the economy, like on taxes, trade and banks, how often do the rich and powerful gain at everyone else's expense?"
  },
  "budget_office_reliance": {
   "why": "Ambiguity pass: option 3 bundled a reason with the answer.",

@@ -268,6 +268,11 @@ T["climate_belief"] = [
       means=["Earth's average temperature hasn't really risen in recent decades"]),
 ]
 
+C["environmental_justice"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should federal pollution cleanup give extra weight to low-income and minority neighborhoods?",
+    "scope": "Cleanup money and enforcement of pollution rules.",
+}
 T["environmental_justice"] = [
     S("Pollution cleanup should set aside a share of money for low-income and minority neighborhoods.",
       yes=["A fixed share of federal cleanup money for those areas"],

@@ -6,5 +6,9 @@
  "faith_based_laws": {
   "why": "No example of a law based on religious teaching.",
   "scope": "Lawmakers of any faith, voting on issues like abortion, marriage, the death penalty, immigration or aid to the poor."
+ },
+ "ten_commandments": {
+  "why": "Overhaul: context updated after the 2026 Fifth Circuit rulings on the Texas and Louisiana laws.",
+  "context": "Several states, including Louisiana, Texas and Arkansas, have passed laws requiring this. In 2026 a federal appeals court let the Texas and Louisiana laws take effect."
  }
 }

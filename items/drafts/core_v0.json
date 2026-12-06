@@ -42,8 +42,7 @@
     {
      "term": "viability",
      "text": "The point in pregnancy after which a fetus could survive outside the womb with medical care, usually placed at around 22 to 24 weeks.",
-     "source": "American College of Obstetricians and Gynecologists, periviability guidance",
-     "verify": true
+     "source": "ACOG/SMFM Obstetric Care Consensus No. 6, Periviable Birth (periviable period 20 0/7 to 25 6/7 weeks; outcomes near 22-24 weeks)"
     }
    ],
    "followup": "abortion_exceptions",
@@ -136,10 +135,10 @@
    "high_pole": "lower or no federal minimum",
    "facts": [
     {
-     "claim": "Federal minimum wage is $7.25/hour, unchanged since July 24, 2009",
-     "source": "US Department of Labor, Wage and Hour Division",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Federal minimum wage is $7.25 an hour, unchanged since July 24, 2009",
+     "source": "US Department of Labor; FRED series STTMINWGFG",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "definitions": [],
@@ -271,10 +270,10 @@
    "high_pole": "fewer restrictions",
    "facts": [
     {
-     "claim": "Federal background checks are required for sales by federally licensed dealers, not most private sales",
-     "source": "Gun Control Act of 1968; Brady Handgun Violence Prevention Act (1993); ATF",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Licensed dealers must run a background check; federal law does not require one for most private sales",
+     "source": "18 U.S.C. 922(t); Brady Handgun Violence Prevention Act",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "definitions": [
@@ -319,11 +318,10 @@
    "high_pole": "more removal",
    "facts": [
     {
-     "claim": "Pew estimates 14 million unauthorized immigrants as of July 2023 (a record), with a likely decline of up to 1 million in the first half of 2025; DHS estimated about 11 million for January 2022",
-     "source": "Pew Research Center, 'U.S. Unauthorized Immigrant Population Reached a Record 14 Million in 2023' (Aug 21, 2025); DHS Office of Homeland Security Statistics",
-     "checked": "2026-10-12",
-     "verify": true,
-     "note": "Pew figures verified 2026-10-12; DHS figure not re-checked. Stem deliberately says 'millions' so the item doesn't date quickly."
+     "claim": "Unauthorized immigrant population estimated at about 14 million in 2023, the most recent full Pew estimate, with a decline under way in 2025",
+     "source": "Pew Research Center estimates (2025)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "definitions": [

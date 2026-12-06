@@ -118,6 +118,11 @@ T["dei_offices"] = [
       no=["Keeping DEI offices"]),
 ]
 
+C["reparations"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should the federal government pay reparations to Black Americans whose ancestors were enslaved in the US?",
+    "scope": "Reparations means payments or other help to make up for slavery and for later discrimination by government.",
+}
 T["reparations"] = [
     S("The federal government should make cash reparations payments to descendants of enslaved people.",
       yes=["Cash payments to each eligible Black American descended from enslaved people"],

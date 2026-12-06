@@ -16,6 +16,11 @@
    "3": "No new privacy laws at any level, federal or state"
   }
  },
+ "gov_buys_data": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should government agencies be allowed to buy people's personal data, like phone location history, from companies without a warrant?",
+  "scope": "Data about people in the US that companies sell."
+ },
  "workplace_monitoring": {
   "why": "Ambiguity pass: option 2 was a reason rather than a rule.",
   "options": {

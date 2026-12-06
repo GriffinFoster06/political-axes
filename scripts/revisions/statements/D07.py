@@ -45,6 +45,11 @@ T["ai_china_race"] = [
       no=["Rules that could let China pull ahead"]),
 ]
 
+C["ai_licensing"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should companies need government approval before they release the most powerful AI systems?",
+    "scope": "Only systems far more capable than typical chatbots, built with huge amounts of computing power.",
+}
 T["ai_licensing"] = [
     S("The most powerful AI systems should need government approval after safety testing.",
       yes=["A government license for frontier AI releases"],
@@ -141,6 +146,11 @@ T["moderation_law"] = [
       no=["Letting platforms remove legal political posts"]),
 ]
 
+C["platform_liability"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should social media companies be legally responsible for harmful posts by their users?",
+    "scope": "Posts like false claims that damage someone's reputation, or dangerous stunts. Not illegal material such as child abuse images.",
+}
 T["platform_liability"] = [
     S("Platforms should be liable for harmful content their systems recommend or promote.",
       yes=["Lawsuits over posts that algorithms push to users"],

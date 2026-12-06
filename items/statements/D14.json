@@ -3,37 +3,37 @@
   {
    "t": "Raise permanent legal immigration to 2 million or more a year.",
    "yes": [
-    "Doubling or more permanent legal immigration"
+    "Raising green cards by half or more from about 1.3 million"
    ],
    "no": [
-    "Keeping it at about 1 million",
+    "Keeping today's level",
     "Cutting legal immigration"
    ]
   },
   {
-   "t": "Raise permanent legal immigration to between 1.2 and 2 million a year.",
+   "t": "Raise permanent legal immigration to between 1.5 and 2 million a year.",
    "yes": [
-    "An increase of roughly 20% to 99% in green cards"
+    "A moderate increase from today's 1.3 million"
    ],
    "no": [
-    "Doubling legal immigration",
-    "Keeping or cutting it"
+    "2 million or more",
+    "Keeping or cutting today's level"
    ]
   },
   {
-   "t": "Keep permanent legal immigration around today's level, 800,000 to 1.2 million a year.",
+   "t": "Keep permanent legal immigration around today's level, 1 to 1.5 million a year.",
    "yes": [
-    "Today's level of permanent legal immigration"
+    "About 1.3 million green cards a year, as now"
    ],
    "no": [
-    "Raising it above 1.2 million",
-    "Cutting it below 800,000"
+    "Raising it to 1.5 million or more",
+    "Cutting it below 1 million"
    ]
   },
   {
-   "t": "Cut permanent legal immigration to between 250,000 and 800,000 a year.",
+   "t": "Cut permanent legal immigration to between 250,000 and 1 million a year.",
    "yes": [
-    "Cutting green cards by roughly 20% to 75%"
+    "Cutting green cards by roughly a quarter to four-fifths"
    ],
    "no": [
     "Keeping today's level",
@@ -43,7 +43,7 @@
   {
    "t": "Cut permanent legal immigration below 250,000 a year.",
    "yes": [
-    "Cutting permanent legal immigration by three-quarters or more"
+    "Cutting permanent legal immigration by more than four-fifths"
    ],
    "no": [
     "Today's level"

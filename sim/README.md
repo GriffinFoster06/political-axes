@@ -1,6 +1,6 @@
 # Politician simulation
 
-135 major US politicians take the full 469-question bank, answered from their
+135 major US politicians take the full 475-question bank, answered from their
 public record, and the quiz's own scoring is checked against expectations
 written before any scoring (`roster.py`).
 

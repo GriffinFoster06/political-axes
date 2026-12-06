@@ -49,6 +49,10 @@ T["school_prayer"] = [
       no=["Keeping prayer out of public schools"]),
 ]
 
+C["ten_commandments"] = {
+    "why": "Overhaul: context updated after the 2026 Fifth Circuit rulings on the Texas and Louisiana laws.",
+    "context": "Several states, including Louisiana, Texas and Arkansas, have passed laws requiring this. In 2026 a federal appeals court let the Texas and Louisiana laws take effect.",
+}
 T["ten_commandments"] = [
     S("The Ten Commandments shouldn't be displayed in public school classrooms.",
       yes=["Striking down state display laws"],

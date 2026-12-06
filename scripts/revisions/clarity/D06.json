@@ -20,6 +20,11 @@
    "1": "Congress, but the president can add tariffs for a limited time during a declared national emergency"
   }
  },
+ "industrial_policy": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should the government pay companies to build US factories in chosen industries, like computer chips and batteries?",
+  "scope": "Payments and tax credits for particular industries."
+ },
  "offshoring_penalty": {
   "why": "Ambiguity pass: option 0 used 'such as', so it was unclear which penalties the answer commits to.",
   "options": {

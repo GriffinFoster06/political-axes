@@ -96,6 +96,11 @@ T["data_privacy_law"] = [
       no=["Federal or state privacy rules"]),
 ]
 
+C["gov_buys_data"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should government agencies be allowed to buy people's personal data, like phone location history, from companies without a warrant?",
+    "scope": "Data about people in the US that companies sell.",
+}
 T["gov_buys_data"] = [
     S("Government should never buy Americans' personal data without a warrant.",
       yes=["A warrant requirement for buying location and other data"],

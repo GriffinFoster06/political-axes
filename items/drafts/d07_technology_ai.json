@@ -63,8 +63,8 @@
     "TECH"
    ],
    "format": "position",
-   "stem": "Should companies need government approval to release the most powerful AI systems?",
-   "scope": "Only systems far more capable than typical chatbots, built with enormous computing power.",
+   "stem": "Should companies need government approval before they release the most powerful AI systems?",
+   "scope": "Only systems far more capable than typical chatbots, built with huge amounts of computing power.",
    "options": [
     "Yes, after government safety testing",
     "Yes, but licensed by an independent safety body, not a government agency",
@@ -184,8 +184,8 @@
     "TECH"
    ],
    "format": "position",
-   "stem": "Should social media companies be legally responsible for harmful content their users post?",
-   "scope": "Content like defamation or dangerous challenges, not illegal material such as child abuse imagery.",
+   "stem": "Should social media companies be legally responsible for harmful posts by their users?",
+   "scope": "Posts like false claims that damage someone's reputation, or dangerous stunts. Not illegal material such as child abuse images.",
    "context": "A 1996 federal law, Section 230, generally shields them from lawsuits over what users post.",
    "options": [
     "Yes, for content their systems recommend or promote",

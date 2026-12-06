@@ -124,6 +124,11 @@ T["china_ownership"] = [
       no=["Any Chinese ownership in the US"]),
 ]
 
+C["industrial_policy"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should the government pay companies to build US factories in chosen industries, like computer chips and batteries?",
+    "scope": "Payments and tax credits for particular industries.",
+}
 T["industrial_policy"] = [
     S("Government should pay companies to build factories in many industries.",
       yes=["Subsidies and tax credits for chips, batteries and many other industries"],

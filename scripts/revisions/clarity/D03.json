@@ -30,5 +30,12 @@
   "options": {
    "1": "They can charge more, but not refuse coverage"
   }
+ },
+ "immigrant_health_benefits": {
+  "why": "Overhaul: since October 2026 refugees, asylees and most other immigrants without green cards are no longer eligible, so 'most legal immigrants after 5 years' no longer described today's rule.",
+  "context": "Today green card holders usually must wait 5 years. Since October 2026, refugees, asylees and most other immigrants without green cards are not eligible, nor are people without legal status.",
+  "options": {
+   "2": "Green card holders after 5 years, as today"
+  }
  }
 }

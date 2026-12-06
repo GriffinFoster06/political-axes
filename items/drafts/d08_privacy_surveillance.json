@@ -182,8 +182,8 @@
     "PRIVACY"
    ],
    "format": "position",
-   "stem": "Should government agencies be allowed to buy personal data, such as phone location history, from companies without a warrant?",
-   "scope": "Data about people in the US that companies sell commercially.",
+   "stem": "Should government agencies be allowed to buy people's personal data, like phone location history, from companies without a warrant?",
+   "scope": "Data about people in the US that companies sell.",
    "options": [
     "No, never without a warrant",
     "Only for national security investigations",
@@ -226,10 +226,10 @@
    "high_pole": "any traveler",
    "facts": [
     {
-     "claim": "CBP basic device searches need no suspicion; advanced (forensic) searches need reasonable suspicion or national security concern",
-     "source": "CBP Directive 3340-049A (2018)",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Basic device searches need no suspicion; advanced searches with external equipment need reasonable suspicion or a national security concern",
+     "source": "CBP Directive 3340-049B, effective Jan. 1, 2026",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

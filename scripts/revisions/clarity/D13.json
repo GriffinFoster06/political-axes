@@ -21,6 +21,11 @@
    "3": "Mostly differences in family structure and culture"
   }
  },
+ "reparations": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should the federal government pay reparations to Black Americans whose ancestors were enslaved in the US?",
+  "scope": "Reparations means payments or other help to make up for slavery and for later discrimination by government."
+ },
  "hate_crime_sentences": {
   "why": "'Much longer' and 'somewhat longer' had no scale. Ambiguity pass: 'somewhat longer' was defined as 'a modest addition', which is circular.",
   "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means about double or more; “somewhat longer” means longer, but less than double."

@@ -270,6 +270,7 @@ textarea:focus, select:focus, input:focus { outline: none; border-color: var(--i
 .ballot-row:first-child { border-top: 0; }
 .ballot-row:hover { background: var(--soft); }
 .ballot-row[aria-checked="true"] { background: var(--you-wash); }
+.ballot-row[aria-checked="true"] .ballot-meta { color: var(--ink-2); }
 .ballot-text { display: flex; flex-direction: column; }
 .ballot-text b { font-family: var(--display); font-stretch: 86%; font-size: 1.15rem; line-height: 1.2; }
 .ballot-text span { color: var(--ink-2); font-size: 0.92rem; }
@@ -627,3 +628,7 @@ summary .ar-name::before { content: "+"; display: inline-block; width: 1em; colo
   .bar, .progress, .tabs, .foot, .nav, .results-block { display: none; }
   body { background: #fff; }
 }
+
+/* consent box on the how-to screen */
+.consent { display: flex; gap: 10px; align-items: flex-start; margin: 18px 0 6px; padding: 12px 14px; border: 1px solid var(--line, var(--soft)); border-radius: 8px; font-size: 0.95rem; line-height: 1.45; }
+.consent input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--you-ink); }

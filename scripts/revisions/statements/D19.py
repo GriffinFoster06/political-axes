@@ -87,6 +87,10 @@ T["independent_agencies"] = [
       yes=["Ending independence for all agencies, including the Federal Reserve"], no=["Agencies shielded from the president"]),
 ]
 
+C["prosecute_opponents"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should a president help decide whether the Justice Department investigates specific people?",
+}
 T["prosecute_opponents"] = [
     S("A president should never be involved in deciding whom the Justice Department investigates.",
       yes=["Leaving investigations to career prosecutors"], no=["Presidents directing investigations of critics"]),

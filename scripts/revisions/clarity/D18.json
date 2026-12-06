@@ -11,6 +11,10 @@
    "0": "No; masks should be legal at any protest"
   }
  },
+ "library_explicit": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should high school libraries have novels with explicit sex scenes?"
+ },
  "defamation_public_figures": {
   "why": "Ambiguity pass: 'somewhat easier' had no meaning. It now names the in-between legal standard (carelessness).",
   "options": {

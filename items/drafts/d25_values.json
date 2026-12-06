@@ -178,7 +178,7 @@
    ],
    "format": "agree_defined",
    "stem": "\"Customs and traditions handed down over generations usually contain wisdom we should keep.\"",
-   "scope": "Customs such as marriage before having children, regular religious worship, respect for elders, family meals, traditional roles for men and women, and national rituals like the Pledge of Allegiance.",
+   "scope": "For example: marriage before having children. Regular worship. Respect for elders. Family meals. Traditional roles for men and women. Rituals like the Pledge of Allegiance.",
    "options": [
     "Strongly disagree",
     "Disagree",
@@ -204,7 +204,7 @@
    ],
    "format": "agree_defined",
    "stem": "\"Society makes progress mainly by questioning and changing traditional ways of doing things.\"",
-   "scope": "Changes such as ending slavery, women voting and working outside the home, modern medicine replacing folk remedies, same-sex marriage, and new industries replacing old ones.",
+   "scope": "For example: ending slavery. Women voting and working outside the home. Modern medicine replacing folk remedies. Same-sex marriage. New industries replacing old ones.",
    "options": [
     "Strongly agree",
     "Agree",
@@ -447,7 +447,7 @@
    ],
    "format": "agree_defined",
    "stem": "\"Some things are wrong even if nobody is harmed, because they go against what is sacred or natural.\"",
-   "scope": "Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees.",
+   "scope": "Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees.",
    "options": [
     "Strongly disagree",
     "Disagree",
@@ -488,7 +488,7 @@
    ],
    "format": "agree_defined",
    "stem": "\"If an act harms nobody, it shouldn't be considered wrong.\"",
-   "scope": "Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees.",
+   "scope": "Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees.",
    "options": [
     "Strongly agree",
     "Agree",
@@ -633,7 +633,7 @@
    ],
    "format": "position",
    "stem": "When society is changing, what pace of change is usually best?",
-   "scope": "Changes of any kind and in any direction, such as legalizing or banning drugs, changing who can marry, raising or cutting taxes and programs, new rules on immigration or guns, and new technology at school and work.",
+   "scope": "Changes of any kind, in any direction. For example: legalizing or banning drugs, changing who can marry, raising or cutting taxes, new rules on guns or immigration, or new technology at school and work.",
    "options": [
     "Fast and sweeping",
     "Steady",

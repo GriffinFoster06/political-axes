@@ -43,6 +43,10 @@ T["wedding_vendors"] = [
 ]
 T["religious_refusal_cases"] = existing("D10", "religious_refusal_cases")
 
+C["minors_transition"] = {
+    "why": "Overhaul: count verified (27 states, Movement Advancement Project 2026).",
+    "context": "27 states ban these treatments for minors. The Supreme Court upheld such a ban in 2025.",
+}
 T["minors_transition"] = [
     S("Gender transition treatments for minors should be allowed when the young person, parents and doctors agree.",
       yes=["Access to puberty blockers, hormones and, in some cases, surgery under 18"],

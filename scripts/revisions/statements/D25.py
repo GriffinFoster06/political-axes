@@ -127,8 +127,8 @@ T["conscience_vs_law"] = trade(
 
 # ---------- tradition and change ----------
 C["tradition_wisdom"] = {
-    "why": "No examples of which customs and traditions.",
-    "scope": "Customs such as marriage before having children, regular religious worship, respect for elders, family meals, traditional roles for men and women, and national rituals like the Pledge of Allegiance.",
+    "why": "No examples of which customs and traditions. Overhaul: plainer wording; the meaning is unchanged.",
+    "scope": "For example: marriage before having children. Regular worship. Respect for elders. Family meals. Traditional roles for men and women. Rituals like the Pledge of Allegiance.",
 }
 T["tradition_wisdom"] = agree_item("tradition_wisdom",
     S("Long-standing customs usually hold wisdom worth keeping, even when no one can spell out exactly why.",
@@ -143,8 +143,8 @@ T["tradition_wisdom"] = agree_item("tradition_wisdom",
       means=["Some customs on the list seem worth keeping to you and others don't, and age alone doesn't settle it"]))
 
 C["progress_by_questioning"] = {
-    "why": "No examples of progress or of traditional ways.",
-    "scope": "Changes such as ending slavery, women voting and working outside the home, modern medicine replacing folk remedies, same-sex marriage, and new industries replacing old ones.",
+    "why": "No examples of progress or of traditional ways. Overhaul: plainer wording; the meaning is unchanged.",
+    "scope": "For example: ending slavery. Women voting and working outside the home. Modern medicine replacing folk remedies. Same-sex marriage. New industries replacing old ones.",
 }
 T["progress_by_questioning"] = agree_item("progress_by_questioning",
     S("Progress comes mainly from people challenging the way things have always been done.",
@@ -159,8 +159,8 @@ T["progress_by_questioning"] = agree_item("progress_by_questioning",
       means=["You'd credit some progress on the list to challenging tradition and some to building on it"]))
 
 C["pace_of_change"] = {
-    "why": "Didn't say what kind of change.",
-    "scope": "Changes of any kind and in any direction, such as legalizing or banning drugs, changing who can marry, raising or cutting taxes and programs, new rules on immigration or guns, and new technology at school and work.",
+    "why": "Didn't say what kind of change. Overhaul: plainer wording; the meaning is unchanged.",
+    "scope": "Changes of any kind, in any direction. For example: legalizing or banning drugs, changing who can marry, raising or cutting taxes, new rules on guns or immigration, or new technology at school and work.",
 }
 T["pace_of_change"] = [
     S("Big changes should happen fast and all at once.",
@@ -386,7 +386,7 @@ T["people_selfish"] = agree_item("people_selfish",
     S("You see this both ways about equally.",
       means=["You'd expect people to behave on some things on the list but not others"]))
 
-SACRED = "Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees."
+SACRED = "Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees."  # overhaul: shorter sentences, same examples
 SACRED_DEF = [
     {"term": "sacred", "text": "Treated as holy or as deserving reverence, such as God, a holy book, the flag, or the dead."},
     {"term": "natural", "text": "In keeping with how things are meant to be, such as human biology or the family."},

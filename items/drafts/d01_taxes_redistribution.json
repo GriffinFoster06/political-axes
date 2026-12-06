@@ -59,10 +59,10 @@
    "high_pole": "everyone pays something",
    "facts": [
     {
-     "claim": "Roughly 40% of US households owe no federal income tax in a typical year",
-     "source": "Tax Policy Center, 'Who doesn't pay federal income tax?' (annual estimates)",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "About 40% of households (39.6%) owed no federal income tax in 2025",
+     "source": "Tax Policy Center, 'Who Will Pay No Federal Individual Income Tax in 2025?'",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "definitions": [
@@ -186,11 +186,10 @@
    ],
    "facts": [
     {
-     "claim": "Households with net worth above $50 million are roughly 0.05%-0.1% of US households",
-     "source": "Federal Reserve Survey of Consumer Finances; Saez & Zucman wealth tax estimates",
-     "checked": "2026-10-12",
-     "verify": true,
-     "note": "Scope now says 'a tiny fraction' instead of an unverified count."
+     "claim": "Households with net worth above $50 million are well under 0.1% of US households",
+     "source": "Federal Reserve Survey of Consumer Finances; Saez and Zucman wealth tax estimates",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -232,16 +231,10 @@
    "high_pole": "less estate tax",
    "facts": [
     {
-     "claim": "Basic exclusion amount $15 million per person for 2026, indexed after; top rate 40%",
-     "source": "Public Law 119-21 (2025); IRS estate tax page",
-     "checked": "2026-10-12",
+     "claim": "Estate tax exemption $15 million per person from 2026 at a 40% top rate; fewer than 1 in 1,000 estates owe tax",
+     "source": "P.L. 119-21 (2025); Joint Committee on Taxation; Tax Policy Center",
+     "checked": "2026-12-06",
      "verify": false
-    },
-    {
-     "claim": "Fewer than 0.1% of estates owe federal estate tax",
-     "source": "Joint Committee on Taxation; Tax Policy Center estimates",
-     "checked": "2026-10-12",
-     "verify": true
     }
    ]
   },
@@ -455,10 +448,10 @@
    "high_pole": "less support",
    "facts": [
     {
-     "claim": "Child Tax Credit $2,200 per child from tax year 2025, indexed for inflation; refundable portion limited and requires earned income",
-     "source": "Public Law 119-21 (2025); IRS",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Child Tax Credit up to $2,200 per child for 2025 and 2026; refundable portion up to $1,700, so low earners get only part",
+     "source": "P.L. 119-21; IRS 2026 inflation adjustments (Rev. Proc. 2025-32); CBPP",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -516,7 +509,7 @@
    "format": "position",
    "stem": "The federal government spends much more than it collects in taxes. Which comes closest to what should be done?",
    "scope": "Think about the next ten years.",
-   "context": "In 2025 the federal government spent about $1.8 trillion more than it collected.",
+   "context": "In fiscal year 2026 the federal government spent about $2 trillion more than it collected.",
    "options": [
     "Borrowing is fine for now; focus on other priorities",
     "Close the gap mainly by raising taxes on high earners and corporations",
@@ -527,10 +520,10 @@
    "high_pole": "spending cuts only",
    "facts": [
     {
-     "claim": "FY2025 federal deficit about $1.8 trillion",
-     "source": "Congressional Budget Office, Monthly Budget Review (Oct 2025)",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Federal deficit was $2.0 trillion in fiscal year 2026, up from about $1.8 trillion in 2025",
+     "source": "Congressional Budget Office, Monthly Budget Review: Summary for Fiscal Year 2026 (Nov. 9, 2026)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "notes": "Option 0 is held on both left (spend now) and right (cut taxes now); expect a non-monotone curve and check with the nominal model."

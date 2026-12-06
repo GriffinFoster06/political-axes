@@ -43,8 +43,9 @@ T["trust_vote_count"] = freq("trust_vote_count",
     ["Out of 10 federal elections, officials count the votes accurately in {n}"])
 
 C["hidden_power"] = {
-    "why": "'A small group of powerful people' was undefined.",
-    "scope": "Think about national decisions in general. A small group means people like major donors, corporate executives, bankers or unelected officials acting out of public view.",
+    "why": "'A small group of powerful people' was undefined. Overhaul: plainer wording; the meaning is unchanged.",
+    "scope": "Think about national decisions in general. A small group means people like big donors, company bosses, bankers or unelected officials, out of public view.",
+    "stem": "How often are big government decisions really made by a small group of powerful people behind the scenes, not by voters and the officials they elect?",
 }
 T["hidden_power"] = freq("hidden_power",
     "Major government decisions are made behind the scenes by a small group of powerful people {f}.",
@@ -107,10 +108,18 @@ T["trust_police_fair"] = freq("trust_police_fair",
     "US police {f} treat the people they stop fairly.",
     ["Out of 10 police stops, {n} are handled fairly"])
 
+C["trust_military"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "How often do top US military leaders tell the public and elected officials the truth about how things are going?",
+}
 T["trust_military"] = freq("trust_military",
     "Senior military leaders {f} give honest assessments to the public and elected officials.",
     ["Out of 10 public assessments of wars and threats by senior officers, {n} are honest"])
 
+C["gov_big_projects"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "When the federal government takes on a big project, like a highway or a new program, how often does it run far over budget or late?",
+}
 T["gov_big_projects"] = freq("gov_big_projects",
     "Big federal projects go far over budget or behind schedule {f}.",
     ["Out of 10 big federal projects, like highways or new programs, {n} go far over budget or run late"])
@@ -123,6 +132,10 @@ T["trust_statistics"] = freq("trust_statistics",
     "Official statistics like unemployment and inflation are shaped to make those in power look good {f}.",
     ["Out of 10 official reports on jobs or prices, {n} are shaped to flatter whoever is in power"])
 
+C["trust_university_research"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "When big universities publish research on social issues, like crime or poverty, how often is it slanted by the researchers' own politics?",
+}
 T["trust_university_research"] = freq("trust_university_research",
     "University research on social issues like crime and poverty is slanted by researchers' politics {f}.",
     ["Out of 10 university studies on social issues, {n} are slanted by the researchers' politics"])
@@ -148,6 +161,10 @@ T["officials_care"] = freq("officials_care",
     "Elected officials {f} care what people like you think.",
     ["Out of 10 officials, {n} care what people like you think"])
 
+C["economy_rigged"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "When the government sets rules for the economy, like on taxes, trade and banks, how often do the rich and powerful gain at everyone else's expense?",
+}
 T["economy_rigged"] = freq("economy_rigged",
     "Economic rules on taxes, trade and banking benefit the rich and powerful at everyone else's expense {f}.",
     ["Out of 10 economic rules, {n} favor the rich and powerful over everyone else"])

@@ -47,10 +47,10 @@
    "high_pole": "national right-to-work",
    "facts": [
     {
-     "claim": "26 states have right-to-work laws (Michigan repealed its law effective Feb 2024)",
-     "source": "National Conference of State Legislatures; Michigan Public Act 8 of 2023",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "26 states have right-to-work laws; Michigan's repeal took effect in 2024",
+     "source": "Economic Policy Institute and Ballotpedia state lists (2026)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "definitions": [
@@ -300,10 +300,10 @@
    "high_pole": "fewer licenses",
    "facts": [
     {
-     "claim": "About 20-22% of employed people held an active professional certification or license, mostly government-required licenses",
-     "source": "US Bureau of Labor Statistics, Current Population Survey (certification and licensing)",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "About 1 in 5 employed people hold an active license or certification, mostly government-required licenses",
+     "source": "US Bureau of Labor Statistics, Current Population Survey",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

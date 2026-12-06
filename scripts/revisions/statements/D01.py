@@ -410,6 +410,10 @@ T["inequality_tradeoff"] = trade(
     S("You weigh narrowing the gap and growth about equally.",
       means=["You'd back steps to narrow the gap only when they cost little growth"]))
 
+C["deficit_approach"] = {
+    "why": "Overhaul: context updated to the fiscal 2026 deficit (CBO, Nov 2026).",
+    "context": "In fiscal year 2026 the federal government spent about $2 trillion more than it collected.",
+}
 T["deficit_approach"] = [
     S("Borrowing is fine for now; the deficit isn't the priority.",
       yes=["Running deficits to pay for other priorities"],

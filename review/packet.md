@@ -270,7 +270,7 @@ Cases:
 
 ### `deficit_approach`  ·  position  ·  Federal deficit and debt
 
-*Context shown:* In 2025 the federal government spent about $1.8 trillion more than it collected.
+*Context shown:* In fiscal year 2026 the federal government spent about $2 trillion more than it collected.
 
 **The federal government spends much more than it collects in taxes. Which comes closest to what should be done?**
 
@@ -855,7 +855,7 @@ Cases:
 
 ### `immigrant_health_benefits`  ·  position  ·  Immigrants' eligibility for public health benefits
 
-*Context shown:* Today most green card holders must wait 5 years. People without legal status are not eligible.
+*Context shown:* Today green card holders usually must wait 5 years. Since October 2026, refugees, asylees and most other immigrants without green cards are not eligible, nor are people without legal status.
 
 **Which immigrants should be able to get Medicaid if their incomes are low enough?**
 
@@ -863,7 +863,7 @@ Cases:
 
 - A. Everyone living here, whatever their legal status
 - B. Legal immigrants right away, plus children whatever their status
-- C. Most legal immigrants after 5 years, as today
+- C. Green card holders after 5 years, as today
 - D. Legal immigrants only after 10 years or more
 - E. Citizens only
 
@@ -1038,7 +1038,7 @@ Cases:
 
 **Should homeowners be able to deduct mortgage interest from their federal income taxes?**
 
-*Today this deduction mostly benefits higher-income homeowners who itemize.*
+*Today this tax break mostly helps higher-income homeowners who list their deductions.*
 
 - A. No; end it
 - B. Keep it, but only for mortgages smaller than today's $750,000 limit
@@ -1302,9 +1302,9 @@ Cases:
 
 ### `environmental_justice`  ·  position  ·  Environmental justice
 
-**Should pollution cleanup give extra priority to low-income and minority neighborhoods?**
+**Should federal pollution cleanup give extra weight to low-income and minority neighborhoods?**
 
-*Federal cleanup money and enforcement.*
+*Cleanup money and enforcement of pollution rules.*
 
 - A. Yes, with a set share of funding for those areas
 - B. Prioritize the most polluted areas, whoever lives there
@@ -1424,9 +1424,9 @@ Cases:
 
 ### `industrial_policy`  ·  position  ·  Industrial policy and buy-American
 
-**Should the government pay companies to build factories in specific industries in the US, such as computer chips and batteries?**
+**Should the government pay companies to build US factories in chosen industries, like computer chips and batteries?**
 
-*Subsidies and tax credits for particular industries.*
+*Payments and tax credits for particular industries.*
 
 - A. Yes, in many industries
 - B. Only in industries vital to national security
@@ -1509,9 +1509,9 @@ Cases:
 
 ### `ai_licensing`  ·  position  ·  Licensing or testing of the most powerful AI systems
 
-**Should companies need government approval to release the most powerful AI systems?**
+**Should companies need government approval before they release the most powerful AI systems?**
 
-*Only systems far more capable than typical chatbots, built with enormous computing power.*
+*Only systems far more capable than typical chatbots, built with huge amounts of computing power.*
 
 - A. Yes, after government safety testing
 - B. Yes, but licensed by an independent safety body, not a government agency
@@ -1585,9 +1585,9 @@ Cases:
 
 *Context shown:* A 1996 federal law, Section 230, generally shields them from lawsuits over what users post.
 
-**Should social media companies be legally responsible for harmful content their users post?**
+**Should social media companies be legally responsible for harmful posts by their users?**
 
-*Content like defamation or dangerous challenges, not illegal material such as child abuse imagery.*
+*Posts like false claims that damage someone's reputation, or dangerous stunts. Not illegal material such as child abuse images.*
 
 - A. Yes, for content their systems recommend or promote
 - B. Only if they're told about clearly illegal content and don't remove it
@@ -1777,9 +1777,9 @@ Cases:
 
 ### `gov_buys_data`  ·  position  ·  Consumer data privacy law
 
-**Should government agencies be allowed to buy personal data, such as phone location history, from companies without a warrant?**
+**Should government agencies be allowed to buy people's personal data, like phone location history, from companies without a warrant?**
 
-*Data about people in the US that companies sell commercially.*
+*Data about people in the US that companies sell.*
 
 - A. No, never without a warrant
 - B. Only for national security investigations
@@ -2013,7 +2013,7 @@ Cases:
 
 ### `minors_transition`  ·  position  ·  Medical transition for minors
 
-*Context shown:* About half the states ban these treatments for minors. The Supreme Court upheld such a ban in 2025.
+*Context shown:* 27 states ban these treatments for minors. The Supreme Court upheld such a ban in 2025.
 
 **What should the law be on medical treatments for minors who identify as transgender?**
 
@@ -2185,7 +2185,7 @@ Cases:
 
 ### `ten_commandments`  ·  position  ·  Prayer and religious displays in public schools and buildings
 
-*Context shown:* Several states have recently passed laws requiring this; courts are divided on them.
+*Context shown:* Several states, including Louisiana, Texas and Arkansas, have passed laws requiring this. In 2026 a federal appeals court let the Texas and Louisiana laws take effect.
 
 **Should the Ten Commandments be displayed in public school classrooms?**
 
@@ -2531,9 +2531,9 @@ Cases:
 
 ### `reparations`  ·  position  ·  Reparations
 
-**Should the federal government provide reparations to Black Americans descended from people enslaved in the US?**
+**Should the federal government pay reparations to Black Americans whose ancestors were enslaved in the US?**
 
-*Reparations means compensation for slavery and later government discrimination.*
+*Reparations means payments or other help to make up for slavery and for later discrimination by government.*
 
 - A. Yes, cash payments to each eligible person
 - B. Yes, through programs like housing, education and business grants rather than cash
@@ -2670,14 +2670,16 @@ Cases:
 
 ### `legal_immigration_level`  ·  position  ·  Legal immigration level
 
+*Context shown:* About 1.3 million people got green cards in each of 2024 and 2025.
+
 **About 1 million people get permanent legal residence (green cards) each year. What should that number be?**
 
 *Permanent legal immigration only, not temporary visas or refugees.*
 
 - A. 2 million or more
-- B. 1.2 million to just under 2 million
-- C. 800,000 to 1.2 million, around today's level
-- D. 250,000 to just under 800,000
+- B. 1.5 million to just under 2 million
+- C. 1 million to just under 1.5 million, around today's level
+- D. 250,000 to just under 1 million
 - E. Fewer than 250,000
 
 ### `temp_workers_seasonal`  ·  position  ·  Legal immigration level
@@ -2969,9 +2971,9 @@ Cases:
 
 ### `citizens_first`  ·  position  ·  Citizens first for jobs and benefits
 
-**Should US citizens get preference over legal immigrants for jobs and government benefits?**
+**Should US citizens get first choice over green card holders for jobs and government benefits?**
 
-*Legal permanent residents, not people without legal status.*
+*Green card holders are legal permanent residents. People without legal status are not part of this question.*
 
 - A. No; legal immigrants should be treated the same
 - B. Only for government jobs
@@ -3327,7 +3329,7 @@ Cases:
 
 ### `gun_purchase_age`  ·  position  ·  Minimum age
 
-*Context shown:* Under federal law, licensed dealers can sell handguns only to people 21 and older, and rifles and shotguns to people 18 and older.
+*Context shown:* Under federal law, licensed dealers can sell handguns only to people 21 and older, and rifles and shotguns to people 18 and older. In 2025 a federal appeals court covering Texas, Louisiana and Mississippi struck down the handgun limit; other courts have upheld it.
 
 **What should the minimum age be to buy a gun?**
 
@@ -3482,7 +3484,7 @@ Cases:
 
 ### `aid_in_dying`  ·  position  ·  Medical aid in dying
 
-*Context shown:* About a dozen states and Washington, DC allow this.
+*Context shown:* 13 states and Washington, DC allow this.
 
 **Should doctors be allowed to prescribe medicine that a dying adult can choose to take to end their life?**
 
@@ -3699,7 +3701,7 @@ Cases:
 
 ### `library_explicit`  ·  position  ·  Removing books from school libraries
 
-**Should high school libraries carry novels that include explicit descriptions of sex?**
+**Should high school libraries have novels with explicit sex scenes?**
 
 *Books with recognized literary value, not pornography.*
 
@@ -3880,7 +3882,7 @@ Cases:
 
 ### `prosecute_opponents`  ·  position  ·  Investigating or prosecuting political opponents
 
-**Should a president be involved in deciding whether the Justice Department investigates specific people?**
+**Should a president help decide whether the Justice Department investigates specific people?**
 
 *Think about political opponents or critics of the president. Answer for any president of either party.*
 
@@ -4071,7 +4073,7 @@ Cases:
 
 ### `auto_registration`  ·  position  ·  Automatic registration
 
-**Should eligible citizens be registered to vote automatically when they deal with government agencies, like getting a driver's license?**
+**Should citizens be signed up to vote automatically when they get a driver's license or use other government services?**
 
 *Only people the agency confirms are eligible citizens.*
 
@@ -4307,9 +4309,9 @@ Cases:
 
 ### `hidden_power`  ·  frequency  ·  Whose interests government serves
 
-**How often are major government decisions really made by a small group of powerful people behind the scenes, rather than by voters and elected officials?**
+**How often are big government decisions really made by a small group of powerful people behind the scenes, not by voters and the officials they elect?**
 
-*Think about national decisions in general. A small group means people like major donors, corporate executives, bankers or unelected officials acting out of public view.*
+*Think about national decisions in general. A small group means people like big donors, company bosses, bankers or unelected officials, out of public view.*
 
 - A. Rarely (1 in 10 or less)
 - B. Sometimes (about 3 in 10)
@@ -4434,7 +4436,7 @@ Cases:
 
 ### `trust_military`  ·  frequency  ·  Trust in the military
 
-**How often do senior US military leaders give honest assessments to the public and to elected officials?**
+**How often do top US military leaders tell the public and elected officials the truth about how things are going?**
 
 *Think about military leadership in general, under presidents of both parties.*
 
@@ -4446,7 +4448,7 @@ Cases:
 
 ### `gov_big_projects`  ·  frequency  ·  Government competence at big projects
 
-**When the federal government takes on a big project, like building infrastructure or starting a new program, how often does it go far over budget or behind schedule?**
+**When the federal government takes on a big project, like a highway or a new program, how often does it run far over budget or late?**
 
 *Think about such projects in general, whichever party is in charge.*
 
@@ -4482,7 +4484,7 @@ Cases:
 
 ### `trust_university_research`  ·  frequency  ·  Trust in universities
 
-**When major universities publish research on social issues, like crime or poverty, how often is it slanted by the researchers' own politics?**
+**When big universities publish research on social issues, like crime or poverty, how often is it slanted by the researchers' own politics?**
 
 *Think about university research in general.*
 
@@ -4530,7 +4532,7 @@ Cases:
 
 ### `economy_rigged`  ·  frequency  ·  Whether the economy is rigged by the powerful
 
-**When the government sets economic rules, such as on taxes, trade and banking, how often do the rich and powerful benefit at everyone else's expense?**
+**When the government sets rules for the economy, like on taxes, trade and banks, how often do the rich and powerful gain at everyone else's expense?**
 
 *Think about economic rules in general, whichever party wrote them.*
 
@@ -5262,7 +5264,7 @@ Meanings: Strongly disagree = False in nearly every case I can think of; Disagre
 
 **"Customs and traditions handed down over generations usually contain wisdom we should keep."**
 
-*Customs such as marriage before having children, regular religious worship, respect for elders, family meals, traditional roles for men and women, and national rituals like the Pledge of Allegiance.*
+*For example: marriage before having children. Regular worship. Respect for elders. Family meals. Traditional roles for men and women. Rituals like the Pledge of Allegiance.*
 
 - A. Strongly disagree
 - B. Disagree
@@ -5276,7 +5278,7 @@ Meanings: Strongly disagree = False in nearly every case I can think of; Disagre
 
 **"Society makes progress mainly by questioning and changing traditional ways of doing things."**
 
-*Changes such as ending slavery, women voting and working outside the home, modern medicine replacing folk remedies, same-sex marriage, and new industries replacing old ones.*
+*For example: ending slavery. Women voting and working outside the home. Modern medicine replacing folk remedies. Same-sex marriage. New industries replacing old ones.*
 
 - A. Strongly agree
 - B. Agree
@@ -5416,7 +5418,7 @@ Meanings: Strongly disagree = False in nearly every case I can think of; Disagre
 
 **"Some things are wrong even if nobody is harmed, because they go against what is sacred or natural."**
 
-*Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees.*
+*Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees.*
 
 - A. Strongly disagree
 - B. Disagree
@@ -5434,7 +5436,7 @@ Meanings: Strongly disagree = False in nearly every case I can think of; Disagre
 
 **"If an act harms nobody, it shouldn't be considered wrong."**
 
-*Examples people point to: burning a national flag in private, dishonoring a dead body, cloning a human, selling your own kidney, or mocking a holy book where no one sees.*
+*Examples people point to: burning a flag in private. Dishonoring a dead body. Cloning a human. Selling your own kidney. Mocking a holy book where no one sees.*
 
 - A. Strongly agree
 - B. Agree
@@ -5509,7 +5511,7 @@ Meanings: Strongly agree = True in nearly every case I can think of; Agree = Tru
 
 **When society is changing, what pace of change is usually best?**
 
-*Changes of any kind and in any direction, such as legalizing or banning drugs, changing who can marry, raising or cutting taxes and programs, new rules on immigration or guns, and new technology at school and work.*
+*Changes of any kind, in any direction. For example: legalizing or banning drugs, changing who can marry, raising or cutting taxes, new rules on guns or immigration, or new technology at school and work.*
 
 - A. Fast and sweeping
 - B. Steady

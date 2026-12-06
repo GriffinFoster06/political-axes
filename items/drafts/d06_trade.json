@@ -173,8 +173,8 @@
     "REG"
    ],
    "format": "position",
-   "stem": "Should the government pay companies to build factories in specific industries in the US, such as computer chips and batteries?",
-   "scope": "Subsidies and tax credits for particular industries.",
+   "stem": "Should the government pay companies to build US factories in chosen industries, like computer chips and batteries?",
+   "scope": "Payments and tax credits for particular industries.",
    "options": [
     "Yes, in many industries",
     "Only in industries vital to national security",

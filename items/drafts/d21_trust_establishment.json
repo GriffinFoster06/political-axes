@@ -158,8 +158,8 @@
     "POP"
    ],
    "format": "frequency",
-   "stem": "How often are major government decisions really made by a small group of powerful people behind the scenes, rather than by voters and elected officials?",
-   "scope": "Think about national decisions in general. A small group means people like major donors, corporate executives, bankers or unelected officials acting out of public view.",
+   "stem": "How often are big government decisions really made by a small group of powerful people behind the scenes, not by voters and the officials they elect?",
+   "scope": "Think about national decisions in general. A small group means people like big donors, company bosses, bankers or unelected officials, out of public view.",
    "options": [
     "Rarely (1 in 10 or less)",
     "Sometimes (about 3 in 10)",
@@ -369,7 +369,7 @@
     "HAWK"
    ],
    "format": "frequency",
-   "stem": "How often do senior US military leaders give honest assessments to the public and to elected officials?",
+   "stem": "How often do top US military leaders tell the public and elected officials the truth about how things are going?",
    "scope": "Think about military leadership in general, under presidents of both parties.",
    "options": [
     "Almost always (9 or more times in 10)",
@@ -388,7 +388,7 @@
     "TRUST"
    ],
    "format": "frequency",
-   "stem": "When the federal government takes on a big project, like building infrastructure or starting a new program, how often does it go far over budget or behind schedule?",
+   "stem": "When the federal government takes on a big project, like a highway or a new program, how often does it run far over budget or late?",
    "scope": "Think about such projects in general, whichever party is in charge.",
    "options": [
     "Rarely (1 in 10 or less)",
@@ -445,7 +445,7 @@
     "EDUC"
    ],
    "format": "frequency",
-   "stem": "When major universities publish research on social issues, like crime or poverty, how often is it slanted by the researchers' own politics?",
+   "stem": "When big universities publish research on social issues, like crime or poverty, how often is it slanted by the researchers' own politics?",
    "scope": "Think about university research in general.",
    "options": [
     "Rarely (1 in 10 or less)",
@@ -519,7 +519,7 @@
     "POP"
    ],
    "format": "frequency",
-   "stem": "When the government sets economic rules, such as on taxes, trade and banking, how often do the rich and powerful benefit at everyone else's expense?",
+   "stem": "When the government sets rules for the economy, like on taxes, trade and banks, how often do the rich and powerful gain at everyone else's expense?",
    "scope": "Think about economic rules in general, whichever party wrote them.",
    "options": [
     "Rarely (1 in 10 or less)",
@@ -595,10 +595,10 @@
    "high_pole": "fewer",
    "facts": [
     {
-     "claim": "26 states provide for statewide citizen-initiated ballot measures or popular referendums; no national initiative process",
+     "claim": "26 states provide statewide citizen initiatives or popular referendums; there is no national initiative",
      "source": "Ballotpedia; National Conference of State Legislatures",
-     "checked": "2026-10-12",
-     "verify": true
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

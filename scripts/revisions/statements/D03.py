@@ -294,6 +294,13 @@ T["outbreak_employer"] = [
       no=["Any employer requiring vaccines, even hospitals"]),
 ]
 
+C["immigrant_health_benefits"] = {
+    "why": "Overhaul: since October 2026 refugees, asylees and most other immigrants without green cards are no longer eligible, so 'most legal immigrants after 5 years' no longer described today's rule.",
+    "context": "Today green card holders usually must wait 5 years. Since October 2026, refugees, asylees and most other immigrants without green cards are not eligible, nor are people without legal status.",
+    "options": {
+        "2": "Green card holders after 5 years, as today",
+    },
+}
 T["immigrant_health_benefits"] = [
     S("Everyone living here with a low enough income should be able to get Medicaid, whatever their status.",
       yes=["Medicaid for low-income people without legal status"],
@@ -301,8 +308,8 @@ T["immigrant_health_benefits"] = [
     S("Legal immigrants should get Medicaid right away, plus children whatever their status.",
       yes=["Ending the 5-year wait", "Coverage for children without legal status"],
       no=["Coverage for adults without legal status", "Keeping the wait"]),
-    S("Most legal immigrants should get Medicaid after 5 years, as today.",
-      yes=["Today's 5-year wait"],
+    S("Green card holders should get Medicaid after 5 years, as today.",
+      yes=["Today's 5-year wait for green card holders", "No Medicaid for refugees and asylees until they get green cards"],
       no=["Covering people without legal status", "Longer waits"]),
     S("Legal immigrants should wait 10 years or more for Medicaid.",
       yes=["Lengthening the wait from 5 years to 10+"],

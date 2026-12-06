@@ -42,6 +42,11 @@
   "why": "'Thorough review' and 'harms' were undefined.",
   "scope": "Projects of any kind of energy. Reviews study effects on wildlife, water, air and nearby residents, and today can take 4 years or more for major projects."
  },
+ "environmental_justice": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should federal pollution cleanup give extra weight to low-income and minority neighborhoods?",
+  "scope": "Cleanup money and enforcement of pollution rules."
+ },
  "climate_action": {
   "why": "'Fast, deep' and 'noticeably' had no scale. Ambiguity pass: 'fast, deep cuts' was defined only by example ('such as halving'), and 'gradual' had no contrast point.",
   "options": {

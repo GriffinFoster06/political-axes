@@ -1,106 +1,176 @@
-# political-axes
+# Where You Stand
 
-A personal project to build the most accurate US political-ideology quiz I
-can: dimensions chosen by data instead of by assumption, item weights
-estimated instead of hand-set, scores reported with uncertainty, and
-"average" defined by national probability surveys instead of by whoever takes
-the quiz. Not affiliated with any university, company, party or campaign.
+A US political quiz that asks for real positions instead of agreement with
+slogans, scores you on 31 separate issue axes plus an overall left–right
+score, and shows which parties, voter groups, presidents and movements you're
+closest to. A personal, non-commercial project. Not affiliated with any
+university, company, party or campaign.
 
-## Where it stands
+## What the quiz is
 
-**v0.2.0: two calibrated models.**
+- **475 questions on 25 topics**, from taxes and housing to China and free
+  speech. Every question names a concrete policy, says which case to picture
+  (a scope line), defines its terms, and gives sourced background facts where
+  a number matters. Tapping an answer shows a plain statement of what you'd be
+  saying, so you can check it before moving on.
+- **Six formats:** a ladder of positions (363 questions), exception follow-ups
+  that ask about specific cases on one screen (27 questions, 113 cases),
+  two-goal tradeoffs (34), how-often questions (25), agree/disagree with a
+  defined statement (14) and factual beliefs (12). That's 561 scored answers.
+- **Three lengths:** Quick (123 questions, about 30 minutes), Standard (172:
+  a 22-question core plus 3 of 9 balanced blocks, about 45 minutes) and
+  Everything (all 475, about 2 hours, in several sittings).
+- "I don't know", "None of these fit" and Skip never count as a middle answer.
 
-**ANES 2024 bifactor model** (`model/params_anes.json`, see
-[`reports/anes/RESULTS.md`](reports/anes/RESULTS.md)). One general left–right
-factor (reliability .95) plus 9 specific dimensions measured as deviations from
-it. Predicting held-out answers, it improves on the "average American" baseline
-by 15.3%, against 11.3% for a compass-style two-axis model and 6.9% for knowing
-someone's party and liberal/conservative label. With no party questions, it
-predicts the 2024 vote (AUC .969 from the general factor alone) better than
-party identification does (.964).
+## How scoring works
 
-**GSS 2016–2024 model** (v0.1.0-gss):
-See [`reports/RESULTS.md`](reports/RESULTS.md). Headline: predicting held-out
-answers, the 7-dimension model improves on the "average American" baseline by
-16.6%, against 10.3% for a two-axis compass-style model and 5.2% for knowing
-someone's party and liberal/conservative label.
+Every rule here is in `app/src/app.js` and mirrored line for line in
+`sim/evaluate.py`.
 
-The seven dimensions found in the data:
+1. **Keys are set by hand.** `items/keying.txt` says which axes each question
+   counts toward and in which direction. About 7 in 10 count toward the
+   overall left–right score, almost all count toward an issue axis, and about
+   80 count toward two.
+2. **Answers map to a straight line.** On a question with n ordered answers,
+   answer c scores `2c/(n−1) − 1`, from −1 to +1, times the key's sign.
+3. **An axis score is the average** of the answers keyed to it, shown from
+   −100 to +100. Two axes, Free speech and Federalism, weight answers that
+   favor the left's and the right's causes equally, so the score reflects the
+   principle rather than which side's cases came up.
+4. **Scores appear only with 5 or more answers** on that axis. Each one shows
+   a shaded range: an 80% band (±1.28 standard errors) whose spread is pulled
+   toward a typical spread when there are few answers, so a score built on 5
+   answers is visibly less certain than one built on 30.
+5. **Closest matches** compare your scores with 84 reference profiles: 19
+   parties and factions today, Pew's 9 voter types, 16 presidents (placed from
+   their record in office), 20 groups from US history, 10 ideologies and 10
+   parties abroad. 19 of them (13 of today's parties and factions, 5
+   presidents and 1 historical group) are placed by answering every question
+   the way their members do in the politician simulation below; the rest are
+   placed by hand on each axis from their documented positions, and the
+   results page says which is which.
 
-1. **ECON**: redistribution and role of government
-2. **SPEND**: domestic spending priorities
-3. **CULT**: moral traditionalism (abortion, sexuality, end of life)
-4. **GENDER**: traditional gender roles
-5. **GROUP**: race, immigration and law-and-order
-6. **TOLER**: civil-liberties tolerance (nearly independent of economics)
-7. **TRUST**: institutional confidence (not a left–right trait at all)
+The 31 axes, in eight families:
 
-Known gaps (no foreign policy, trade, AI, democratic norms or populism yet)
-are in [`docs/limitations.md`](docs/limitations.md).
-
-**Question bank (drafted 2026-10-12).** The quiz's own questions are written:
-475 questions in `items/drafts/`, covering 296 subtopics and 31 candidate
-axes, each one a concrete position with a scope line, definitions, sourced
-facts and exception follow-ups where edge cases matter. They are drafts: the
-next step is two-sided review and think-aloud interviews (kit in `review/`),
-then pilots ([`docs/question-bank-plan.md`](docs/question-bank-plan.md) §8–9).
-The quiz site (`app/`, "Where You Stand") is ready to deploy on Netlify:
-home page with three lengths, provisional scores on 31 axes, a 2D map,
-closest of 84 parties, presidents, movements and ideologies, share/compare links and an About page
-(details in [`app/README.md`](app/README.md)).
-
-## Layout
-
-| Path | What |
+| Family | Axes |
 |---|---|
-| `items/gss_crosswalk.csv` | Every GSS item used, its recode and which end is "high" |
-| `items/anes_crosswalk.csv`, `items/anes_wording.csv` | ANES 2024 items: recodes, keying, verbatim questionnaire wording |
-| `pipeline/step3_anes_dimensionality.py`, `pipeline/step4_anes_models.py` | ANES factor analysis; model comparison and bifactor fit |
-| `pipeline/bifactor.py` | Bifactor graded response model (EM with dimension reduction) |
-| `items/item_inventory.csv` | Candidate items from Pew 2026 and ANES 2024 with exact wording and verification status |
-| `pipeline/` | Python: streaming .rda reader, polychoric correlations, graded response model (EM), scoring |
-| `pipeline/step1_dimensionality.py` | Polychoric matrix, parallel analysis, EFA 1–8 factors |
-| `pipeline/step2_fit_and_validate.py` | Fit, held-out prediction vs baselines, reliability, vote AUC, norms |
-| `model/params.json` | Item parameters, latent correlations, national norms: the scorer's input |
-| `scorer/` | TypeScript scorer for the website, tested against the Python reference |
-| `tests/` | Simulation recovery test |
-| `reports/` | All outputs, including `RESULTS.md` |
-| `scripts/` + `.github/workflows/fetch-data.yml` | Data fetching (see `DATA.md`) |
-| `docs/question-bank-plan.md`, `items/blueprint.csv` | The full plan: 25 topic areas, 294 subtopics, 469 draft questions, 29 candidate axes (31 after the October 2026 simulation fixes), pilot design and decision rules |
-| `docs/item-writing-standard.md` | How every quiz question must be written: positions not agreement, scope + exceptions, definitions, no party cues |
-| `docs/how-many-dimensions.md` | The rule for deciding how many axes to report |
-| `items/drafts/` | **The full draft question bank**: 475 original questions (561 scored units), revised after a full review (`reports/question_review.md`) across all 25 topic areas, one file per area |
-| `items/modules/` | Intro, priorities, comparison groups, quality checks and optional about-you questions |
-| `scripts/validate_items.py`, `scripts/coverage.py`, `scripts/audit_items.py` | Rule checker, coverage against the blueprint, balance audit (`reports/item_audit.md`) |
-| `review/` | Reviewer kit for the two-sided review and think-aloud interviews: readable packet, fill-in sheet, protocol |
-| `items/pilot_design.json` | Planned-missing pilot design: link block + 3 of 9 balanced blocks per person |
-| `docs/preregistration.md` | Every pilot decision rule and threshold, fixed before data |
-| `app/` | The pilot quiz app (static site); `server/` has a free Google Sheets collector; `scripts/pilot_responses.py` turns responses into analysis files with quality flags |
-| `docs/` | Privacy notice, limitations |
+| Economy | Taxes and redistribution · Business and labor rules · Health care and retirement · Housing and growth · Trade |
+| Environment and technology | Environment and energy · Technology and AI · Privacy |
+| Morals and culture | Abortion and moral issues · Sexuality and gender identity · Religion in public life · Family and gender roles |
+| Identity and nation | Race and equity · Immigration · National identity |
+| Order and liberty | Crime and policing · Guns · Drugs and vice laws · Health and safety rules · Free speech |
+| Government and trust | Checks on power · Elections · Trust in government · Trust in experts and media · Populism · Federalism · Education |
+| The world | Global engagement · Use of force · China |
+| Values | Underlying values |
+
+## How it's checked without survey data
+
+There are no real respondents yet, so the checks test whether the quiz turns
+known positions into the right scores. They can't show how real people
+answer.
+
+- **Politician simulation** (`sim/`): 135 major US politicians answer every
+  question from their public record (11 faction templates plus individual
+  overrides). Expectations were written before scoring. Current results: the
+  overall score separates the parties almost perfectly (AUC .9997); 20 of 20
+  expected within-party orderings hold; 398 of 442 expected axis signs hold;
+  the expected group is the top match for 119 of 135 politicians and in the
+  top five for 133.
+- **Roll-call check** (`sim/voteview_check.py`): for the 79 simulated
+  politicians who served in Congress since 1997, the simulated overall score
+  correlates r = .93 with DW-NOMINATE's first dimension from Voteview. The
+  biggest gaps are known roll-call blind spots: NOMINATE rates Ocasio-Cortez,
+  Omar, Tlaib and Pressley as moderate Democrats because they sometimes vote
+  no alongside Republicans when a bill doesn't go far enough (Voteview has
+  written up why), and it puts Rand and Ron Paul near the far right. A few
+  centrist Democrats (Cuellar, Tester, Gottheimer) also land further left in
+  their votes than in the quiz, and are flagged for review.
+- **Question rules** (`scripts/validate_items.py`): word limits, a scope line,
+  no party cues, every answer statement specific, every fact sourced and dated.
+  0 errors; the 101 warnings are mostly reading level above grade 8.
+- **Balance audit** (`reports/item_audit.md`): where the status quo sits on
+  each ladder, lopsided answer wording, near-duplicate questions.
+- **Browser tests** (`tests/test_app.py`): every length clicked through end to
+  end, scoring checked against the Python port, accessibility checked with
+  axe-core (WCAG 2.2 AA, light and dark, phone and desktop widths) under the
+  site's content security policy.
+
+## Privacy
+
+Answers stay on the device unless the person ticks an unticked-by-default box
+to save them anonymously, and nothing is saved for anyone who says they're
+under 18. Saved answers carry a random code, never a name, email or IP
+address. Details in [`docs/privacy-notice.md`](docs/privacy-notice.md).
+
+## Status
+
+The question bank is a draft that has had three full passes (an ambiguity
+pass, an accuracy pass and an overhaul; see `scripts/revisions/`). It hasn't
+been taken by real respondents at scale. The next steps, if it ever gets them,
+are in [`docs/question-bank-plan.md`](docs/question-bank-plan.md) §8–9 and
+[`docs/preregistration.md`](docs/preregistration.md); the reviewer kit is in
+`review/`.
+
+### The national survey models are separate
+
+Before the quiz bank existed, this repo fitted models to the General Social
+Survey (2016–2024) and ANES 2024 to see how many dimensions American opinion
+really has ([`reports/RESULTS.md`](reports/RESULTS.md),
+[`reports/anes/RESULTS.md`](reports/anes/RESULTS.md)). They found one strong
+general left–right factor plus several weaker specific ones, which shaped the
+quiz's overall score and its axis families. **The site doesn't use those
+models:** its questions aren't the surveys' questions, so the quiz scores with
+the hand-set keys above. `model/` and `scorer/` hold the survey models and a
+TypeScript scorer for them.
 
 ## Run it
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 scripts/restore_data.py gss          # after the data Action has run once
-python3 pipeline/step0_extract_gss.py
-python3 pipeline/step1_dimensionality.py
-python3 pipeline/step2_fit_and_validate.py   # ~10 min
-python3 -m pytest -q tests/
-python3 scripts/validate_items.py           # draft quiz items
-# ANES (download it yourself into data/raw/anes/, see DATA.md)
-python3 pipeline/step3_anes_dimensionality.py
-python3 pipeline/step4_anes_models.py        # ~12 min
-python3 scorer/make_fixtures.py params.json fixtures.json
-python3 scorer/make_fixtures.py params_anes.json fixtures_anes.json
-npm test                                     # Node 22.18+
+npm install                               # Node 22.18+; also installs axe-core for the tests
+
+# rebuild the question bank from its sources, then the site (in this order)
+python3 scripts/revisions/statements/run_all.py
+python3 scripts/revisions/rev_2026_10_15_clarity.py
+python3 scripts/revisions/rev_2026_12_06_ambiguity.py
+python3 scripts/revisions/rev_2026_12_06_accuracy.py
+python3 scripts/revisions/rev_2026_12_06_overhaul.py
+python3 scripts/build_app.py              # writes app/dist; open app/dist/index.html
+
+# checks
+python3 scripts/validate_items.py
+python3 scripts/coverage.py
+python3 scripts/audit_items.py
+python3 sim/evaluate.py > sim/out/evaluation.txt
+python3 sim/voteview_check.py             # needs the data branch's Voteview file
+npm test
+python3 -m pytest -q tests/               # about 5 minutes, includes browser tests
 ```
 
-## Data
+Deploying on Netlify, and downloading saved responses, are covered in
+[`app/README.md`](app/README.md).
 
-See [`DATA.md`](DATA.md). Public sources are fetched by a GitHub Action onto
-the `data` branch; ANES and Pew need a login, so they're pushed by hand with
-`scripts/push_local_data.sh` (private repo only).
+## Layout
+
+| Path | What |
+|---|---|
+| `items/drafts/` | The question bank: one file per topic, plus `core_v0.json` |
+| `items/blueprint.csv`, `items/coverage.csv` | Subtopics each topic must cover, and what's written |
+| `items/keying.txt` | Which axes each question counts toward, and in which direction |
+| `items/statements/` | The "what you'd be saying" line for every answer |
+| `items/modules/` | Intro, priorities, comparison groups, quality checks, optional about-you questions, the Quick selection |
+| `items/pilot_design.json` | The core plus 9 balanced blocks behind the Standard length |
+| `scripts/revisions/` | Every change to the bank, as scripts that rebuild it from source |
+| `scripts/build_app.py` | Builds the site into `app/dist` |
+| `scripts/validate_items.py`, `coverage.py`, `audit_items.py` | Question rules, coverage, balance audit |
+| `app/` | The site: `src/app.js`, `src/style.css`, `src/config.js` |
+| `netlify/functions/` | Saving responses (`submit.mjs`) and downloading them (`export.mjs`) |
+| `scripts/download_responses.py`, `scripts/pilot_responses.py` | Download saved responses; turn them into analysis files |
+| `sim/` | Politician simulation and the Voteview check |
+| `review/` | Reviewer packet and sheet for two-sided review |
+| `docs/` | Writing standard, question-bank plan, preregistration, privacy notice, limitations |
+| `pipeline/`, `model/`, `scorer/`, `reports/` | The national survey models (not used by the site) |
+| `DATA.md`, `scripts/fetch_public_data.py`, `.github/workflows/` | Survey and Voteview data, fetched onto the `data` branch |
 
 ## Licenses
 

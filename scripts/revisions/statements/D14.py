@@ -7,28 +7,30 @@ from statement_kit import S, trade, existing, write, write_clarity  # noqa: E402
 C, T = {}, {}
 
 C["legal_immigration_level"] = {
-    "why": "Ambiguity pass: 'about' figures left numbers like 750,000 or 1.25 million with no option. The ranges now cover every number.",
+    "why": "Ambiguity pass: 'about' figures left numbers like 750,000 or 1.25 million with no option. The ranges now cover every number. Overhaul: today's level is about 1.3 million (1.36 million in 2024, 1.32 million in 2025), so the ranges were recentered on it.",
     "options": {
-        "1": "1.2 million to just under 2 million",
-        "2": "800,000 to 1.2 million, around today's level",
-        "3": "250,000 to just under 800,000",
+        "1": "1.5 million to just under 2 million",
+        "2": "1 million to just under 1.5 million, around today's level",
+        "3": "250,000 to just under 1 million",
+        "0": "2 million or more",
     },
+    "context": "About 1.3 million people got green cards in each of 2024 and 2025.",
 }
 T["legal_immigration_level"] = [
     S("Raise permanent legal immigration to 2 million or more a year.",
-      yes=["Doubling or more permanent legal immigration"],
-      no=["Keeping it at about 1 million", "Cutting legal immigration"]),
-    S("Raise permanent legal immigration to between 1.2 and 2 million a year.",
-      yes=["An increase of roughly 20% to 99% in green cards"],
-      no=["Doubling legal immigration", "Keeping or cutting it"]),
-    S("Keep permanent legal immigration around today's level, 800,000 to 1.2 million a year.",
-      yes=["Today's level of permanent legal immigration"],
-      no=["Raising it above 1.2 million", "Cutting it below 800,000"]),
-    S("Cut permanent legal immigration to between 250,000 and 800,000 a year.",
-      yes=["Cutting green cards by roughly 20% to 75%"],
+      yes=["Raising green cards by half or more from about 1.3 million"],
+      no=["Keeping today's level", "Cutting legal immigration"]),
+    S("Raise permanent legal immigration to between 1.5 and 2 million a year.",
+      yes=["A moderate increase from today's 1.3 million"],
+      no=["2 million or more", "Keeping or cutting today's level"]),
+    S("Keep permanent legal immigration around today's level, 1 to 1.5 million a year.",
+      yes=["About 1.3 million green cards a year, as now"],
+      no=["Raising it to 1.5 million or more", "Cutting it below 1 million"]),
+    S("Cut permanent legal immigration to between 250,000 and 1 million a year.",
+      yes=["Cutting green cards by roughly a quarter to four-fifths"],
       no=["Keeping today's level", "Deeper cuts below 250,000"]),
     S("Cut permanent legal immigration below 250,000 a year.",
-      yes=["Cutting permanent legal immigration by three-quarters or more"],
+      yes=["Cutting permanent legal immigration by more than four-fifths"],
       no=["Today's level"]),
 ]
 
@@ -294,6 +296,11 @@ T["english_official"] = [
       yes=["English-only ballots, forms and services"], no=["Government services in other languages"]),
 ]
 
+C["citizens_first"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should US citizens get first choice over green card holders for jobs and government benefits?",
+    "scope": "Green card holders are legal permanent residents. People without legal status are not part of this question.",
+}
 T["citizens_first"] = [
     S("Legal immigrants should be treated the same as citizens for jobs and benefits.",
       yes=["Equal access to jobs and benefits for green card holders"], no=["Citizen preferences"]),

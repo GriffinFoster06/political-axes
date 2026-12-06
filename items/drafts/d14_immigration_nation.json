@@ -15,20 +15,21 @@
    "scope": "Permanent legal immigration only, not temporary visas or refugees.",
    "options": [
     "2 million or more",
-    "1.2 million to just under 2 million",
-    "800,000 to 1.2 million, around today's level",
-    "250,000 to just under 800,000",
+    "1.5 million to just under 2 million",
+    "1 million to just under 1.5 million, around today's level",
+    "250,000 to just under 1 million",
     "Fewer than 250,000"
    ],
    "high_pole": "fewer",
    "facts": [
     {
-     "claim": "Roughly 1.0-1.2 million lawful permanent residents admitted per year in recent fiscal years",
-     "source": "DHS Office of Homeland Security Statistics, Yearbook of Immigration Statistics",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "1.36 million green cards in fiscal 2024 and 1.32 million in fiscal 2025",
+     "source": "DHS Office of Homeland Security Statistics; Pew Research Center (June 2026)",
+     "checked": "2026-12-06",
+     "verify": false
     }
-   ]
+   ],
+   "context": "About 1.3 million people got green cards in each of 2024 and 2025."
   },
   {
    "id": "temp_workers_seasonal",
@@ -138,10 +139,10 @@
    "high_pole": "skills",
    "facts": [
     {
-     "claim": "Family-sponsored and immediate-relative categories account for roughly 60-65% of new green cards",
-     "source": "DHS Yearbook of Immigration Statistics",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Family-sponsored categories were 66.8% of green cards in fiscal 2025",
+     "source": "DHS Office of Homeland Security Statistics via USAFacts",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -526,8 +527,8 @@
     "IMMIG"
    ],
    "format": "position",
-   "stem": "Should US citizens get preference over legal immigrants for jobs and government benefits?",
-   "scope": "Legal permanent residents, not people without legal status.",
+   "stem": "Should US citizens get first choice over green card holders for jobs and government benefits?",
+   "scope": "Green card holders are legal permanent residents. People without legal status are not part of this question.",
    "options": [
     "No; legal immigrants should be treated the same",
     "Only for government jobs",

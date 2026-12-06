@@ -124,72 +124,35 @@ Stem word overlap (Jaccard) of 0.5 or more. Usually intended pairs (e.g. the sam
 
 ## 4. Facts and definitions still to verify against a primary source
 
-- [ ] `abortion_rule` definition of *viability* (American College of Obstetricians and Gynecologists, periviability guidance)
-- [ ] `min_wage`: Federal minimum wage is $7.25/hour, unchanged since July 24, 2009 (US Department of Labor, Wage and Hour Division)
-- [ ] `handgun_purchase`: Federal background checks are required for sales by federally licensed dealers, not most private sales (Gun Control Act of 1968; Brady Handgun Violence Prevention Act (1993); ATF)
-- [ ] `status_policy`: Pew estimates 14 million unauthorized immigrants as of July 2023 (a record), with a likely decline of up to 1 million in the first half of 2025; DHS estimated about 11 million for January 2022 (Pew Research Center, 'U.S. Unauthorized Immigrant Population Reached a Record 14 Million in 2023' (Aug 21, 2025); DHS Office of Homeland Security Statistics)
-- [ ] `low_income_tax`: Roughly 40% of US households owe no federal income tax in a typical year (Tax Policy Center, 'Who doesn't pay federal income tax?' (annual estimates))
-- [ ] `wealth_tax`: Households with net worth above $50 million are roughly 0.05%-0.1% of US households (Federal Reserve Survey of Consumer Finances; Saez & Zucman wealth tax estimates)
-- [ ] `estate_tax_level`: Fewer than 0.1% of estates owe federal estate tax (Joint Committee on Taxation; Tax Policy Center estimates)
-- [ ] `child_benefit_level`: Child Tax Credit $2,200 per child from tax year 2025, indexed for inflation; refundable portion limited and requires earned income (Public Law 119-21 (2025); IRS)
-- [ ] `deficit_approach`: FY2025 federal deficit about $1.8 trillion (Congressional Budget Office, Monthly Budget Review (Oct 2025))
-- [ ] `right_to_work`: 26 states have right-to-work laws (Michigan repealed its law effective Feb 2024) (National Conference of State Legislatures; Michigan Public Act 8 of 2023)
-- [ ] `licensing`: About 20-22% of employed people held an active professional certification or license, mostly government-required licenses (US Bureau of Labor Statistics, Current Population Survey (certification and licensing))
-- [ ] `medicaid_work`: Public Law 119-21 requires expansion adults 19-64 to show 80 hours/month of work, community service, or school, with exemptions; states must implement by Jan 1, 2027 (Public Law 119-21 (2025), sec. 71119; KFF)
-- [ ] `immigrant_health_benefits`: Most lawful permanent residents face a 5-year bar before federal Medicaid eligibility; unauthorized immigrants are eligible only for emergency Medicaid (Personal Responsibility and Work Opportunity Reconciliation Act of 1996; KFF)
-- [ ] `rent_vouchers`: Only about 1 in 4 households eligible for federal rental assistance receives it (Center on Budget and Policy Priorities analysis of HUD data)
-- [ ] `border_device_search`: CBP basic device searches need no suspicion; advanced (forensic) searches need reasonable suspicion or national security concern (CBP Directive 3340-049A (2018))
-- [ ] `minors_transition`: United States v. Skrmetti (June 2025) upheld Tennessee's ban; about 27 states restrict gender-transition care for minors (605 U.S. ___ (2025); KFF / Movement Advancement Project tracking)
-- [ ] `ten_commandments`: Louisiana (2024), Arkansas and Texas (2025) passed classroom display laws; federal courts have blocked some (State statutes; Roake v. Brumley (5th Cir.))
-- [ ] `legal_immigration_level`: Roughly 1.0-1.2 million lawful permanent residents admitted per year in recent fiscal years (DHS Office of Homeland Security Statistics, Yearbook of Immigration Statistics)
-- [ ] `skills_vs_family`: Family-sponsored and immediate-relative categories account for roughly 60-65% of new green cards (DHS Yearbook of Immigration Statistics)
-- [ ] `gun_purchase_age`: 18 U.S.C. 922(b)(1): dealers may not sell handguns to under-21 or long guns to under-18 (18 U.S.C. sec. 922(b)(1))
-- [ ] `aid_in_dying`: Medical aid in dying authorized in about 12-13 jurisdictions including DC; New York and Illinois enacted laws in 2025-26 (Death with Dignity National Center; news reports (Dec 2025))
-- [ ] `ballot_measures`: 26 states provide for statewide citizen-initiated ballot measures or popular referendums; no national initiative process (Ballotpedia; National Conference of State Legislatures)
-- [ ] `defense_spending`: US national defense spending about $0.9-1.0 trillion in FY2026 including 2025 reconciliation funds; exceeds the next ~9 countries combined (CBO; SIPRI Military Expenditure Database; Peter G. Peterson Foundation)
-- [ ] `foreign_aid_level`: US foreign aid historically about 1% of federal outlays (KFF; Congressional Research Service)
-- [ ] `international_courts`: The US signed but did not ratify the Rome Statute and withdrew its signature in 2002; sanctions on ICC officials imposed in 2020 and 2025 (UN Treaty Collection; Executive Order 14203 (2025))
+None.
 
 ## 5. Reading level above grade 9 (stem + scope)
 
 The Flesch-Kincaid formula overcounts long common words like 'government' and 'organizations', so many of these read fine aloud. Think-aloud interviews decide; rewrite any that people misread.
 
-104 of 475 items.
+97 of 475 items.
 
 | Item | Grade |
 |---|---|
-| `reparations` | 14.8 |
-| `tradition_wisdom` | 14.5 |
-| `auto_registration` | 13.9 |
-| `platform_liability` | 13.3 |
 | `church_state_tradeoff` | 13.1 |
 | `ai_regulation_level` | 12.8 |
-| `environmental_justice` | 12.7 |
-| `progress_by_questioning` | 12.6 |
 | `surveillance_tradeoff` | 12.6 |
-| `trust_military` | 12.2 |
-| `citizens_first` | 12.1 |
-| `mortgage_deduction` | 12.0 |
-| `trust_university_research` | 11.8 |
-| `hidden_power` | 11.7 |
-| `gov_buys_data` | 11.6 |
+| `reparations` | 12.3 |
+| `environmental_justice` | 11.9 |
 | `public_ownership` | 11.5 |
 | `noncitizen_local_voting` | 11.5 |
-| `prosecute_opponents` | 11.5 |
-| `sacred_limits` | 11.5 |
 | `trust_vote_count` | 11.5 |
-| `ai_licensing` | 11.5 |
 | `gov_role_values_rev` | 11.4 |
-| `economy_rigged` | 11.4 |
-| `pace_of_change` | 11.2 |
+| `trust_university_research` | 11.4 |
+| `auto_registration` | 11.4 |
+| `prosecute_opponents` | 11.2 |
 | `trust_scientists` | 11.2 |
 | `dei_offices` | 11.2 |
 | `regulation_tradeoff` | 11.2 |
-| `library_explicit` | 11.1 |
-| `industrial_policy` | 11.1 |
-| `gov_big_projects` | 11.1 |
 | `allies_tradeoff` | 10.9 |
+| `ai_licensing` | 10.9 |
 | `pardon_allies` | 10.9 |
+| `gov_buys_data` | 10.8 |
 | `local_police_cooperation` | 10.8 |
 | `outbreak_gov_mandate` | 10.8 |
 | `trust_public_health` | 10.8 |
@@ -197,20 +160,23 @@ The Flesch-Kincaid formula overcounts long common words like 'government' and 'o
 | `immigrant_selection_culture` | 10.7 |
 | `warrant_tradeoff` | 10.7 |
 | `inheritance_principle` | 10.7 |
+| `industrial_policy` | 10.7 |
 | `gov_role_values` | 10.7 |
+| `trust_military` | 10.6 |
 | `wall_street_vs_workers` | 10.5 |
 | `people_selfish` | 10.5 |
 | `private_prisons` | 10.5 |
 | `medicare_means_test` | 10.5 |
 | `buy_american` | 10.4 |
+| `economy_rigged` | 10.4 |
 | `qualified_immunity` | 10.4 |
 | `proof_of_citizenship` | 10.4 |
 | `local_redlining_compensation` | 10.4 |
 | `lgbt_nondiscrimination` | 10.3 |
-| `harm_only` | 10.2 |
 | `faith_charities` | 10.2 |
 | `ai_open_release` | 10.2 |
 | `algorithm_bias_testing` | 10.1 |
+| `hidden_power` | 10.0 |
 | `gov_services_work` | 10.0 |
 | `hate_crime_sentences` | 9.9 |
 | `weigh_foreigners` | 9.9 |
@@ -237,6 +203,7 @@ The Flesch-Kincaid formula overcounts long common words like 'government' and 'o
 | `precaution_tradeoff` | 9.5 |
 | `courts_vs_majority` | 9.5 |
 | `teach_institutional_racism` | 9.4 |
+| `mortgage_deduction` | 9.4 |
 | `campaign_spending` | 9.4 |
 | `vouchers_religious_schools` | 9.4 |
 | `facial_recognition` | 9.4 |
@@ -254,12 +221,14 @@ The Flesch-Kincaid formula overcounts long common words like 'government' and 'o
 | `emergency_funding_cases` | 9.3 |
 | `trust_fed_honest` | 9.2 |
 | `misconduct_records` | 9.2 |
+| `library_explicit` | 9.2 |
 | `workplace_monitoring` | 9.2 |
 | `wealth_tax` | 9.2 |
 | `handgun_purchase` | 9.2 |
 | `campus_speech_codes` | 9.2 |
 | `gov_misinformation` | 9.1 |
 | `liberty_vs_order` | 9.1 |
+| `platform_liability` | 9.1 |
 | `balanced_budget_amendment` | 9.1 |
 | `preexisting_conditions` | 9.1 |
 

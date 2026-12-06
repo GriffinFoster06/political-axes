@@ -143,10 +143,10 @@
    "high_pole": "stricter",
    "facts": [
     {
-     "claim": "Public Law 119-21 requires expansion adults 19-64 to show 80 hours/month of work, community service, or school, with exemptions; states must implement by Jan 1, 2027",
-     "source": "Public Law 119-21 (2025), sec. 71119; KFF",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "Expansion adults 19-64 must show 80 hours a month of work, service or school, with exemptions; states must start by Jan. 1, 2027",
+     "source": "P.L. 119-21 (2025), sec. 71119; KFF",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -441,22 +441,21 @@
    "format": "position",
    "stem": "Which immigrants should be able to get Medicaid if their incomes are low enough?",
    "scope": "Emergency room care is always available to everyone and is not part of this question.",
-   "context": "Today most green card holders must wait 5 years. People without legal status are not eligible.",
+   "context": "Today green card holders usually must wait 5 years. Since October 2026, refugees, asylees and most other immigrants without green cards are not eligible, nor are people without legal status.",
    "options": [
     "Everyone living here, whatever their legal status",
     "Legal immigrants right away, plus children whatever their status",
-    "Most legal immigrants after 5 years, as today",
+    "Green card holders after 5 years, as today",
     "Legal immigrants only after 10 years or more",
     "Citizens only"
    ],
    "high_pole": "citizens only",
    "facts": [
     {
-     "claim": "Most lawful permanent residents face a 5-year bar before federal Medicaid eligibility; unauthorized immigrants are eligible only for emergency Medicaid",
-     "source": "Personal Responsibility and Work Opportunity Reconciliation Act of 1996; KFF",
-     "checked": "2026-10-12",
-     "verify": true,
-     "note": "Public Law 119-21 (2025) narrows Medicaid eligibility for some lawfully present immigrants from late 2026; confirm and adjust context."
+     "claim": "From Oct. 1, 2026, federal Medicaid and CHIP limited to green card holders (usually after a 5-year wait), Cuban and Haitian entrants and COFA migrants; refugees and asylees without green cards lose eligibility",
+     "source": "P.L. 119-21 sec. 71109; KFF (Sept. 2026)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },

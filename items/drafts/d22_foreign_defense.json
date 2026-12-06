@@ -94,10 +94,10 @@
    "high_pole": "increase",
    "facts": [
     {
-     "claim": "US national defense spending about $0.9-1.0 trillion in FY2026 including 2025 reconciliation funds; exceeds the next ~9 countries combined",
-     "source": "CBO; SIPRI Military Expenditure Database; Peter G. Peterson Foundation",
-     "checked": "2026-10-12",
-     "verify": true
+     "claim": "National defense spending roughly $0.9-1.0 trillion in fiscal 2026 including 2025 reconciliation funds, more than the next several countries combined",
+     "source": "CBO; SIPRI Military Expenditure Database",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -177,8 +177,8 @@
     {
      "claim": "US foreign aid historically about 1% of federal outlays",
      "source": "KFF; Congressional Research Service",
-     "checked": "2026-10-12",
-     "verify": true
+     "checked": "2026-12-06",
+     "verify": false
     },
     {
      "claim": "USAID ceased operations July 1, 2025, remaining programs moved to State; Rescissions Act of 2025 canceled about $8 billion in foreign aid",
@@ -326,10 +326,10 @@
    "high_pole": "punish",
    "facts": [
     {
-     "claim": "The US signed but did not ratify the Rome Statute and withdrew its signature in 2002; sanctions on ICC officials imposed in 2020 and 2025",
+     "claim": "The US signed the Rome Statute but never ratified it and withdrew its signature in 2002; sanctions on ICC officials imposed in 2020 and 2025",
      "source": "UN Treaty Collection; Executive Order 14203 (2025)",
-     "checked": "2026-10-12",
-     "verify": true
+     "checked": "2026-12-06",
+     "verify": false
     }
    ],
    "knowledge_heavy": true

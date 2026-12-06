@@ -117,10 +117,10 @@
    "high_pole": "fewer",
    "facts": [
     {
-     "claim": "Only about 1 in 4 households eligible for federal rental assistance receives it",
+     "claim": "Only about 1 in 4 households eligible for federal rental assistance receive it",
      "source": "Center on Budget and Policy Priorities analysis of HUD data",
-     "checked": "2026-10-12",
-     "verify": true
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -247,7 +247,7 @@
    ],
    "format": "position",
    "stem": "Should homeowners be able to deduct mortgage interest from their federal income taxes?",
-   "scope": "Today this deduction mostly benefits higher-income homeowners who itemize.",
+   "scope": "Today this tax break mostly helps higher-income homeowners who list their deductions.",
    "options": [
     "No; end it",
     "Keep it, but only for mortgages smaller than today's $750,000 limit",
