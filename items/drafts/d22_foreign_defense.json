@@ -463,6 +463,38 @@
     "Yes, by any means, including economic or military pressure"
    ],
    "high_pole": "any means"
+  },
+  {
+   "id": "china_students",
+   "subtopic": "China: students and human rights",
+   "axis": [
+    "HAWK"
+   ],
+   "format": "position",
+   "stem": "Should the US limit student visas for citizens of China?",
+   "scope": "Visas to study at US colleges and universities. Everyone would still go through today's background checks.",
+   "options": [
+    "No; treat them like students from any other country",
+    "Limit them only in fields tied to the military or advanced technology",
+    "Yes, sharply limit them in all fields"
+   ],
+   "high_pole": "sharply limit"
+  },
+  {
+   "id": "china_rights_sanctions",
+   "subtopic": "China: students and human rights",
+   "axis": [
+    "HAWK"
+   ],
+   "format": "position",
+   "stem": "Should the US use sanctions against China over human rights abuses?",
+   "scope": "Reported abuses such as forced labor and mass detention of Uyghurs in Xinjiang, and the crackdown on protest in Hong Kong.",
+   "options": [
+    "No; keep human rights out of US sanctions on China",
+    "Only targeted sanctions on the officials and companies directly involved",
+    "Broad sanctions on trade with China, even if prices rise in the US"
+   ],
+   "high_pole": "broad sanctions"
   }
  ]
 }

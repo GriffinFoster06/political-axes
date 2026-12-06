@@ -325,8 +325,8 @@
    -0.15
   ]
  ],
- "match_top1": 110,
- "match_top3": 126,
+ "match_top1": 119,
+ "match_top3": 125,
  "match_top5": 133,
  "match_miss5": [
   [
@@ -348,7 +348,7 @@
  ],
  "president_today_vs_record_rank": {
   "obama": 2,
-  "gwbush": 2,
+  "gwbush": 1,
   "bclinton": 1
  },
  "top_match_same_side": 122,
@@ -452,8 +452,8 @@
    "alpha": 0.983
   },
   "HOUSING": {
-   "items": 4,
-   "alpha": 0.706
+   "items": 8,
+   "alpha": 0.83
   },
   "TRADE": {
    "items": 11,
@@ -556,8 +556,8 @@
    "alpha": 0.889
   },
   "CHINA": {
-   "items": 6,
-   "alpha": 0.776
+   "items": 8,
+   "alpha": 0.85
   },
   "VALUES": {
    "items": 24,
@@ -988,6 +988,10 @@
    0.96
   ],
   [
+   "housing_permit_deadline",
+   0.92
+  ],
+  [
    "sports_betting",
    0.92
   ],
@@ -1100,10 +1104,6 @@
  ],
  "least_partisan_items": [
   [
-   "troops_abroad",
-   0.084
-  ],
-  [
    "sex_work_law",
    0.076
   ],
@@ -1126,6 +1126,10 @@
   [
    "food_additives",
    0.032
+  ],
+  [
+   "housing_permit_deadline",
+   0.031
   ],
   [
    "conscience_vs_law",
@@ -1164,7 +1168,7 @@
   "REDIS": 0.959,
   "REG": 0.938,
   "SOCINS": 0.919,
-  "HOUSING": 0.513,
+  "HOUSING": 0.431,
   "TRADE": -0.229,
   "ENV": 0.982,
   "TECH": 0.77,
@@ -1190,7 +1194,7 @@
   "EDUC": 0.991,
   "GLOBAL": 0.796,
   "HAWK": 0.521,
-  "CHINA": 0.525,
+  "CHINA": 0.61,
   "VALUES": 0.991
  },
  "most_correlated_pairs": [
@@ -1256,11 +1260,11 @@
   ]
  ],
  "eigen_share": [
-  0.663,
-  0.158,
-  0.113,
-  0.027,
-  0.011
+  0.664,
+  0.159,
+  0.116,
+  0.024,
+  0.01
  ],
  "spread": {
   "G": {
@@ -1284,9 +1288,9 @@
    "sd": 0.603
   },
   "HOUSING": {
-   "min": -0.83,
-   "max": 0.67,
-   "sd": 0.33
+   "min": -0.88,
+   "max": 0.58,
+   "sd": 0.321
   },
   "TRADE": {
    "min": -0.88,
@@ -1414,9 +1418,9 @@
    "sd": 0.389
   },
   "CHINA": {
-   "min": -0.56,
-   "max": 1.0,
-   "sd": 0.346
+   "min": -0.67,
+   "max": 0.92,
+   "sd": 0.362
   },
   "VALUES": {
    "min": -0.89,

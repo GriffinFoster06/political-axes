@@ -425,6 +425,7 @@ legend { float: left; width: 100%; font-weight: 700; margin-bottom: 6px; }
 .track .dot { position: absolute; top: 50%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--you); border: 2px solid var(--you-ink); z-index: 2; }
 .axis.big .track .dot { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
 .track .dot.other { background: var(--other); border-color: var(--surface); z-index: 1; }
+.track .range { position: absolute; top: -3px; bottom: -3px; background: var(--you); opacity: 0.28; border-radius: 4px; z-index: 1; }
 .track .dot.prev { background: transparent; border: 2px dashed var(--muted); z-index: 1; }
 .track .dot.grp { background: var(--surface); border: 3px solid var(--ink); z-index: 1; }
 .poles { display: flex; justify-content: space-between; gap: 12px; font-size: 0.78rem; color: var(--muted); margin-top: 4px; }

@@ -247,6 +247,42 @@ T["transit_vs_roads"] = [
       no=["Shifting money to transit"]),
 ]
 
+T["parking_minimums"] = [
+    S("Cities shouldn't require any parking for new homes; builders decide.",
+      yes=["Ending parking minimums everywhere"], no=["Required parking spaces for new homes"]),
+    S("No parking requirements within a half mile of frequent transit; keep them elsewhere.",
+      yes=["Ending parking minimums near train stations and frequent bus lines"], no=["Ending parking minimums everywhere", "Keeping parking minimums near transit"]),
+    S("Cities should keep requiring parking spaces for new homes everywhere.",
+      yes=["Parking minimums for all new homes and apartments"], no=["Ending parking minimums, even near transit"]),
+]
+
+T["transit_apartments"] = [
+    S("Allow apartment buildings of up to 5 stories on every street within a half mile of a train station.",
+      yes=["5-story apartments on house-only streets near stations"], no=["Keeping house-only zoning near stations"]),
+    S("Allow 5-story apartments near train stations only along main streets.",
+      yes=["Apartments on main streets near stations"], no=["Apartments on side streets of houses", "Keeping today's rules everywhere"]),
+    S("Keep each city's current height and zoning rules near train stations.",
+      yes=["Local height and zoning limits near stations"], no=["Allowing 5-story apartments where houses-only rules apply now"]),
+]
+
+T["housing_permit_deadline"] = [
+    S("Cities should decide housing permits within 60 days, or the permit is approved automatically.",
+      yes=["A 60-day deadline", "Automatic approval when cities miss it"], no=["Open-ended permit reviews"]),
+    S("Cities should decide housing permits within 60 days, but without automatic approval.",
+      yes=["A 60-day deadline"], no=["Automatic approval", "No deadline"]),
+    S("No fixed deadline for cities to decide on housing permits.",
+      yes=["Letting cities take as long as they need"], no=["A permit deadline"]),
+]
+
+T["infill_review"] = [
+    S("Exempt all housing in built-up neighborhoods from environmental reviews that can be used to delay it in court.",
+      yes=["Ending these reviews and lawsuits for housing in built-up areas"], no=["Full environmental review for that housing"]),
+    S("Exempt only projects of 20 homes or fewer, or homes for low-income families.",
+      yes=["Exemptions for small projects and low-income housing"], no=["Exempting larger market-rate projects", "No exemptions"]),
+    S("Keep the full environmental review for all housing.",
+      yes=["Environmental studies and lawsuits for every housing project"], no=["Exemptions for housing"]),
+]
+
 if __name__ == "__main__":
     write("D04", T)
     write_clarity("D04", C)

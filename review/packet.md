@@ -1060,6 +1060,48 @@ Cases:
 
 *Definition of "somewhat more to transit":* Moving less than a quarter of today's road money to transit.
 
+### `parking_minimums`  ·  position  ·  Permits and building rules
+
+**Should cities require new homes and apartment buildings to come with a minimum number of parking spaces?**
+
+*Rules that set a required number of off-street parking spaces per new home. Builders could still add as much parking as they want.*
+
+- A. No; builders decide how much parking to build, everywhere
+- B. No minimums within a half mile of frequent public transit; keep them elsewhere
+- C. Yes, keep parking minimums everywhere, including near transit
+
+*Definition of "frequent public transit":* A train station, or a bus line that comes at least every 15 minutes at busy times.
+
+### `transit_apartments`  ·  position  ·  Permits and building rules
+
+**Should apartment buildings of up to 5 stories be allowed within a half mile of train stations, even on streets that now allow only houses?**
+
+*Cities and suburbs. Buildings would still have to meet safety and building codes. This is about the rule you want, not which level of government sets it.*
+
+- A. Yes, on every street within a half mile
+- B. Only along main streets, not on side streets of houses
+- C. No; keep each city's current height and zoning rules
+
+### `housing_permit_deadline`  ·  position  ·  Permits and building rules
+
+**Should cities have to decide on permits for new housing within 60 days?**
+
+*Permits for homes and apartment buildings that meet every zoning and building rule.*
+
+- A. Yes, and the permit is approved automatically if the city misses the deadline
+- B. Yes, a 60-day deadline, but no automatic approval
+- C. No fixed deadline; cities take the time they need to review each permit
+
+### `infill_review`  ·  position  ·  Permits and building rules
+
+**Should new housing in built-up neighborhoods skip the long environmental reviews that opponents can use to delay it in court?**
+
+*State laws that can require long studies before building and let opponents sue. Projects would still have to follow pollution and safety laws.*
+
+- A. Yes, exempt all such housing
+- B. Exempt only projects of 20 homes or fewer, or homes reserved for low-income families
+- C. No; keep the full review for all housing
+
 ## D05 Environment & energy
 
 ### `net_zero_target`  ·  position  ·  Level of climate action and its cost
@@ -4854,6 +4896,26 @@ Cases:
 - B. Only if the people living there vote for it
 - C. Yes, through purchase or negotiation, even if local people object
 - D. Yes, by any means, including economic or military pressure
+
+### `china_students`  ·  position  ·  China: students and human rights
+
+**Should the US limit student visas for citizens of China?**
+
+*Visas to study at US colleges and universities. Everyone would still go through today's background checks.*
+
+- A. No; treat them like students from any other country
+- B. Limit them only in fields tied to the military or advanced technology
+- C. Yes, sharply limit them in all fields
+
+### `china_rights_sanctions`  ·  position  ·  China: students and human rights
+
+**Should the US use sanctions against China over human rights abuses?**
+
+*Reported abuses such as forced labor and mass detention of Uyghurs in Xinjiang, and the crackdown on protest in Hong Kong.*
+
+- A. No; keep human rights out of US sanctions on China
+- B. Only targeted sanctions on the officials and companies directly involved
+- C. Broad sanctions on trade with China, even if prices rise in the US
 
 ## D23 Education
 

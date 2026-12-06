@@ -75,9 +75,13 @@ the same tokens (`app/src/style.css`).
 
 ## Modes and results
 
-- **Quick** (~25 min, the default): `items/modules/quick.json`, about 100
-  questions covering every axis. **Standard** (~45 min): the link block plus
-  3 of 9 balanced blocks. **Everything** (~2 hours): all 469.
+- **Quick** (~30 min, the default): `items/modules/quick.json`, about 120
+  questions, chosen so every axis gets at least 5 scored answers (rebuilt by
+  `scripts/revisions/rev_2026_12_06_accuracy.py`). **Standard** (~45 min): the
+  link block plus 3 of 9 balanced blocks. **Everything** (~2 hours): all 475.
+- An axis is shown once it has **5 answers** (`MIN_N`, matched in
+  `sim/evaluate.py`), with a shaded band for its rough likely range (about 80%),
+  from how many answers it rests on and how much they agree.
 - **Scores** are provisional, from hand-set keys in `items/keying.txt`: each
   answer runs from −1 (first option) to +1 (last), times the key's direction
   for each axis it touches; an axis shows once it has 3+ answers.

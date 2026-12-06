@@ -207,6 +207,24 @@ T["acquire_territory"] = [
     S("The US should gain new territory by any means, including economic or military pressure.", yes=["Pressure or force to acquire territory"], no=["Limiting acquisition to consent"]),
 ]
 
+T["china_students"] = [
+    S("Students from China should be treated like students from any other country.",
+      yes=["No special limits on student visas for Chinese citizens"], no=["Limiting Chinese students by field or overall"]),
+    S("Limit student visas for Chinese citizens only in military or advanced technology fields.",
+      yes=["Field-specific limits for Chinese students"], no=["Limits in all fields", "No special limits"]),
+    S("Sharply limit student visas for Chinese citizens in all fields.",
+      yes=["Far fewer Chinese students at US colleges"], no=["Treating Chinese students like any others"]),
+]
+
+T["china_rights_sanctions"] = [
+    S("The US shouldn't use sanctions against China over human rights.",
+      yes=["No sanctions tied to Xinjiang or Hong Kong"], no=["Sanctions on Chinese officials or companies over abuses"]),
+    S("Use only targeted sanctions on the officials and companies directly involved in abuses.",
+      yes=["Sanctions on specific officials and companies"], no=["Broad trade sanctions", "No sanctions"]),
+    S("Use broad sanctions on trade with China over human rights, even if prices rise in the US.",
+      yes=["Broad trade sanctions over human rights"], no=["Limiting sanctions to specific officials and companies"]),
+]
+
 if __name__ == "__main__":
     write("D22", T)
     write_clarity("D22", C)

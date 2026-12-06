@@ -296,6 +296,77 @@
      "verify": false
     }
    ]
+  },
+  {
+   "id": "parking_minimums",
+   "subtopic": "Permits and building rules",
+   "axis": [
+    "HOUSING"
+   ],
+   "format": "position",
+   "stem": "Should cities require new homes and apartment buildings to come with a minimum number of parking spaces?",
+   "scope": "Rules that set a required number of off-street parking spaces per new home. Builders could still add as much parking as they want.",
+   "options": [
+    "No; builders decide how much parking to build, everywhere",
+    "No minimums within a half mile of frequent public transit; keep them elsewhere",
+    "Yes, keep parking minimums everywhere, including near transit"
+   ],
+   "definitions": [
+    {
+     "term": "frequent public transit",
+     "text": "A train station, or a bus line that comes at least every 15 minutes at busy times.",
+     "source": "descriptive"
+    }
+   ],
+   "high_pole": "keep minimums"
+  },
+  {
+   "id": "transit_apartments",
+   "subtopic": "Permits and building rules",
+   "axis": [
+    "HOUSING"
+   ],
+   "format": "position",
+   "stem": "Should apartment buildings of up to 5 stories be allowed within a half mile of train stations, even on streets that now allow only houses?",
+   "scope": "Cities and suburbs. Buildings would still have to meet safety and building codes. This is about the rule you want, not which level of government sets it.",
+   "options": [
+    "Yes, on every street within a half mile",
+    "Only along main streets, not on side streets of houses",
+    "No; keep each city's current height and zoning rules"
+   ],
+   "high_pole": "keep local rules"
+  },
+  {
+   "id": "housing_permit_deadline",
+   "subtopic": "Permits and building rules",
+   "axis": [
+    "HOUSING"
+   ],
+   "format": "position",
+   "stem": "Should cities have to decide on permits for new housing within 60 days?",
+   "scope": "Permits for homes and apartment buildings that meet every zoning and building rule.",
+   "options": [
+    "Yes, and the permit is approved automatically if the city misses the deadline",
+    "Yes, a 60-day deadline, but no automatic approval",
+    "No fixed deadline; cities take the time they need to review each permit"
+   ],
+   "high_pole": "no deadline"
+  },
+  {
+   "id": "infill_review",
+   "subtopic": "Permits and building rules",
+   "axis": [
+    "HOUSING"
+   ],
+   "format": "position",
+   "stem": "Should new housing in built-up neighborhoods skip the long environmental reviews that opponents can use to delay it in court?",
+   "scope": "State laws that can require long studies before building and let opponents sue. Projects would still have to follow pollution and safety laws.",
+   "options": [
+    "Yes, exempt all such housing",
+    "Exempt only projects of 20 homes or fewer, or homes reserved for low-income families",
+    "No; keep the full review for all housing"
+   ],
+   "high_pole": "keep the full review"
   }
  ]
 }

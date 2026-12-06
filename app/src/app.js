@@ -9,7 +9,7 @@
   var B = window.BANK;
   var CFG = window.QUIZ_CONFIG || {};
   var KEY = "wys_pilot_v1", HIST = "wys_history_v1", THEME = "wys_theme";
-  var BREAK_MS = 12 * 60 * 1000, SCREEN_CAP_MS = 5 * 60 * 1000, MIN_N = 3;
+  var BREAK_MS = 12 * 60 * 1000, SCREEN_CAP_MS = 5 * 60 * 1000, MIN_N = 5;
   var SEC_PER_SCREEN = 13;
   var screen = document.getElementById("screen");
   var metaEl = document.getElementById("meta");
@@ -270,7 +270,7 @@
 
   // ---------- home and instructions ----------
   var MODES = [
-    { id: "quick", title: "Quick", time: "about 25 min", n: function () { return B.quick.length; }, text: "The most telling questions on every topic." },
+    { id: "quick", title: "Quick", time: "about 30 min", n: function () { return B.quick.length; }, text: "The most telling questions on every topic." },
     { id: "pilot", title: "Standard", time: "about 45 min", n: function () { return B.design.link.length + 3 * Math.round(B.design.blocks.reduce(function (s, b) { return s + b.length; }, 0) / B.design.blocks.length); }, text: "More questions, sharper scores." },
     { id: "full", title: "Everything", time: "about 2 hours", n: function () { return Object.keys(B.items).length; }, text: "Every question. Take it in several sittings." },
   ];
@@ -851,7 +851,20 @@
     var out = {};
     Object.keys(acc).forEach(function (ax) { out[ax] = { v: acc[ax].s / acc[ax].w, n: acc[ax].n, parts: acc[ax].parts }; });
     Object.keys(BAL).forEach(function (ax) { if (out[ax]) balance(ax, out[ax]); });
+    Object.keys(out).forEach(function (ax) { spread(out[ax]); });
     return out;
+  }
+  // A rough likely range (about 80%) for each score, from how many answers it rests on and how
+  // much they agree. Each answer is treated as a noisy reading of one position; with few answers
+  // the spread is pulled toward a typical value (variance 0.36, worth 3 answers), so 3 identical
+  // answers still get a wide range. Without survey data this is a guide, not a calibrated interval.
+  function spread(o) {
+    var sw = 0, sw2 = 0, ss = 0;
+    o.parts.forEach(function (p) { sw += p.w; sw2 += p.w * p.w; });
+    if (!sw) return;
+    o.parts.forEach(function (p) { ss += p.w * Math.pow(p.s - o.v, 2); });
+    var ne = sw * sw / sw2, v = (ne * (ss / sw) + 3 * 0.36) / (ne + 3), half = 1.28 * Math.sqrt(v / ne);
+    o.lo = clamp(o.v - half); o.hi = clamp(o.v + half);
   }
   // Balanced axes (free speech, federalism): questions are tagged by which side the protective
   // answer helps. Left-coded and right-coded questions get equal total weight, so protecting only
@@ -921,7 +934,10 @@
   function bandIdx(v) { return v < CUTS[0] ? 0 : v < CUTS[1] ? 1 : v <= CUTS[2] ? 2 : v <= CUTS[3] ? 3 : 4; }
   function bandName(meta, k) { return k === 2 ? "In the middle" : BAND_NAMES[k] + lc(k < 2 ? meta.minus : meta.plus); }
   function bandText(meta, v) { return meta.bands ? meta.bands[bandIdx(v)] : leanText(v, meta); }
-  function confText(n) { return n >= 8 ? "Based on " + n + " answers." : n >= 5 ? "Based on " + n + " answers: a fair read." : "Based on only " + n + " answers, so treat it as rough."; }
+  function confText(n, o) {
+    var r = o && o.lo != null ? " The shaded band shows the likely range, about " + signed(o.lo) + " to " + signed(o.hi) + "." : "";
+    return (n >= 10 ? "Based on " + n + " answers." : "Based on " + n + " answers: a fair read, not a precise one.") + r;
+  }
 
   function barHtml(meta, sc, opt) {
     opt = opt || {};
@@ -1473,6 +1489,7 @@
       '<span class="ar-track"><span class="track" role="img" aria-label="' + esc(a.name + ": " + leanText(v, a)) + '"><span class="mid"></span>' +
       (prev != null ? '<span class="dot prev" style="left:' + pct(prev) + '%"></span>' : "") +
       (oth != null ? '<span class="dot other" style="left:' + pct(oth) + '%"></span>' : "") +
+      (o.lo != null ? '<span class="range" style="left:' + pct(o.lo) + '%;width:' + (pct(o.hi) - pct(o.lo)).toFixed(1) + '%"></span>' : "") +
       '<span class="dot" style="left:' + pct(v) + '%"></span></span><span class="poles"><span>' + esc(a.minus) + "</span><span>" + esc(a.plus) + "</span></span></span>" +
       '<span class="ar-val"><span class="num">' + signed(v) + "</span> " + esc(leanText(v, a).replace(/^(Leans|Moderately:|Strongly:|Very strongly:) ?/, "")) + "</span>";
   }
@@ -1489,7 +1506,7 @@
         return '<details class="axis-card" id="ax-' + a.id + '"><summary class="axis-row">' + axisRowHtml(a, sc[a.id], c) + "</summary>" +
           '<div class="axis-body"><p class="band-now"><b>' + esc(You(c)) + ":</b> " + esc(bandText(a, v)) + "</p>" +
           lopHtml(a.id, sc[a.id], c) +
-          '<p class="scope">' + esc(a.about) + (c.own ? " " + confText(sc[a.id].n) : "") + "</p>" +
+          '<p class="scope">' + esc(a.about) + (c.own ? " " + confText(sc[a.id].n, sc[a.id]) : "") + "</p>" +
           '<div class="axis-cols"><div><h4>The range on this axis</h4>' + bandLadderHtml(a, v, oth) + "</div>" +
           "<div><h4>Where the groups stand</h4>" + stripHtml(a.id, v, resCat, oth) +
           '<p class="scope">Nearest to ' + you(c) + ": " + near.map(function (p) { return '<button type="button" class="link" data-open-group="' + p.id + '">' + esc(p.name) + "</button> (" + signed(p.pos[a.id]) + ")"; }).join(", ") + ".</p>" +
@@ -1797,7 +1814,7 @@
       "<p>You pick the policy you want, with real numbers where they exist, instead of agreeing or disagreeing with a statement. Each question says which case to picture, and edge cases (rape and incest exceptions, say) are asked separately.</p>" +
       "<p>No question names a party or a politician. Rules about power are asked for any president, and some are asked twice with each side benefiting. “None of these fit” and “I don't know” never count as a middle answer.</p>" +
       "<h2 id=ab-scoring>Scoring</h2>" +
-      "<p>Each answer becomes a number from −1 to +1. An axis score is the average of the answers keyed to it, shown from −100 to +100 once it has 3 answers. Follow-up cases count half.</p>" +
+      "<p>Each answer becomes a number from −1 to +1. An axis score is the average of the answers keyed to it, shown from −100 to +100 once it has 5 answers. Follow-up cases count half. The shaded band around each score is a rough likely range: wider when a score rests on few answers or the answers disagree.</p>" +
       "<p>Free speech and federalism are scored for consistency: questions where the protective answer helps the left and questions where it helps the right count equally. If your answers lean hard one way, the report says so.</p>" +
       "<p>Weights are set by hand for now and will be checked against real responses.</p>" +
       "<p>Today's factions and the last five presidents are placed by answering the whole quiz as their leading politicians would and averaging the results; past presidents from their record in office. Voter types, older parties, ideologies and parties abroad are placed by hand and compared only on issues they took positions on.</p>" +

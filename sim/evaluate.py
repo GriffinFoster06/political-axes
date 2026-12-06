@@ -23,7 +23,7 @@ for f in BANK["axes"]["families"]:
         AX_META[a["id"]] = a
 AXES = list(AX_META)
 PROFILES = BANK["profiles"]
-MIN_N = 3
+MIN_N = 5
 ECON = ["REDIS", "REG", "SOCINS"]
 CULT = ["MORAL", "GENDERID", "RELIGION", "FAMILY", "EQUITY", "IMMIG", "NATION"]
 LR_AXES = ["REDIS", "REG", "SOCINS", "ENV", "MORAL", "GENDERID", "RELIGION", "FAMILY", "EQUITY", "IMMIG", "NATION", "ORDER", "GUNS", "EDUC", "VOTING", "VALUES"]

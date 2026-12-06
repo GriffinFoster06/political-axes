@@ -868,5 +868,65 @@
     "Limiting acquisition to consent"
    ]
   }
+ ],
+ "china_students": [
+  {
+   "t": "Students from China should be treated like students from any other country.",
+   "yes": [
+    "No special limits on student visas for Chinese citizens"
+   ],
+   "no": [
+    "Limiting Chinese students by field or overall"
+   ]
+  },
+  {
+   "t": "Limit student visas for Chinese citizens only in military or advanced technology fields.",
+   "yes": [
+    "Field-specific limits for Chinese students"
+   ],
+   "no": [
+    "Limits in all fields",
+    "No special limits"
+   ]
+  },
+  {
+   "t": "Sharply limit student visas for Chinese citizens in all fields.",
+   "yes": [
+    "Far fewer Chinese students at US colleges"
+   ],
+   "no": [
+    "Treating Chinese students like any others"
+   ]
+  }
+ ],
+ "china_rights_sanctions": [
+  {
+   "t": "The US shouldn't use sanctions against China over human rights.",
+   "yes": [
+    "No sanctions tied to Xinjiang or Hong Kong"
+   ],
+   "no": [
+    "Sanctions on Chinese officials or companies over abuses"
+   ]
+  },
+  {
+   "t": "Use only targeted sanctions on the officials and companies directly involved in abuses.",
+   "yes": [
+    "Sanctions on specific officials and companies"
+   ],
+   "no": [
+    "Broad trade sanctions",
+    "No sanctions"
+   ]
+  },
+  {
+   "t": "Use broad sanctions on trade with China over human rights, even if prices rise in the US.",
+   "yes": [
+    "Broad trade sanctions over human rights"
+   ],
+   "no": [
+    "Limiting sanctions to specific officials and companies"
+   ]
+  }
  ]
 }

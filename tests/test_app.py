@@ -255,7 +255,7 @@ def test_share_compare_and_about(built):
         assert names[0] in page.inner_text(".map-notes")
         page.click('[data-tab="summary"]')
         # compare with a made-up friend
-        friend = {k: {"v": -v["v"], "n": 3} for k, v in sc.items()}
+        friend = {k: {"v": -v["v"], "n": 5} for k, v in sc.items()}  # n at the app's MIN_N
         fcode = page.evaluate(f"window.__wys.encode({json.dumps(friend)})")
         page.fill("#cmpin", "https://example.com/?r=" + fcode)
         page.click("#cmpgo")

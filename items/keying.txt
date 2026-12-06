@@ -487,3 +487,11 @@ proportional_vs_need + VALUES+ REDIS+
 get_ahead + VALUES+ REDIS+
 moral_rules + VALUES+ MORAL+
 pace_of_change + VALUES+
+
+# Accuracy pass, December 2026: questions for thin axes
+parking_minimums 0 HOUSING+
+transit_apartments 0 HOUSING+
+housing_permit_deadline 0 HOUSING+
+infill_review 0 HOUSING+
+china_students 0 CHINA+
+china_rights_sanctions 0 CHINA+
