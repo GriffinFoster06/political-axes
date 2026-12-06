@@ -271,8 +271,11 @@ T["proportional_vs_need"] = trade(
       means=["You'd want a mix, such as aid that's partly based on need and partly on what people put in"]))
 
 C["get_ahead"] = {
-    "why": "'Gets ahead' was undefined.",
+    "why": "'Gets ahead' was undefined. Ambiguity pass: 'a mix' overlapped every other answer; it now means about equal weight.",
     "scope": "Getting ahead means earning a good income, owning a home, or doing better than your parents. Think about people in general, not any one person.",
+    "options": {
+        "2": "About equally background, luck and effort",
+    },
 }
 T["get_ahead"] = [
     S("Family background and connections mostly decide who gets ahead.",

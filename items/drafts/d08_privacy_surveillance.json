@@ -96,8 +96,8 @@
    "stem": "Should tech companies be required to give police a way to unlock encrypted phones and messages when a court orders it?",
    "scope": "Encryption scrambles data so only the owner can read it. Any unlock method could also be found by hackers.",
    "options": [
-    "No; strong encryption that no one can unlock protects everyone",
-    "Only in the most serious cases, such as terrorism or child exploitation",
+    "No; never require a way to unlock encrypted phones or messages",
+    "Only for terrorism, child exploitation and violent crimes",
     "Yes, in any criminal case with a court order"
    ],
    "high_pole": "required",
@@ -171,7 +171,7 @@
     "Yes, strict: companies need your permission before collecting or selling it",
     "Yes, moderate: you can tell companies not to sell it",
     "No federal law; leave it to states",
-    "No new laws; people can choose which services to use"
+    "No new privacy laws at any level, federal or state"
    ],
    "high_pole": "no law"
   },
@@ -264,7 +264,7 @@
    "options": [
     "No, only with the worker's agreement for specific reasons",
     "Yes, but they must tell workers exactly what is monitored",
-    "Yes, freely; it's the employer's equipment and time"
+    "Yes, freely, with no requirement to tell workers"
    ],
    "high_pole": "freely"
   }

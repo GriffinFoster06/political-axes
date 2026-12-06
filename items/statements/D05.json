@@ -42,36 +42,49 @@
  ],
  "climate_willing_to_pay": [
   {
-   "t": "You'd pay $50 or more a month in higher energy costs for climate policies.",
-   "means": [
-    "Your household would accept about $600+ a year more on electricity and fuel"
+   "t": "You'd accept paying $50 a month or more in higher energy costs to fight climate change.",
+   "yes": [
+    "Climate policies that raise your household's energy bills by $50 a month or more"
+   ],
+   "no": [
+    "Limiting climate policies to ones that cost under $50 a month"
    ]
   },
   {
-   "t": "You'd pay about $20 a month more for climate policies.",
-   "means": [
-    "Your household would accept about $240 a year more on electricity and fuel, but not much beyond that"
+   "t": "You'd accept paying $10 to $49 a month more to fight climate change.",
+   "yes": [
+    "Climate policies that raise your energy bills by $10 to $49 a month"
+   ],
+   "no": [
+    "Paying $50 a month or more",
+    "Paying under $10 a month"
    ]
   },
   {
-   "t": "You'd pay about $5 a month more for climate policies.",
-   "means": [
-    "Your household would accept about $60 a year more, but not more"
+   "t": "You'd accept paying $1 to $9 a month more to fight climate change.",
+   "yes": [
+    "Climate policies that raise your energy bills by under $10 a month"
+   ],
+   "no": [
+    "Paying $10 a month or more",
+    "Paying nothing"
    ]
   },
   {
-   "t": "You wouldn't pay anything more for climate policies.",
-   "means": [
-    "Climate policies shouldn't raise your household's energy bills at all"
+   "t": "You wouldn't accept paying anything more to fight climate change.",
+   "yes": [
+    "Climate policies only if they don't raise your energy bills"
+   ],
+   "no": [
+    "Any added monthly energy cost for climate policy"
    ]
   }
  ],
  "carbon_tax": [
   {
-   "t": "A high and rising federal carbon tax, around $100 a ton.",
+   "t": "Tax carbon pollution at $75 a ton or more, rising over time.",
    "yes": [
-    "A carbon tax adding about 90 cents a gallon to gasoline",
-    "Raising it over time"
+    "A carbon tax of $75+ a ton, adding roughly 65 cents or more to a gallon of gasoline"
    ],
    "no": [
     "A small carbon tax",
@@ -79,22 +92,22 @@
    ]
   },
   {
-   "t": "A moderate carbon tax, around $25 to $50 a ton.",
+   "t": "Tax carbon pollution at under $75 a ton.",
    "yes": [
-    "A carbon tax adding about 20 to 45 cents a gallon to gasoline"
+    "A carbon tax below $75 a ton"
    ],
    "no": [
-    "A $100 tax",
+    "A tax of $75 a ton or more",
     "No carbon tax"
    ]
   },
   {
-   "t": "No federal carbon tax.",
+   "t": "No carbon tax.",
    "yes": [
-    "Keeping fossil fuels free of a carbon tax"
+    "No federal tax on carbon pollution"
    ],
    "no": [
-    "Any carbon tax"
+    "Any federal carbon tax"
    ]
   }
  ],
@@ -263,23 +276,23 @@
    ]
   },
   {
-   "t": "Build some new nuclear plants under current safety rules.",
+   "t": "Build enough new nuclear plants to replace the ones that close.",
    "yes": [
-    "New plants with today's approval process"
+    "New plants that keep nuclear's share of power about where it is"
    ],
    "no": [
     "Phasing out nuclear",
-    "Loosening safety approvals"
+    "A large nuclear expansion"
    ]
   },
   {
-   "t": "Build many new nuclear plants, with faster approvals.",
+   "t": "Build many new nuclear plants, well beyond today's fleet.",
    "yes": [
-    "A large nuclear build-out",
-    "Speeding up licensing"
+    "A large nuclear build-out that raises nuclear's share of US power"
    ],
    "no": [
-    "Phasing out nuclear"
+    "Phasing out nuclear",
+    "Only replacing plants that close"
    ]
   }
  ],
@@ -315,7 +328,7 @@
  ],
  "ev_requirement": [
   {
-   "t": "Require most new cars sold to be electric by 2035.",
+   "t": "Require most new cars sold to be electric by 2035 or another set date.",
    "yes": [
     "A 2035 electric-vehicle sales requirement"
    ],
@@ -346,31 +359,32 @@
  ],
  "ev_tax_credit": [
   {
-   "t": "Bring back a federal EV tax credit of $7,500 or more.",
+   "t": "Give EV buyers a federal tax credit of $7,500 or more.",
    "yes": [
-    "A credit of $7,500+ for buyers of new electric cars"
+    "A federal tax credit of at least $7,500 for buying a new electric vehicle"
    ],
    "no": [
-    "No federal EV credit"
+    "No credit",
+    "A smaller credit"
    ]
   },
   {
-   "t": "A smaller EV credit, only for lower- and middle-income buyers.",
+   "t": "Give EV buyers a federal tax credit under $7,500.",
    "yes": [
-    "An income-limited EV credit"
+    "A federal credit below $7,500 for new electric vehicles"
    ],
    "no": [
-    "A $7,500 credit for anyone",
+    "A credit of $7,500 or more",
     "No credit"
    ]
   },
   {
-   "t": "No federal EV tax credit, as now.",
+   "t": "No federal tax credit for buying an electric vehicle, as now.",
    "yes": [
-    "Keeping the EV credit repealed"
+    "No federal EV purchase credit"
    ],
    "no": [
-    "Any federal EV credit"
+    "Any federal EV purchase credit"
    ]
   }
  ],
@@ -716,9 +730,9 @@
  ],
  "climate_action": [
   {
-   "t": "Require fast, deep cuts in emissions, even if energy prices rise noticeably.",
+   "t": "Require cuts of about half or more in emissions within 10 years, even if energy prices rise noticeably.",
    "yes": [
-    "Rules to roughly halve US emissions within 10 years",
+    "Rules to cut US emissions by about half or more within 10 years",
     "Accepting noticeably higher energy bills"
    ],
    "no": [
@@ -727,13 +741,13 @@
    ]
   },
   {
-   "t": "Require gradual cuts in emissions, accepting small increases in energy prices.",
+   "t": "Require slower emission cuts, accepting small increases in energy prices.",
    "yes": [
-    "Steadily tightening emission limits",
+    "Steadily tightening emission limits, slower than halving in 10 years",
     "Small increases in energy bills"
    ],
    "no": [
-    "Fast, costly cuts",
+    "Halving emissions within 10 years",
     "No required cuts"
    ]
   },

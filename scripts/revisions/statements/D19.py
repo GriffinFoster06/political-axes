@@ -27,6 +27,13 @@ T["refuse_to_spend"] = [
 ]
 T["refuse_to_spend_cases"] = existing("D19", "refuse_to_spend_cases")
 
+C["emergency_duration"] = {
+    "why": "Ambiguity pass: the context said an emergency simply lasts until the president ends it; by law it ends after a year unless the president renews it.",
+    "context": "Today an emergency ends after a year unless the president renews it, which the president can do every year. Congress can end it only by passing a law, which the president can veto.",
+    "options": {
+        "3": "As long as the president keeps renewing it, as today",
+    },
+}
 T["emergency_duration"] = [
     S("No special emergency powers until Congress votes to approve.",
       yes=["Requiring a vote of Congress before emergency powers start"], no=["Open-ended presidential emergencies"]),
@@ -34,7 +41,7 @@ T["emergency_duration"] = [
       yes=["A 30-day limit without a vote"], no=["Longer emergencies without a vote"]),
     S("Emergencies should last 6 months, then need Congress's approval.",
       yes=["A 6-month limit without a vote"], no=["Open-ended emergencies", "Shorter limits"]),
-    S("Emergencies should last as long as the president decides, as today.",
+    S("Emergencies should last as long as the president keeps renewing them each year, as today.",
       yes=["Today's open-ended emergency powers"], no=["Time limits on emergencies"]),
 ]
 
@@ -57,15 +64,27 @@ T["civil_service"] = [
       yes=["Ending most civil service protections"], no=["Job protections for career staff"]),
 ]
 
+C["independent_agencies"] = {
+    "why": "Ambiguity pass: the stem described the law before the June 2026 ruling. After Trump v. Slaughter, 'Keep the independent agencies we have' no longer had a clear meaning, and option 2 had become roughly current law.",
+    "stem": "Some agencies, like the Federal Trade Commission, were set up so presidents couldn't fire their leaders for disagreeing with them. Which comes closest to your view?",
+    "scope": "Answer for any president of either party, even if your answer would take a change to the Constitution.",
+    "context": "In June 2026 the Supreme Court ruled that presidents can fire the leaders of most such agencies at will. The Federal Reserve is the main exception.",
+    "options": {
+        "0": "Make most of these agencies independent again, and make more agencies independent",
+        "1": "Make most of these agencies independent again",
+        "2": "Keep only the Federal Reserve independent, as now",
+        "3": "The president should be able to fire any agency leader, including at the Federal Reserve",
+    },
+}
 T["independent_agencies"] = [
-    S("Keep independent agencies and make more agencies independent.",
+    S("Restore independence to agencies like the FTC, and make more agencies independent.",
       yes=["Protecting agency leaders from firing over policy", "Adding more independent agencies"], no=["Presidents firing agency heads at will"]),
-    S("Keep the independent agencies we have.",
-      yes=["Today's protections for the Fed, FTC and similar agencies"], no=["Adding or removing protections"]),
-    S("Keep only the Federal Reserve independent.",
-      yes=["Letting the president fire leaders of the FTC, SEC and others"], no=["Presidents firing the Fed chair"]),
-    S("The president should be able to fire any agency leader.",
-      yes=["Ending independence for all agencies, including the Fed"], no=["Agencies shielded from the president"]),
+    S("Restore independence to agencies like the FTC and NLRB.",
+      yes=["Protecting the leaders of the FTC, NLRB, SEC and similar agencies from firing over policy"], no=["Adding new independent agencies", "Presidents firing agency heads at will"]),
+    S("Keep only the Federal Reserve independent, as now.",
+      yes=["Letting the president fire leaders of the FTC, SEC and others"], no=["Presidents firing Fed leaders over policy"]),
+    S("The president should be able to fire any agency leader, including at the Fed.",
+      yes=["Ending independence for all agencies, including the Federal Reserve"], no=["Agencies shielded from the president"]),
 ]
 
 T["prosecute_opponents"] = [
@@ -121,6 +140,12 @@ T["courts_vs_majority"] = trade(
     S("You weigh court review and majority rule about equally.",
       means=["You'd want courts to step in only when rights are clearly violated"]))
 
+C["filibuster"] = {
+    "why": "Ambiguity pass: option 3's examples included budget bills, which can already pass with 51 votes through reconciliation.",
+    "options": {
+        "3": "End it for some kinds of bills, but not all",
+    },
+}
 T["filibuster"] = [
     S("Expand the 60-vote rule to nominations for judges and cabinet posts.",
       yes=["Requiring 60 votes to confirm judges and cabinet members"], no=["Majority-vote confirmations"]),
@@ -128,7 +153,7 @@ T["filibuster"] = [
       yes=["Today's filibuster"], no=["Expanding, reforming or ending it"]),
     S("Keep the 60-vote rule, but make senators who block a bill stay and speak on the floor.",
       yes=["A talking filibuster"], no=["Silent filibusters", "Ending the filibuster"]),
-    S("End the 60-vote rule for some bills, like voting rights or budget bills.",
+    S("End the 60-vote rule for some kinds of bills, but not all.",
       yes=["Majority votes for selected kinds of bills"], no=["Keeping 60 votes for everything"]),
     S("End the 60-vote rule; a simple majority should pass bills.",
       yes=["Abolishing the filibuster, whichever party is in charge"], no=["Requiring 60 votes"]),

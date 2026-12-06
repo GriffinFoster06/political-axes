@@ -105,6 +105,12 @@ T["medicaid_work"] = [
       no=["Today's exemptions for parents, caregivers and students as they stand"]),
 ]
 
+C["ss_shortfall"] = {
+    "why": "Ambiguity pass: option 3 used an example (raising the retirement age), which is asked separately.",
+    "options": {
+        "3": "Mostly slow the growth of benefits, with small tax increases",
+    },
+}
 T["ss_shortfall"] = [
     S("Close Social Security's gap only with taxes, mainly on high earners, and keep or raise benefits.",
       yes=["Higher Social Security taxes on high earners", "Keeping or raising benefits"],
@@ -138,6 +144,12 @@ T["ss_retirement_age"] = [
       no=["Keeping 67"]),
 ]
 
+C["ss_payroll_cap"] = {
+    "why": "Ambiguity pass: 'somewhat' had no size; any higher limit now fits option 2.",
+    "options": {
+        "2": "Raise the limit, but keep one",
+    },
+}
 T["ss_payroll_cap"] = [
     S("Apply Social Security tax to all wages, with no cap.",
       yes=["Taxing wages above $184,500 at the full 12.4%"],
@@ -145,7 +157,7 @@ T["ss_payroll_cap"] = [
     S("Apply Social Security tax to wages above $400,000, leaving a gap in between.",
       yes=["Taxing wages over $400,000", "No new tax on wages between $184,500 and $400,000"],
       no=["Taxing all wages", "Keeping today's cap"]),
-    S("Raise the Social Security wage cap somewhat, but keep one.",
+    S("Raise the Social Security wage cap, but keep one.",
       yes=["A higher cap than $184,500"],
       no=["Removing the cap", "Leaving it as is"]),
     S("Keep the Social Security wage cap as it is.",
@@ -172,8 +184,18 @@ T["medicare_structure"] = [
 ]
 
 C["medicare_means_test"] = {
-    "why": "Didn't say how much more higher-income retirees pay today.",
+    "why": "Didn't say how much more higher-income retirees pay today. Ambiguity pass: 'much more' and 'somewhat more' had no size.",
     "scope": "Today single retirees with incomes over about $100,000 pay higher premiums for doctor visits, rising to about three times the standard premium at the top.",
+    "definitions": [
+        {
+            "term": "much more",
+            "text": "Something like doubling what higher-income retirees pay today.",
+        },
+        {
+            "term": "somewhat more",
+            "text": "A smaller increase than doubling, or starting the higher premiums at a lower income.",
+        },
+    ],
 }
 T["medicare_means_test"] = [
     S("Higher-income retirees should pay much more for Medicare than today.",
@@ -217,11 +239,17 @@ T["insurance_mandate"] = [
       no=["Mandates or automatic enrollment"]),
 ]
 
+C["preexisting_conditions"] = {
+    "why": "Ambiguity pass: 'somewhat more' had no limit; the option is now about the rule, not the amount.",
+    "options": {
+        "1": "They can charge more, but not refuse coverage",
+    },
+}
 T["preexisting_conditions"] = [
     S("Insurers should never charge more or refuse coverage over past health problems, as today.",
       yes=["Keeping the ban on pre-existing condition pricing and denials"],
       no=["Letting insurers charge more for conditions like diabetes or cancer"]),
-    S("Insurers can charge somewhat more for past health problems, but not refuse coverage.",
+    S("Insurers can charge more for past health problems, but not refuse coverage.",
       yes=["Higher premiums for people with conditions like diabetes or cancer", "A ban on refusing them"],
       no=["Today's full ban", "Letting insurers refuse coverage"]),
     S("Insurers can charge more or refuse coverage, with a separate government plan for those turned down.",

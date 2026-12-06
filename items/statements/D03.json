@@ -381,7 +381,7 @@
    ]
   },
   {
-   "t": "Raise the Social Security wage cap somewhat, but keep one.",
+   "t": "Raise the Social Security wage cap, but keep one.",
    "yes": [
     "A higher cap than $184,500"
    ],
@@ -571,7 +571,7 @@
    ]
   },
   {
-   "t": "Insurers can charge somewhat more for past health problems, but not refuse coverage.",
+   "t": "Insurers can charge more for past health problems, but not refuse coverage.",
    "yes": [
     "Higher premiums for people with conditions like diabetes or cancer",
     "A ban on refusing them"

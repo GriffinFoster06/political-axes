@@ -1,1 +1,14 @@
-{}
+{
+ "handgun_purchase": {
+  "why": "Ambiguity pass: option 4 said 'fewer rules, such as ending background checks', and its statement committed the person to ending checks. The option now says that plainly.",
+  "options": {
+   "4": "Fewer federal rules than today, including ending required background checks at dealers"
+  }
+ },
+ "magazine_limit": {
+  "why": "Ambiguity pass: '10 or fewer' and 'about 15 to 20' left 11 to 14 and above 20 with no option.",
+  "options": {
+   "1": "Yes, a higher limit, between 11 and 30 rounds"
+  }
+ }
+}

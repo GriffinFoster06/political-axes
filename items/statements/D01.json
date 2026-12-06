@@ -1,7 +1,7 @@
 {
  "income_tax_structure": [
   {
-   "t": "Income tax should rise much more steeply with income than today.",
+   "t": "Income tax should rise much more steeply with income than today, with a top rate above 50%.",
    "yes": [
     "A top income tax rate above 50% on the highest incomes",
     "New brackets above today's 37% rate"
@@ -12,9 +12,9 @@
    ]
   },
   {
-   "t": "The highest incomes should be taxed more; middle incomes no more than now.",
+   "t": "The highest incomes should be taxed more, at a top rate between 38% and 50%; middle incomes no more than now.",
    "yes": [
-    "Raising rates on the highest incomes above 37%",
+    "A top rate between 38% and 50% on the highest incomes",
     "Keeping or cutting rates on middle incomes"
    ],
    "no": [
@@ -33,10 +33,10 @@
    ]
   },
   {
-   "t": "Simplify to a few rates with a lower top rate.",
+   "t": "Simplify to two or three rates with a top rate below 37%.",
    "yes": [
-    "Two or three rates between about 10% and 30%",
-    "Cutting the top rate below 37%"
+    "Two or three income tax rates instead of seven",
+    "A top rate below 37%"
    ],
    "no": [
     "Raising rates on high incomes",
@@ -58,7 +58,7 @@
    "t": "Abolish the federal income tax and raise the money another way.",
    "yes": [
     "Ending the federal income tax",
-    "Replacing it with something like a national sales tax"
+    "Replacing it with a different tax, like a national sales tax"
    ],
    "no": [
     "Any federal tax on income, flat or graduated"
@@ -120,10 +120,10 @@
  ],
  "tax_burden_principle": [
   {
-   "t": "High earners should pay a much larger share of their income in taxes.",
+   "t": "High earners should pay at least twice the share of their income in taxes that middle earners pay.",
    "yes": [
     "Tax rates that climb steeply with income",
-    "Higher taxes on top earners' investment income too"
+    "High earners paying, say, 40% of income in all taxes when middle earners pay 20%"
    ],
    "no": [
     "A flat tax",
@@ -131,12 +131,12 @@
    ]
   },
   {
-   "t": "High earners should pay a somewhat larger share of their income.",
+   "t": "High earners should pay a larger share of their income than middle earners, but less than twice as large.",
    "yes": [
     "Rates that rise moderately with income"
    ],
    "no": [
-    "Steep rates on top earners",
+    "High earners paying twice the share of middle earners or more",
     "A flat tax"
    ]
   },
@@ -219,13 +219,13 @@
     "A 70%+ rate on each dollar above $1 million, like the top rates of the 1950s to 1970s"
    ],
    "no": [
-    "Any top rate near today's 37%"
+    "Any top rate below 70%"
    ]
   },
   {
-   "t": "Income above $1 million a year should be taxed at about 50% to 60%.",
+   "t": "Income above $1 million a year should be taxed at 50% to 69%.",
    "yes": [
-    "A new top rate of 50% to 60% on income over $1 million"
+    "A new top rate between 50% and 69% on income over $1 million"
    ],
    "no": [
     "Keeping 37%",
@@ -233,13 +233,13 @@
    ]
   },
   {
-   "t": "Income above $1 million a year should be taxed at about 40% to 45%.",
+   "t": "Income above $1 million a year should be taxed at 38% to 49%.",
    "yes": [
-    "A modest increase from 37% to 40–45% on income over $1 million"
+    "A top rate between 38% and 49% on income over $1 million"
    ],
    "no": [
     "A rate of 50% or more",
-    "Cutting the top rate"
+    "Keeping or cutting the 37% top rate"
    ]
   },
   {
@@ -248,35 +248,36 @@
     "Today's 37% top rate"
    ],
    "no": [
-    "Raising or lowering it"
+    "Raising the top rate",
+    "Lowering the top rate"
    ]
   },
   {
-   "t": "Cut the top rate to about 25% to 30%.",
+   "t": "Cut the top rate to 25% to 36%.",
    "yes": [
-    "A top rate of 25–30% on income over $1 million"
+    "A top rate between 25% and 36% on income over $1 million"
    ],
    "no": [
     "Keeping 37%",
-    "Raising rates on top earners"
+    "A top rate below 25%"
    ]
   },
   {
-   "t": "Cut the top rate to 20% or lower.",
+   "t": "Cut the top rate below 25%.",
    "yes": [
-    "A top rate of 20% or less, even for the highest earners"
+    "A top rate under 25%, even for the highest earners"
    ],
    "no": [
     "Keeping 37%",
-    "Any rate above about 20%"
+    "Any top rate of 25% or more"
    ]
   }
  ],
  "corporate_rate": [
   {
-   "t": "Raise the corporate tax rate back to 35% or higher.",
+   "t": "Raise the corporate tax rate to 30% or higher.",
    "yes": [
-    "Undoing the 2017 cut from 35% to 21%"
+    "Undoing most or all of the 2017 cut from 35% to 21%"
    ],
    "no": [
     "Keeping 21%",
@@ -284,12 +285,12 @@
    ]
   },
   {
-   "t": "Raise the corporate tax rate to about 28%.",
+   "t": "Raise the corporate tax rate to between 22% and 29%.",
    "yes": [
-    "A partial increase, from 21% to about 28%"
+    "A partial increase from 21%, to somewhere between 22% and 29%"
    ],
    "no": [
-    "Going back to 35%",
+    "Going to 30% or higher",
     "Keeping 21% or cutting it"
    ]
   },
@@ -304,9 +305,9 @@
    ]
   },
   {
-   "t": "Cut the corporate tax rate to about 15%.",
+   "t": "Cut the corporate tax rate below 21%.",
    "yes": [
-    "Lowering the rate from 21% to about 15%"
+    "A corporate rate under 21%"
    ],
    "no": [
     "Keeping 21%",
@@ -321,13 +322,14 @@
     "A yearly tax of 3%+ on stocks, businesses, property and savings above $50 million"
    ],
    "no": [
-    "Taxing only income, not wealth"
+    "Taxing only income, not wealth",
+    "A wealth tax below 3%"
    ]
   },
   {
-   "t": "Tax wealth above $50 million at about 1% to 2% every year.",
+   "t": "Tax wealth above $50 million every year, at a rate below 3%.",
    "yes": [
-    "A yearly 1–2% tax on fortunes above $50 million"
+    "A yearly tax under 3% on fortunes above $50 million"
    ],
    "no": [
     "A rate of 3% or more",
@@ -335,22 +337,23 @@
    ]
   },
   {
-   "t": "No yearly wealth tax, but tax big gains in value when the owner dies.",
+   "t": "No yearly wealth tax, but the richest should pay more through other taxes.",
    "yes": [
-    "Taxing untaxed investment gains on large estates at death"
+    "Higher income, estate or investment-gains taxes on the richest"
    ],
    "no": [
-    "A yearly tax on total wealth"
+    "A yearly tax on total wealth",
+    "Leaving taxes on the richest as they are"
    ]
   },
   {
-   "t": "Tax income, not wealth.",
+   "t": "No yearly wealth tax, and no new taxes aimed at the richest.",
    "yes": [
-    "Taxing money only when it's earned or an investment is sold"
+    "Taxing the richest under today's rules"
    ],
    "no": [
     "Any yearly tax on total wealth",
-    "Taxing gains at death"
+    "New taxes targeted at the richest"
    ]
   }
  ],
@@ -460,9 +463,9 @@
  ],
  "inheritance_principle": [
   {
-   "t": "A large share of very big inheritances should go to the public.",
+   "t": "More than half of a very big inheritance should go to the public.",
    "yes": [
-    "Heavy taxes on inheritances of several million dollars or more",
+    "Taxes above 50% on inheritances of several million dollars or more",
     "Stopping fortunes from building up across generations"
    ],
    "no": [
@@ -470,22 +473,23 @@
    ]
   },
   {
-   "t": "A moderate tax on very large inheritances is fair.",
+   "t": "A tax of roughly 20% to 50% on very large inheritances is fair.",
    "yes": [
-    "A tax on inheritances of several million dollars or more at moderate rates"
+    "Taxing inheritances of several million dollars or more at 20% to 50%"
    ],
    "no": [
-    "Taking most of a large inheritance",
+    "Taking more than half of a large inheritance",
     "No inheritance tax"
    ]
   },
   {
-   "t": "Only a small tax, and only on the very largest inheritances.",
+   "t": "Only a tax under 20%, and only on inheritances above about $10 million.",
    "yes": [
-    "A low tax rate that applies only to the biggest inheritances"
+    "A rate under 20% that starts above about $10 million"
    ],
    "no": [
-    "Moderate or heavy taxes on inheritances"
+    "Rates of 20% or more on inheritances",
+    "Taxing inheritances below about $10 million"
    ]
   },
   {
@@ -590,12 +594,12 @@
    ]
   },
   {
-   "t": "Spend more on cash and food aid, mainly for families with children and people who can't work.",
+   "t": "Spend more on cash and food aid than today, without guaranteeing every household.",
    "yes": [
-    "Larger food stamps, Earned Income Tax Credit and cash welfare for these groups"
+    "Larger food stamp, Earned Income Tax Credit or cash welfare budgets"
    ],
    "no": [
-    "A guaranteed income for all",
+    "A guaranteed income above the poverty line for all",
     "Cutting aid"
    ]
   },
@@ -610,13 +614,13 @@
    ]
   },
   {
-   "t": "Spend less on cash and food aid, with charities, churches and families doing more.",
+   "t": "Spend less on cash and food aid than today.",
    "yes": [
-    "Smaller food stamps and welfare budgets",
-    "More help from charities, churches and families"
+    "Smaller federal food stamp and welfare budgets"
    ],
    "no": [
-    "Expanding aid"
+    "Expanding aid",
+    "Ending most federal aid"
    ]
   },
   {
@@ -661,9 +665,9 @@
    ]
   },
   {
-   "t": "Aid should be for specific needs, with limits on what can be bought.",
+   "t": "Aid should be for specific needs, and food aid shouldn't buy soda, candy or similar junk food.",
    "yes": [
-    "Banning soda and candy purchases with food aid",
+    "Banning soda, candy and similar junk food from food aid",
     "Benefits that can only be spent on essentials"
    ],
    "no": [
@@ -729,13 +733,13 @@
    ]
   },
   {
-   "t": "Every adult should get about $500 a month.",
+   "t": "Every adult should get a regular payment of less than $1,500 a month.",
    "yes": [
-    "A smaller universal payment to every adult",
+    "A smaller universal payment to every adult, under $1,500 a month",
     "Higher taxes to pay for it"
    ],
    "no": [
-    "A full living income for all",
+    "A payment of $1,500 a month or more",
     "No universal payment"
    ]
   },
@@ -770,19 +774,20 @@
    ]
   },
   {
-   "t": "A bigger child credit than today, with the full amount for low-income families.",
+   "t": "Keep or raise the child credit, and pay the full amount to low-income families too.",
    "yes": [
-    "Raising the $2,200 credit",
+    "A credit of $2,200 per child or more",
     "Paying the full credit to families with low earnings"
    ],
    "no": [
-    "Keeping or cutting today's credit"
+    "Paying low-earning families only part of the credit",
+    "Cutting the credit"
    ]
   },
   {
    "t": "Keep about today's child tax credit of up to $2,200.",
    "yes": [
-    "Today's credit and rules"
+    "Today's credit and rules, including partial payment for low earners"
    ],
    "no": [
     "Expanding the child credit",
@@ -981,7 +986,7 @@
    ]
   },
   {
-   "t": "Poverty comes from a mix of circumstances and choices.",
+   "t": "Poverty comes about equally from circumstances and choices.",
    "means": [
     "Both what happens to people and what they decide, like schooling and work, matter about equally"
    ]

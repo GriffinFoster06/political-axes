@@ -7,42 +7,59 @@ from statement_kit import S, existing, write, write_clarity  # noqa: E402
 C, T = {}, {}
 
 C["tariff_level"] = {
-    "why": "'Low', 'moderate' and 'high' tariffs had no numbers.",
-    "scope": "Think about trade policy in general, not one country. Roughly: low means 5% or less on most goods, moderate means about 10% to 25% on many goods, high means 25% or more on most imports.",
+    "why": "'Low', 'moderate' and 'high' tariffs had no numbers. Ambiguity pass: the size definitions overlapped at 25% and skipped 5% to 10%, and options 0 and 3 bundled reasons with the policy.",
+    "scope": "Trade policy in general, not one country. Low means under 10% on most goods; moderate means 10% to 24% on many goods; high means 25% or more on most imports.",
+    "options": {
+        "0": "Few or no tariffs",
+        "3": "High tariffs on most imports, even if prices rise",
+    },
 }
 T["tariff_level"] = [
-    S("Few or no tariffs; free trade benefits most people.",
-      yes=["Removing most tariffs on imports"],
+    S("Few or no tariffs on imports.",
+      yes=["Free trade with few or no tariffs"],
       no=["Tariffs to protect US industries"]),
-    S("Low tariffs, used mainly against countries that break trade rules.",
-      yes=["Tariffs of about 5% or less on most goods", "Targeted tariffs on rule-breakers, like countries dumping cheap steel"],
-      no=["Broad tariffs to protect industries"]),
-    S("Moderate tariffs on many goods to protect key US industries.",
-      yes=["Tariffs of about 10–25% on goods like steel, cars and electronics"],
-      no=["Free trade", "High tariffs on most imports"]),
-    S("High tariffs on most imports to bring manufacturing back, even if prices rise.",
-      yes=["Tariffs of 25% or more on most imports", "Accepting higher prices for US-made goods"],
-      no=["Lowering tariffs to keep prices down"]),
+    S("Low tariffs, under 10%, used mainly against countries that break trade rules.",
+      yes=["Tariffs under 10% on most goods", "Targeted tariffs on rule-breaking countries"],
+      no=["Broad tariffs of 10% or more"]),
+    S("Moderate tariffs of 10% to 24% on many goods to protect key US industries.",
+      yes=["Tariffs of 10% to 24% on many imports"],
+      no=["Free trade", "Tariffs of 25% or more on most imports"]),
+    S("High tariffs of 25% or more on most imports, even if prices rise.",
+      yes=["Tariffs of 25% or more on most imports"],
+      no=["Low or moderate tariffs"]),
 ]
 
+C["tariff_price_tradeoff"] = {
+    "why": "Ambiguity pass: 'around 2% to 3%' left price rises of 4% to 9% with no option.",
+    "options": {
+        "1": "Only if prices rose by less than about 5%",
+    },
+}
 T["tariff_price_tradeoff"] = [
-    S("Lower prices matter more than protecting factory jobs with tariffs.",
-      yes=["Keeping tariffs low so cars and appliances stay cheaper"],
-      no=["Tariffs that raise those prices by 10%"]),
-    S("Tariffs to protect factory jobs are worth it only if prices rise about 2% to 3%.",
-      yes=["Small tariffs with a small price effect"],
-      no=["Tariffs that raise prices by 10%"]),
-    S("Protecting factory jobs is worth prices about 10% higher on goods like cars and appliances.",
-      yes=["Tariffs that add about 10% to cars and appliances to keep factory jobs here"],
-      no=["Dropping tariffs to lower prices"]),
+    S("Lower prices matter more than the protected jobs.",
+      yes=["Avoiding tariffs that raise prices"],
+      no=["Tariffs that raise prices about 10% to protect factory jobs"]),
+    S("Support job-protecting tariffs only if prices rose less than about 5%.",
+      yes=["Tariffs that raise prices by under about 5%"],
+      no=["Tariffs that raise prices about 10%"]),
+    S("Protecting factory jobs is worth prices about 10% higher.",
+      yes=["Tariffs that raise prices of cars and appliances about 10%"],
+      no=["Putting lower prices ahead of factory jobs"]),
 ]
 
+C["tariff_authority"] = {
+    "why": "Ambiguity pass: no context on current law after the 2026 ruling, and 'a true emergency' had no definition.",
+    "context": "In February 2026 the Supreme Court ruled that an emergency-powers law does not let the president set tariffs. Other trade laws still let presidents impose some tariffs.",
+    "options": {
+        "1": "Congress, but the president can add tariffs for a limited time during a declared national emergency",
+    },
+}
 T["tariff_authority"] = [
     S("Only Congress should set tariffs, by passing laws.",
       yes=["Requiring a vote of Congress for any tariff"],
       no=["Presidents setting tariffs on their own"]),
-    S("Congress sets tariffs, but the president can add them in a true emergency.",
-      yes=["Emergency tariffs by a president, with Congress setting the rest"],
+    S("Congress sets tariffs, but the president can add them for a limited time in a declared national emergency.",
+      yes=["Time-limited emergency tariffs by a president, with Congress setting the rest"],
       no=["Presidents setting tariffs whenever they choose", "No emergency power"]),
     S("The president should set tariffs whenever the president judges it's in the national interest.",
       yes=["Broad presidential power over tariffs, for any president"],
@@ -134,9 +151,15 @@ T["buy_american"] = [
       no=["Buying foreign goods to save money"]),
 ]
 
+C["offshoring_penalty"] = {
+    "why": "Ambiguity pass: option 0 used 'such as', so it was unclear which penalties the answer commits to.",
+    "options": {
+        "0": "Yes: higher taxes or loss of government contracts",
+    },
+}
 T["offshoring_penalty"] = [
     S("Companies that move US jobs abroad should face penalties.",
-      yes=["Higher taxes and losing government contracts for offshoring"],
+      yes=["Higher taxes or loss of government contracts for offshoring"],
       no=["Letting companies move jobs freely"]),
     S("No penalty, but end tax breaks that make moving jobs abroad cheaper.",
       yes=["Closing tax breaks for overseas operations"],
@@ -158,13 +181,20 @@ T["export_controls"] = [
       no=["Letting companies sell advanced chips to rivals"]),
 ]
 
+C["friend_shoring"] = {
+    "why": "Ambiguity pass: 'clearly lower' and 'somewhat lower' had no size.",
+    "options": {
+        "0": "Yes, with tariffs on allies at least 10 points lower than on other countries",
+        "1": "Yes, with tariffs on allies less than 10 points lower",
+    },
+}
 T["friend_shoring"] = [
-    S("Allies should get clearly lower tariffs than other countries.",
-      yes=["Much lower tariffs for Canada, Japan and European countries"],
+    S("Allies should get tariffs at least 10 points lower than other countries.",
+      yes=["Tariffs on Canada, Japan and European countries at least 10 points below others"],
       no=["Treating allies like everyone else"]),
-    S("Allies should get somewhat lower tariffs.",
-      yes=["Modest tariff preferences for allies"],
-      no=["Large preferences", "No preference"]),
+    S("Allies should get tariffs less than 10 points lower than other countries.",
+      yes=["Tariff preferences for allies of under 10 points"],
+      no=["Preferences of 10 points or more", "No preference"]),
     S("Treat all trading partners the same.",
       yes=["The same tariffs for allies and others"],
       no=["Tariff breaks for allies"]),

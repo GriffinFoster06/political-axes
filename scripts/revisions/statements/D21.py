@@ -7,8 +7,8 @@ from statement_kit import S, trade, freq, write, write_clarity  # noqa: E402
 C, T = {}, {}
 
 C["trust_fed_motives"] = {
-    "why": "'Special interests' and 'decisions' had no examples.",
-    "scope": "Agencies like the FDA, EPA, IRS and Department of Education, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision.",
+    "why": "'Special interests' and 'decisions' had no examples. Ambiguity pass: the Department of Education has moved most of its programs to other agencies, so it no longer works as a familiar example.",
+    "scope": "Agencies like the FDA, EPA, IRS and Social Security, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision.",
 }
 T["trust_fed_motives"] = freq("trust_fed_motives",
     "Federal agencies {f} try to serve the public rather than themselves or special interests.",
@@ -182,6 +182,12 @@ T["recall_response"] = [
     S("You'd keep using it unless you saw a problem yourself.", means=["A federal recall wouldn't change what you do"]),
 ]
 
+C["budget_office_reliance"] = {
+    "why": "Ambiguity pass: option 3 bundled a reason with the answer.",
+    "options": {
+        "3": "Mostly ignore them",
+    },
+}
 T["budget_office_reliance"] = [
     S("Congress should treat the Congressional Budget Office's estimates as the final word.",
       yes=["Binding CBO scores on major bills"], no=["Overriding CBO estimates"]),
@@ -189,7 +195,7 @@ T["budget_office_reliance"] = [
       yes=["Weighing CBO scores heavily"], no=["Treating them as just one opinion"]),
     S("Congress should treat CBO estimates as one opinion among many.",
       yes=["Weighing CBO alongside outside estimates"], no=["Treating CBO as decisive"]),
-    S("Congress should mostly ignore CBO estimates; they're often wrong.",
+    S("Congress should mostly ignore CBO estimates.",
       yes=["Setting CBO scores aside"], no=["Relying on CBO estimates"]),
 ]
 

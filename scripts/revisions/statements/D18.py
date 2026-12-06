@@ -6,11 +6,17 @@ from statement_kit import S, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["hate_speech_law"] = {
+    "why": "Ambiguity pass: 'the most extreme public speech' was defined only by an example.",
+    "options": {
+        "1": "Yes, but only dehumanizing speech, like calling a group subhuman or vermin",
+    },
+}
 T["hate_speech_law"] = [
     S("Government shouldn't punish speech, however hateful, unless it threatens or incites violence, as today.",
       yes=["Protecting hateful speech under the First Amendment"], no=["Fines or jail for hateful speech"]),
-    S("Only the most extreme public hateful speech should be a crime, such as calling a group subhuman.",
-      yes=["Narrow hate speech laws for the most extreme speech"], no=["Broad hate speech laws", "Protecting all non-threatening speech"]),
+    S("Only dehumanizing public speech about a group should be a crime, like calling the group subhuman or vermin.",
+      yes=["Narrow hate speech laws covering dehumanizing speech only"], no=["Broad hate speech laws", "Protecting all non-threatening speech"]),
     S("Hateful public speech about race, religion, sexual orientation or gender identity should bring fines or jail.",
       yes=["Hate speech laws like those in much of Europe"], no=["Protecting hateful speech"]),
 ]
@@ -36,8 +42,14 @@ T["flag_burning"] = [
       yes=["A constitutional amendment banning flag burning"], no=["Treating flag burning as protected speech"]),
 ]
 
+C["protest_masks"] = {
+    "why": "Ambiguity pass: option 0 was a reason rather than a rule.",
+    "options": {
+        "0": "No; masks should be legal at any protest",
+    },
+}
 T["protest_masks"] = [
-    S("Masks at protests should be legal; anonymity protects protesters from retaliation.",
+    S("Masks should be legal at any protest.",
       yes=["Allowing masked protest"], no=["Mask bans at protests"]),
     S("Masks at protests should be illegal only while committing a crime.",
       yes=["Added penalties for masked crimes"], no=["Banning masks at all protests"]),
@@ -115,15 +127,25 @@ T["employer_speech"] = [
 ]
 T["employer_speech_cases"] = existing("D18", "employer_speech_cases")
 
+C["defamation_public_figures"] = {
+    "why": "Ambiguity pass: 'somewhat easier' had no meaning. It now names the in-between legal standard (carelessness).",
+    "options": {
+        "1": "Somewhat easier: proving the outlet was careless with the facts should be enough",
+    },
+}
 T["defamation_public_figures"] = [
     S("Keep today's high bar for public figures suing news outlets.",
       yes=["The actual-malice standard"], no=["Easier defamation suits"]),
-    S("Make it somewhat easier for public figures to sue news outlets.",
-      yes=["Lowering the bar somewhat"], no=["Today's high bar", "Liability for any false story"]),
+    S("Public figures should be able to win by proving the outlet was careless with the facts.",
+      yes=["A negligence standard instead of actual malice"], no=["Today's high bar", "Liability for any false story"]),
     S("Make it much easier: proving a story was false and harmful should be enough.",
       yes=["Dropping the actual-malice standard"], no=["Today's high bar"]),
 ]
 
+C["public_broadcasting"] = {
+    "why": "Ambiguity pass: the options mention 'the past' without saying federal funding has ended.",
+    "context": "In 2025 Congress canceled federal funding for public broadcasting.",
+}
 T["public_broadcasting"] = [
     S("Fund public radio and TV more than in the past.", yes=["Increased federal funding for public broadcasting"], no=["Ending federal funding"]),
     S("Fund public radio and TV about as in the past.", yes=["Restoring past federal funding levels"], no=["Ending or increasing funding"]),

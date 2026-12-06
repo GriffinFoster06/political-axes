@@ -1151,7 +1151,7 @@
     { id: "main", name: "Left–right × liberty", x: "G", y: "auth" },
     { id: "popu", name: "Left–right × populism", x: "G", y: "popu" },
     { id: "ec", name: "Economy × culture", x: "econ", y: "cult" },
-    { id: "power", name: "Presidential power × populism", x: "NORMS", y: "POP" },
+    { id: "power", name: "Checks on power × populism", x: "NORMS", y: "POP" },
     { id: "world", name: "Engagement × force", x: "GLOBAL", y: "HAWK" },
     { id: "china", name: "China × trade", x: "TRADE", y: "CHINA" },
     { id: "trust", name: "Trust in experts × government", x: "ESTAB", y: "TRUST" },

@@ -101,7 +101,7 @@
    ]
   },
   {
-   "t": "Emergencies should last as long as the president decides, as today.",
+   "t": "Emergencies should last as long as the president keeps renewing them each year, as today.",
    "yes": [
     "Today's open-ended emergency powers"
    ],
@@ -174,7 +174,7 @@
  ],
  "independent_agencies": [
   {
-   "t": "Keep independent agencies and make more agencies independent.",
+   "t": "Restore independence to agencies like the FTC, and make more agencies independent.",
    "yes": [
     "Protecting agency leaders from firing over policy",
     "Adding more independent agencies"
@@ -184,27 +184,28 @@
    ]
   },
   {
-   "t": "Keep the independent agencies we have.",
+   "t": "Restore independence to agencies like the FTC and NLRB.",
    "yes": [
-    "Today's protections for the Fed, FTC and similar agencies"
+    "Protecting the leaders of the FTC, NLRB, SEC and similar agencies from firing over policy"
    ],
    "no": [
-    "Adding or removing protections"
+    "Adding new independent agencies",
+    "Presidents firing agency heads at will"
    ]
   },
   {
-   "t": "Keep only the Federal Reserve independent.",
+   "t": "Keep only the Federal Reserve independent, as now.",
    "yes": [
     "Letting the president fire leaders of the FTC, SEC and others"
    ],
    "no": [
-    "Presidents firing the Fed chair"
+    "Presidents firing Fed leaders over policy"
    ]
   },
   {
-   "t": "The president should be able to fire any agency leader.",
+   "t": "The president should be able to fire any agency leader, including at the Fed.",
    "yes": [
-    "Ending independence for all agencies, including the Fed"
+    "Ending independence for all agencies, including the Federal Reserve"
    ],
    "no": [
     "Agencies shielded from the president"
@@ -433,7 +434,7 @@
    ]
   },
   {
-   "t": "End the 60-vote rule for some bills, like voting rights or budget bills.",
+   "t": "End the 60-vote rule for some kinds of bills, but not all.",
    "yes": [
     "Majority votes for selected kinds of bills"
    ],

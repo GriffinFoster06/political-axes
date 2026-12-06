@@ -6,19 +6,27 @@ from statement_kit import S, trade, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["min_wage_jobs"] = {
+    "why": "Ambiguity pass: 'quickly' and 'slowly' had no timeline, and the question never said where the wage is today.",
+    "context": "The federal minimum wage has been $7.25 an hour since 2009. Many states and cities set higher ones.",
+    "options": {
+        "0": "Raise it to $15 within about two years; higher pay for many is worth some lost jobs",
+        "1": "Raise it to $15 gradually, over about five years or more, to limit job losses",
+    },
+}
 T["min_wage_jobs"] = [
-    S("Raise the minimum wage to $15 quickly; higher pay for many is worth some lost jobs.",
-      yes=["Going from $7.25 to $15 within a year or two", "Accepting that some low-wage jobs disappear"],
-      no=["A slow phase-in", "Leaving the minimum where it is"]),
-    S("Raise the minimum wage to $15 over several years to limit job losses.",
-      yes=["Phasing in $15 step by step over several years"],
-      no=["Jumping straight to $15", "Leaving the minimum at $7.25"]),
-    S("Raise the minimum wage only part of the way, or only where living costs are high.",
-      yes=["A smaller raise, such as $10–12", "Higher minimums only in high-cost areas"],
-      no=["$15 nationwide", "No raise at all"]),
-    S("Don't raise the minimum wage; lost jobs would hurt the least experienced workers most.",
+    S("Raise the federal minimum wage to $15 within about two years, accepting some lost jobs.",
+      yes=["A $15 federal minimum wage phased in within about two years"],
+      no=["A slow phase-in", "Leaving the minimum at $7.25"]),
+    S("Raise the federal minimum wage to $15 over about five years or more, to limit job losses.",
+      yes=["A $15 federal minimum phased in over five years or more"],
+      no=["A fast increase to $15", "Leaving the minimum at $7.25"]),
+    S("Raise the federal minimum wage only part of the way to $15, or only in high-cost areas.",
+      yes=["A federal minimum somewhere between $7.25 and $15", "Higher minimums only where living costs are high"],
+      no=["A $15 federal minimum everywhere", "No increase at all"]),
+    S("Don't raise the federal minimum wage.",
       yes=["Keeping the federal minimum at $7.25"],
-      no=["Raising it to $15, quickly or slowly"]),
+      no=["Any federal minimum wage increase"]),
 ]
 
 T["right_to_work"] = [
@@ -33,18 +41,26 @@ T["right_to_work"] = [
       no=["Contracts that require covered workers to pay the union"]),
 ]
 
+C["union_organizing"] = {
+    "why": "Ambiguity pass: options bundled fines with the voting rule, and 'Harder' offered only one specific mechanism. The options now differ on one thing: how a union gets recognized and kept.",
+    "options": {
+        "0": "Much easier: recognize the union once most workers sign cards, without a secret-ballot vote",
+        "1": "Somewhat easier: keep the secret-ballot vote, but hold it faster and fine employers more for illegal interference",
+        "3": "Harder than today: add steps or require new votes for workers to form or keep a union",
+    },
+}
 T["union_organizing"] = [
-    S("Make forming a union much easier.",
-      yes=["Recognizing a union once most workers sign cards, without a separate vote", "Large fines for employers who interfere"],
-      no=["Keeping today's election process", "Requiring unions to win new votes regularly"]),
-    S("Make forming a union somewhat easier.",
-      yes=["Faster union votes", "Larger fines for illegal interference by employers"],
+    S("A union should be recognized once most workers sign cards, with no separate vote.",
+      yes=["Recognizing a union once most workers sign cards, without a secret-ballot vote"],
+      no=["Requiring a secret-ballot election", "Making it harder to form or keep a union"]),
+    S("Keep secret-ballot union votes, but make them faster and fine illegal interference more.",
+      yes=["Faster union elections", "Larger fines for illegal interference by employers"],
       no=["Recognition by signed cards alone", "Making it harder to form or keep a union"]),
     S("Keep today's rules for forming a union.",
       yes=["Today's election process and penalties"],
-      no=["Making it easier or harder"]),
-    S("Make it harder to keep a union.",
-      yes=["New votes every few years for workers to keep their union"],
+      no=["Making it easier to form a union", "Making it harder to form a union"]),
+    S("Make it harder to form or keep a union than today.",
+      yes=["More steps before a union vote", "New votes every few years for workers to keep their union"],
       no=["Card-check recognition", "Faster union elections"]),
 ]
 
@@ -63,31 +79,46 @@ T["public_unions"] = [
       no=["Any union bargaining for government workers"]),
 ]
 
+C["paid_leave"] = {
+    "why": "Ambiguity pass: option 0 bundled the funding method, and option 1 used an example (4 to 6 weeks) as its definition.",
+    "scope": "This is about leave of several weeks, not ordinary sick days. Assume any guaranteed paid leave is funded by a payroll tax on workers and employers.",
+    "options": {
+        "0": "Guarantee 12 weeks or more of paid leave",
+        "1": "Guarantee paid leave of less than 12 weeks",
+    },
+}
 T["paid_leave"] = [
-    S("Federal law should guarantee 12 weeks or more of paid leave, funded by a payroll tax.",
-      yes=["A national paid leave program for a new child or serious illness", "A payroll tax on workers and employers to fund it"],
+    S("Federal law should guarantee 12 weeks or more of paid family and medical leave.",
+      yes=["12+ weeks of paid leave for a new child or serious illness", "A payroll tax to pay for it"],
       no=["Leaving paid leave to employers and states"]),
-    S("Federal law should guarantee a shorter paid leave, such as 4 to 6 weeks.",
-      yes=["A national paid leave of 4–6 weeks"],
-      no=["12+ weeks of paid leave", "No federal paid leave"]),
-    S("No requirement, but tax credits for employers who offer paid leave.",
-      yes=["Tax credits to encourage employers to offer paid leave"],
-      no=["A national paid leave requirement"]),
+    S("Federal law should guarantee paid leave of less than 12 weeks.",
+      yes=["A guaranteed paid leave shorter than 12 weeks", "A payroll tax to pay for it"],
+      no=["12 weeks or more", "No guarantee at all"]),
+    S("No paid leave requirement, but tax credits for employers who offer it.",
+      yes=["Tax credits for employers that offer paid leave"],
+      no=["A federal paid leave guarantee"]),
     S("No federal role in paid leave.",
       yes=["Leaving paid leave to employers and states"],
-      no=["A federal paid leave program", "Federal tax credits for it"]),
+      no=["A federal guarantee", "Federal tax credits for paid leave"]),
 ]
 
+C["sick_days"] = {
+    "why": "Ambiguity pass: option 0 bundled a specific number of days with 'all employers'.",
+    "scope": "Short-term illness, like the flu. Assume about 5 to 7 paid sick days a year.",
+    "options": {
+        "0": "Yes, for every employer, including small businesses",
+    },
+}
 T["sick_days"] = [
-    S("All employers should give at least 7 paid sick days a year.",
-      yes=["A national paid sick day requirement covering every employer, including small ones"],
-      no=["Exempting small businesses"]),
-    S("Employers with more than 50 workers should give paid sick days.",
-      yes=["A paid sick day requirement for larger employers", "Exempting small businesses"],
-      no=["Requiring it of all employers", "No requirement"]),
-    S("No federal requirement for paid sick days.",
-      yes=["Leaving sick days to states and employers"],
-      no=["A national paid sick day law"]),
+    S("All employers should have to give paid sick days.",
+      yes=["About 5 to 7 paid sick days a year at every employer, large or small"],
+      no=["Exempting small businesses", "Leaving sick days to employers"]),
+    S("Only employers with more than 50 workers should have to give paid sick days.",
+      yes=["Paid sick days required at employers with more than 50 workers"],
+      no=["Requiring them at small businesses", "No requirement at all"]),
+    S("No paid sick day requirement.",
+      yes=["Leaving paid sick days to states and employers"],
+      no=["A federal paid sick day requirement"]),
 ]
 
 T["gig_workers"] = [
@@ -130,19 +161,26 @@ T["precaution_tradeoff"] = trade(
     S("You weigh caution and speed about equally.",
       means=["You'd want pre-approval for products with serious risks and fast approval for the rest"]))
 
+C["big_company_breakup"] = {
+    "why": "Ambiguity pass: 'proven' didn't say proven where, and option 3 bundled a belief about competition with the policy.",
+    "options": {
+        "1": "Break them up only if a court finds they hurt consumers, workers or competitors",
+        "3": "Leave them alone, including when they buy rivals",
+    },
+}
 T["big_company_breakup"] = [
-    S("Break up companies that control most of their market, even if their prices are low.",
-      yes=["Splitting up dominant firms in fields like online search or meatpacking"],
-      no=["Leaving dominant firms alone because prices are low"]),
-    S("Break up dominant companies only if they're proven to hurt consumers, workers or competitors.",
-      yes=["Antitrust cases against firms shown to cause harm"],
-      no=["Breaking up firms just for being big", "Leaving harmful monopolies alone"]),
-    S("Leave dominant companies as they are, but block them from buying rivals.",
-      yes=["Blocking acquisitions by the biggest firms"],
-      no=["Breaking up existing companies"]),
-    S("Leave dominant companies alone; size usually reflects success.",
-      yes=["Leaving market leaders and their acquisitions alone"],
-      no=["Antitrust break-ups", "Blocking their mergers"]),
+    S("Break up companies that dominate their market, even if their prices are low.",
+      yes=["Antitrust cases to split up dominant companies", "Acting on size and market power alone"],
+      no=["Waiting for proof of harm to consumers"]),
+    S("Break up dominant companies only if a court finds they cause harm.",
+      yes=["Breakups after a court finds harm to consumers, workers or competitors"],
+      no=["Breaking up companies for size alone", "Never breaking up companies"]),
+    S("Don't break up dominant companies, but block them from buying rivals.",
+      yes=["Blocking acquisitions by dominant companies"],
+      no=["Breaking up existing companies", "Letting dominant companies buy rivals"]),
+    S("Leave dominant companies alone, including when they buy rivals.",
+      yes=["No breakups", "Letting dominant companies buy rivals"],
+      no=["Antitrust breakups", "Blocking acquisitions"]),
 ]
 
 T["merger_rules"] = [
@@ -160,6 +198,12 @@ T["merger_rules"] = [
       no=["Most government merger reviews and challenges"]),
 ]
 
+C["bank_rules"] = {
+    "why": "Ambiguity pass: option 3 bundled a reason ('so banks can lend more') with the policy.",
+    "options": {
+        "3": "Looser: let banks hold less of their own money as a cushion",
+    },
+}
 T["bank_rules"] = [
     S("Break up the largest banks.",
       yes=["Splitting up banks with more than $100 billion in assets"],
@@ -170,7 +214,7 @@ T["bank_rules"] = [
     S("Keep rules on large banks about as strict as today.",
       yes=["Today's capital and oversight rules"],
       no=["Tightening or loosening them"]),
-    S("Loosen rules on large banks so they can lend more.",
+    S("Loosen rules on large banks, letting them hold less of their own money as a cushion.",
       yes=["Lower capital requirements and lighter oversight"],
       no=["Stricter rules on big banks"]),
 ]
@@ -205,8 +249,14 @@ T["licensing"] = [
       no=["Most government licensing for jobs"]),
 ]
 
+C["price_controls"] = {
+    "why": "Ambiguity pass: 'Yes, including caps...' didn't say whether the answer covers disasters too.",
+    "options": {
+        "0": "Yes: cap prices of essentials when inflation is high, and ban sharp price hikes after disasters",
+    },
+}
 T["price_controls"] = [
-    S("Government should cap prices on essentials like food, water and gas when inflation is high.",
+    S("Government should cap prices on essentials like food, water and gas when inflation is high, and after disasters.",
       yes=["Price caps on essentials during high inflation", "Bans on price gouging after disasters"],
       no=["Letting prices rise freely"]),
     S("Ban sharp price hikes only during declared emergencies.",
@@ -314,10 +364,17 @@ T["farm_subsidies"] = [
       no=["Keeping them for any farm size"]),
 ]
 
+C["business_incentives"] = {
+    "why": "Ambiguity pass: option 0 was a reason ('they bring jobs') rather than a policy.",
+    "options": {
+        "0": "Yes, on whatever terms the state or city negotiates",
+        "2": "No; ban tax breaks aimed at individual companies",
+    },
+}
 T["business_incentives"] = [
-    S("States and cities should offer tax breaks to attract factories and offices.",
-      yes=["Tax-break deals to bring jobs"],
-      no=["Banning these deals"]),
+    S("States and cities should offer tax breaks to attract factories and offices, on whatever terms they negotiate.",
+      yes=["Tax-break deals to bring jobs, with or without job guarantees"],
+      no=["Banning these deals", "Requiring job guarantees and repayment in every deal"]),
     S("Allow these tax breaks only with strict job guarantees and repayment if the company leaves.",
       yes=["Clawbacks if promised jobs don't appear"],
       no=["Deals with no guarantees", "Banning deals outright"]),
@@ -339,36 +396,48 @@ T["fed_independence"] = [
 ]
 
 C["infrastructure"] = {
-    "why": "'Much more' and 'somewhat more' had no scale.",
-    "scope": "Compared with today. “Much more” means about half again or more; “somewhat more” means a modest increase. Assume the money is borrowed or comes from taxes.",
+    "why": "'Much more' and 'somewhat more' had no scale. Ambiguity pass: 'somewhat more' was defined as 'a modest increase', which is circular, and option 3 bundled a reason.",
+    "scope": "Compared with today. “Much more” means about half again or more; “somewhat more” means an increase of less than half. Assume the money is borrowed or comes from taxes.",
+    "options": {
+        "3": "Less than today",
+    },
 }
 T["infrastructure"] = [
     S("Spend much more on roads, bridges, water systems and the power grid.",
       yes=["Raising federal infrastructure spending by about half or more", "Borrowing or taxing to pay for it"],
       no=["Keeping spending flat", "Shifting it to states"]),
-    S("Spend somewhat more on infrastructure.",
+    S("Spend somewhat more on infrastructure: an increase of less than half.",
       yes=["A modest increase in federal infrastructure spending"],
       no=["A large increase", "Cutting infrastructure spending"]),
     S("Keep infrastructure spending about the same.",
       yes=["Today's federal infrastructure budget"],
       no=["Raising or cutting it"]),
-    S("Spend less on infrastructure; leave more to states and private companies.",
-      yes=["Cutting federal infrastructure spending", "More toll roads and private investment"],
+    S("Spend less on infrastructure than today.",
+      yes=["Cutting federal infrastructure spending"],
       no=["New federal infrastructure spending"]),
 ]
 
+C["min_wage"] = {
+    "why": "Ambiguity pass: 'about $15' and 'about $10 to $12' left $13 to $14 and $16 to $19 with no option, and inflation indexing was bundled into only some options.",
+    "scope": "This is the national floor. States could still set higher minimums. Assume any new federal minimum then rises with inflation each year.",
+    "options": {
+        "0": "$20 an hour or more",
+        "1": "$15 to $19 an hour",
+        "2": "$8 to $14 an hour",
+    },
+}
 T["min_wage"] = [
-    S("A federal minimum wage of $20 an hour or more, rising with inflation.",
+    S("A federal minimum wage of $20 an hour or more.",
       yes=["Raising the federal minimum from $7.25 to $20+", "Automatic yearly raises tied to inflation"],
-      no=["A $15 minimum", "Keeping $7.25"]),
-    S("A federal minimum wage of about $15 an hour, rising with inflation.",
-      yes=["Raising the federal minimum from $7.25 to about $15", "Automatic yearly raises tied to inflation"],
-      no=["Going as high as $20", "Keeping $7.25", "Ending the federal minimum"]),
-    S("A federal minimum wage of about $10 to $12 an hour.",
-      yes=["A modest raise from $7.25"],
+      no=["A federal minimum under $20", "Keeping $7.25"]),
+    S("A federal minimum wage of $15 to $19 an hour.",
+      yes=["Raising the federal minimum from $7.25 to between $15 and $19", "Automatic yearly raises tied to inflation"],
+      no=["Going to $20 or more", "Keeping $7.25", "Ending the federal minimum"]),
+    S("A federal minimum wage of $8 to $14 an hour.",
+      yes=["A raise from $7.25 to somewhere between $8 and $14"],
       no=["$15 or more", "Keeping $7.25"]),
     S("Keep the federal minimum wage at $7.25 an hour.",
-      yes=["Leaving it where it's been since 2009", "Letting states set higher minimums"],
+      yes=["Leaving the federal minimum where it's been since 2009", "Letting states set higher minimums"],
       no=["Any federal increase", "Ending the federal minimum"]),
     S("No federal minimum wage; leave it to states and employers.",
       yes=["Repealing the federal minimum wage"],

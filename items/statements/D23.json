@@ -235,9 +235,9 @@
    ]
   },
   {
-   "t": "Cancel about $10,000 to $20,000 per borrower.",
+   "t": "Cancel part of each borrower's debt, up to a set limit.",
    "yes": [
-    "Partial cancellation for each borrower"
+    "Partial cancellation for each borrower, such as $10,000 to $20,000"
    ],
    "no": [
     "Full cancellation",
@@ -336,35 +336,37 @@
   {
    "t": "Expand the Department of Education, with more federal school funding.",
    "yes": [
-    "More federal money and staff for schools"
+    "More federal money and staff for schools",
+    "Bringing moved programs back"
    ],
    "no": [
     "Cutting or closing the department"
    ]
   },
   {
-   "t": "Keep the Department of Education about as it is.",
+   "t": "Return the Department of Education to about its role before 2025.",
    "yes": [
-    "Today's department"
+    "Bringing student aid, civil rights and K-12 programs back to the department"
    ],
    "no": [
-    "Expanding or closing it"
+    "Expanding it beyond its old role",
+    "Closing the department"
    ]
   },
   {
-   "t": "Shrink the Department of Education, sending money and control to states.",
+   "t": "Keep the Department of Education small, sending money and control to states.",
    "yes": [
     "Block grants to states",
-    "Fewer federal staff"
+    "Keeping programs in other agencies or with states"
    ],
    "no": [
-    "Expanding federal school funding"
+    "Restoring the department's old role"
    ]
   },
   {
-   "t": "Close the Department of Education.",
+   "t": "Close the Department of Education by law.",
    "yes": [
-    "Abolishing the department"
+    "Congress abolishing the department"
    ],
    "no": [
     "A federal education department"

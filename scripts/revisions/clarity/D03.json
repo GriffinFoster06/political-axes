@@ -1,6 +1,34 @@
 {
+ "ss_shortfall": {
+  "why": "Ambiguity pass: option 3 used an example (raising the retirement age), which is asked separately.",
+  "options": {
+   "3": "Mostly slow the growth of benefits, with small tax increases"
+  }
+ },
+ "ss_payroll_cap": {
+  "why": "Ambiguity pass: 'somewhat' had no size; any higher limit now fits option 2.",
+  "options": {
+   "2": "Raise the limit, but keep one"
+  }
+ },
  "medicare_means_test": {
-  "why": "Didn't say how much more higher-income retirees pay today.",
-  "scope": "Today single retirees with incomes over about $100,000 pay higher premiums for doctor visits, rising to about three times the standard premium at the top."
+  "why": "Didn't say how much more higher-income retirees pay today. Ambiguity pass: 'much more' and 'somewhat more' had no size.",
+  "scope": "Today single retirees with incomes over about $100,000 pay higher premiums for doctor visits, rising to about three times the standard premium at the top.",
+  "definitions": [
+   {
+    "term": "much more",
+    "text": "Something like doubling what higher-income retirees pay today."
+   },
+   {
+    "term": "somewhat more",
+    "text": "A smaller increase than doubling, or starting the higher premiums at a lower income."
+   }
+  ]
+ },
+ "preexisting_conditions": {
+  "why": "Ambiguity pass: 'somewhat more' had no limit; the option is now about the rule, not the amount.",
+  "options": {
+   "1": "They can charge more, but not refuse coverage"
+  }
  }
 }

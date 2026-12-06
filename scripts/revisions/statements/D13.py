@@ -6,37 +6,59 @@ from statement_kit import S, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["gap_cause_wealth"] = {
+    "why": "Ambiguity pass: 'a mix' overlapped every other answer; it now means about equal weight.",
+    "options": {
+        "2": "About equally past discrimination and differences in choices, families and culture",
+    },
+}
 T["gap_cause_wealth"] = [
     S("The Black–white wealth gap is mostly caused by discrimination that continues today.",
       means=["Bias in hiring, pay, lending and housing today explains most of the gap"]),
     S("The gap is mostly the lasting effect of past discrimination, like slavery and segregation.",
       means=["Wealth that Black families were barred from building generations ago explains most of the gap"]),
-    S("The gap comes from a mix of past discrimination and differences in choices, families and culture.",
+    S("The gap comes about equally from past discrimination and from differences in choices, families and culture.",
       means=["History and present-day choices both matter about equally"]),
     S("The gap is mostly differences in choices, families and culture, not discrimination.",
       means=["Things like saving, marriage rates and family structure explain most of the gap"]),
 ]
 
+C["gap_cause_arrests"] = {
+    "why": "Ambiguity pass: options 2 and 3 switched to a second question (what drives crime rates), so the answers no longer ran from one end to the other. They now measure one thing: how much of the gap is bias and how much is crime-rate differences. What drives crime is asked in the poverty and family questions.",
+    "options": {
+        "2": "Mostly differences in crime rates, with some bias",
+        "3": "Almost entirely differences in crime rates",
+    },
+}
 T["gap_cause_arrests"] = [
     S("Higher arrest rates for Black Americans mostly reflect bias in policing and courts.",
-      means=["Police stop, search and arrest Black people more for the same behavior"]),
+      means=["Most of the gap would disappear if policing and courts treated everyone the same"]),
     S("Higher arrest rates reflect bias and differences in crime rates about equally.",
-      means=["Both biased policing and more crime in some areas matter"]),
-    S("Higher arrest rates mostly reflect higher crime rates driven by poverty and neighborhood conditions.",
-      means=["Poor, high-crime neighborhoods explain most of the gap, more than police bias"]),
-    S("Higher arrest rates mostly reflect higher crime rates driven by family and culture.",
-      means=["Family structure and culture explain most of the gap, more than police bias or poverty"]),
+      means=["Roughly half the gap is bias, and half is differences in crime rates"]),
+    S("Higher arrest rates mostly reflect differences in crime rates, with some bias.",
+      means=["Most of the gap comes from differences in crime rates, and a smaller part from bias"]),
+    S("Higher arrest rates almost entirely reflect differences in crime rates.",
+      means=["Bias in policing and courts explains little or none of the gap"]),
 ]
 
+C["gap_cause_tests"] = {
+    "why": "Ambiguity pass: the four causes were separate ideas rather than steps on one scale, so the scoring treated 'family income and neighborhoods' as halfway to the family-culture answer. The options now run from causes outside the family to causes inside it.",
+    "options": {
+        "0": "Mostly unfair tests or unequal schools",
+        "1": "Mostly family income and neighborhood conditions",
+        "2": "About equally money and neighborhoods, and family structure and culture",
+        "3": "Mostly differences in family structure and culture",
+    },
+}
 T["gap_cause_tests"] = [
-    S("Racial gaps in test scores mostly reflect biased tests.",
-      means=["The tests measure background more than ability or learning"]),
-    S("Racial gaps in test scores mostly reflect unequal schools and resources.",
-      means=["Underfunded schools, weaker teachers and fewer resources explain most of the gap"]),
+    S("Racial gaps in test scores mostly reflect unfair tests or unequal schools.",
+      means=["Biased tests or worse-funded, worse-staffed schools explain most of the gap"]),
     S("Racial gaps in test scores mostly reflect family income and neighborhood conditions.",
-      means=["Poverty and the neighborhoods children grow up in explain most of the gap"]),
+      means=["Differences in money and neighborhoods, more than schools or family culture, explain most of the gap"]),
+    S("Money and neighborhoods matter about as much as family structure and culture.",
+      means=["Income and neighborhoods explain about half the gap, and family structure and culture about half"]),
     S("Racial gaps in test scores mostly reflect family structure and culture.",
-      means=["Differences in family life and attitudes toward school explain most of the gap"]),
+      means=["Things like two-parent homes and study habits explain most of the gap"]),
 ]
 
 T["hiring_race"] = [
@@ -124,8 +146,8 @@ T["local_redlining_compensation"] = [
 ]
 
 C["hate_crime_sentences"] = {
-    "why": "'Much longer' and 'somewhat longer' had no scale.",
-    "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means something like double; “somewhat longer” means a modest addition.",
+    "why": "'Much longer' and 'somewhat longer' had no scale. Ambiguity pass: 'somewhat longer' was defined as 'a modest addition', which is circular.",
+    "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means about double or more; “somewhat longer” means longer, but less than double.",
 }
 T["hate_crime_sentences"] = [
     S("Hate-motivated crimes should carry much longer sentences.",
@@ -237,11 +259,17 @@ T["confederate_monuments"] = [
       no=["Removing, moving or adding context to them"]),
 ]
 
+C["college_admissions_race"] = {
+    "why": "Ambiguity pass: 'a minor factor, such as a tie-breaker' defined the option only by example.",
+    "options": {
+        "1": "Yes, but only as a tie-breaker between otherwise equal applicants",
+    },
+}
 T["college_admissions_race"] = [
     S("Colleges should consider race as one important factor, to increase diversity.",
       yes=["Race-conscious admissions, overturning the 2023 ruling"],
       no=["Race-blind admissions"]),
-    S("Colleges should consider race only as a minor factor, like a tie-breaker.",
+    S("Colleges should consider race only as a tie-breaker between otherwise equal applicants.",
       yes=["Race as a tie-breaker"],
       no=["Race as a major factor", "Race-blind admissions"]),
     S("Colleges shouldn't consider race, but can consider economic hardship.",

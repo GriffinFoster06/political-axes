@@ -1,4 +1,35 @@
 {
+ "min_wage_jobs": {
+  "why": "Ambiguity pass: 'quickly' and 'slowly' had no timeline, and the question never said where the wage is today.",
+  "context": "The federal minimum wage has been $7.25 an hour since 2009. Many states and cities set higher ones.",
+  "options": {
+   "0": "Raise it to $15 within about two years; higher pay for many is worth some lost jobs",
+   "1": "Raise it to $15 gradually, over about five years or more, to limit job losses"
+  }
+ },
+ "union_organizing": {
+  "why": "Ambiguity pass: options bundled fines with the voting rule, and 'Harder' offered only one specific mechanism. The options now differ on one thing: how a union gets recognized and kept.",
+  "options": {
+   "0": "Much easier: recognize the union once most workers sign cards, without a secret-ballot vote",
+   "1": "Somewhat easier: keep the secret-ballot vote, but hold it faster and fine employers more for illegal interference",
+   "3": "Harder than today: add steps or require new votes for workers to form or keep a union"
+  }
+ },
+ "paid_leave": {
+  "why": "Ambiguity pass: option 0 bundled the funding method, and option 1 used an example (4 to 6 weeks) as its definition.",
+  "scope": "This is about leave of several weeks, not ordinary sick days. Assume any guaranteed paid leave is funded by a payroll tax on workers and employers.",
+  "options": {
+   "0": "Guarantee 12 weeks or more of paid leave",
+   "1": "Guarantee paid leave of less than 12 weeks"
+  }
+ },
+ "sick_days": {
+  "why": "Ambiguity pass: option 0 bundled a specific number of days with 'all employers'.",
+  "scope": "Short-term illness, like the flu. Assume about 5 to 7 paid sick days a year.",
+  "options": {
+   "0": "Yes, for every employer, including small businesses"
+  }
+ },
  "regulation_tradeoff": {
   "why": "'Rules' and 'unsafe practices' had no examples.",
   "scope": "Rules like workplace safety standards, food and drug inspections, limits on pollution, overdraft and hidden-fee rules, and licensing and paperwork for new businesses."
@@ -7,6 +38,25 @@
   "why": "No examples of products or harms.",
   "scope": "New products in general, such as new chemicals in household goods, new food additives, medical devices, e-cigarettes and self-driving cars."
  },
+ "big_company_breakup": {
+  "why": "Ambiguity pass: 'proven' didn't say proven where, and option 3 bundled a belief about competition with the policy.",
+  "options": {
+   "1": "Break them up only if a court finds they hurt consumers, workers or competitors",
+   "3": "Leave them alone, including when they buy rivals"
+  }
+ },
+ "bank_rules": {
+  "why": "Ambiguity pass: option 3 bundled a reason ('so banks can lend more') with the policy.",
+  "options": {
+   "3": "Looser: let banks hold less of their own money as a cushion"
+  }
+ },
+ "price_controls": {
+  "why": "Ambiguity pass: 'Yes, including caps...' didn't say whether the answer covers disasters too.",
+  "options": {
+   "0": "Yes: cap prices of essentials when inflation is high, and ban sharp price hikes after disasters"
+  }
+ },
  "economic_system": {
   "why": "'Strong rules', 'large safety net' and 'modest rules' had no reference points.",
   "options": {
@@ -14,8 +64,27 @@
    "3": "Private businesses and markets, with modest rules and a basic safety net, roughly like the US today"
   }
  },
+ "business_incentives": {
+  "why": "Ambiguity pass: option 0 was a reason ('they bring jobs') rather than a policy.",
+  "options": {
+   "0": "Yes, on whatever terms the state or city negotiates",
+   "2": "No; ban tax breaks aimed at individual companies"
+  }
+ },
  "infrastructure": {
-  "why": "'Much more' and 'somewhat more' had no scale.",
-  "scope": "Compared with today. “Much more” means about half again or more; “somewhat more” means a modest increase. Assume the money is borrowed or comes from taxes."
+  "why": "'Much more' and 'somewhat more' had no scale. Ambiguity pass: 'somewhat more' was defined as 'a modest increase', which is circular, and option 3 bundled a reason.",
+  "scope": "Compared with today. “Much more” means about half again or more; “somewhat more” means an increase of less than half. Assume the money is borrowed or comes from taxes.",
+  "options": {
+   "3": "Less than today"
+  }
+ },
+ "min_wage": {
+  "why": "Ambiguity pass: 'about $15' and 'about $10 to $12' left $13 to $14 and $16 to $19 with no option, and inflation indexing was bundled into only some options.",
+  "scope": "This is the national floor. States could still set higher minimums. Assume any new federal minimum then rises with inflation each year.",
+  "options": {
+   "0": "$20 an hour or more",
+   "1": "$15 to $19 an hour",
+   "2": "$8 to $14 an hour"
+  }
  }
 }

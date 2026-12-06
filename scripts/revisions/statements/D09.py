@@ -6,6 +6,13 @@ from statement_kit import S, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["abortion_rule"] = {
+    "why": "Ambiguity pass: options 2 and 3 defined 'specific circumstances' only by example. The exceptions follow-up already asks which circumstances, so the options now point there.",
+    "options": {
+        "2": "Legal for any reason in about the first 12 to 15 weeks; after that, only in specific circumstances you'll choose next",
+        "3": "Legal only in specific circumstances you'll choose next, such as rape, incest, or a threat to the woman's life or health",
+    },
+}
 T["abortion_rule"] = [
     S("Abortion should be legal for any reason at any point in pregnancy.",
       yes=["No legal limit on abortion at any stage"],

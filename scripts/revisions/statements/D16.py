@@ -6,6 +6,12 @@ from statement_kit import S, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["handgun_purchase"] = {
+    "why": "Ambiguity pass: option 4 said 'fewer rules, such as ending background checks', and its statement committed the person to ending checks. The option now says that plainly.",
+    "options": {
+        "4": "Fewer federal rules than today, including ending required background checks at dealers",
+    },
+}
 T["handgun_purchase"] = [
     S("Ban handgun sales to most civilians.",
       yes=["Ending handgun sales to ordinary adults"], no=["Licensed handgun ownership"]),
@@ -15,7 +21,7 @@ T["handgun_purchase"] = [
       yes=["Universal background checks"], no=["A license requirement", "Exempting private sales"]),
     S("Keep current federal handgun law.",
       yes=["Checks at licensed dealers only"], no=["Universal checks or licenses", "Ending dealer checks"]),
-    S("Fewer federal rules on buying handguns, such as ending required background checks.",
+    S("Fewer federal rules on buying handguns, including ending required background checks at dealers.",
       yes=["Ending federal background check requirements"], no=["Checks or licenses"]),
 ]
 
@@ -43,11 +49,17 @@ T["semi_auto_rifles"] = [
       yes=["Ending federal checks for these rifles"], no=["Any federal check or ban"]),
 ]
 
+C["magazine_limit"] = {
+    "why": "Ambiguity pass: '10 or fewer' and 'about 15 to 20' left 11 to 14 and above 20 with no option.",
+    "options": {
+        "1": "Yes, a higher limit, between 11 and 30 rounds",
+    },
+}
 T["magazine_limit"] = [
     S("Limit magazines to 10 rounds or fewer.",
       yes=["Banning magazines over 10 rounds"], no=["Standard 15–30 round magazines"]),
-    S("Limit magazines to about 15 to 20 rounds.",
-      yes=["A cap around 15–20 rounds"], no=["A 10-round cap", "No limit"]),
+    S("Limit magazines to somewhere between 11 and 30 rounds.",
+      yes=["A magazine cap set between 11 and 30 rounds"], no=["A cap of 10 rounds or fewer", "No limit"]),
     S("No limit on magazine size.",
       yes=["Magazines of any size"], no=["Any magazine limit"]),
 ]

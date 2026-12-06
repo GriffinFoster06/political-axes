@@ -13,12 +13,21 @@
    "stem": "Suppose raising the federal minimum wage to $15 would raise pay for millions of workers but cost some low-wage jobs. Which comes closest to your view?",
    "scope": "Assume both effects are real. The question is which tradeoff you'd accept.",
    "options": [
-    "Raise it to $15 quickly; higher pay for many is worth some lost jobs",
-    "Raise it to $15 slowly, over several years, to limit job losses",
+    "Raise it to $15 within about two years; higher pay for many is worth some lost jobs",
+    "Raise it to $15 gradually, over about five years or more, to limit job losses",
     "Raise it only part of the way, or only in areas with high living costs",
     "Don't raise it; lost jobs hurt the least experienced workers most"
    ],
-   "high_pole": "don't raise"
+   "high_pole": "don't raise",
+   "context": "The federal minimum wage has been $7.25 an hour since 2009. Many states and cities set higher ones.",
+   "facts": [
+    {
+     "claim": "Federal minimum wage is $7.25 an hour, unchanged since July 2009",
+     "source": "US Department of Labor, via FRED series STTMINWGFG (2026: 7.25)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "right_to_work",
@@ -63,10 +72,10 @@
    "stem": "How easy should it be for workers to form a union at their workplace?",
    "scope": "Private-sector workplaces.",
    "options": [
-    "Much easier: the union is recognized once most workers sign cards, with large fines for employers who interfere",
-    "Somewhat easier: faster votes and larger fines for illegal interference",
+    "Much easier: recognize the union once most workers sign cards, without a secret-ballot vote",
+    "Somewhat easier: keep the secret-ballot vote, but hold it faster and fine employers more for illegal interference",
     "Keep today's rules",
-    "Harder: hold new votes every few years for workers to keep the union"
+    "Harder than today: add steps or require new votes for workers to form or keep a union"
    ],
    "high_pole": "harder"
   },
@@ -96,11 +105,11 @@
    ],
    "format": "position",
    "stem": "Which comes closest to what federal law should do about paid leave for a new child or a serious illness?",
-   "scope": "This is about leave of several weeks, not ordinary sick days.",
+   "scope": "This is about leave of several weeks, not ordinary sick days. Assume any guaranteed paid leave is funded by a payroll tax on workers and employers.",
    "context": "Federal law gives many workers up to 12 weeks of unpaid, job-protected leave. It does not require paid leave.",
    "options": [
-    "Guarantee 12 weeks or more of paid leave, funded by a payroll tax",
-    "Guarantee a shorter paid leave, such as 4 to 6 weeks",
+    "Guarantee 12 weeks or more of paid leave",
+    "Guarantee paid leave of less than 12 weeks",
     "No requirement, but give tax credits to employers who offer paid leave",
     "No federal role; leave it to employers and states"
    ],
@@ -122,9 +131,9 @@
    ],
    "format": "position",
    "stem": "Should employers be required to give workers paid sick days?",
-   "scope": "Short-term illness, like the flu.",
+   "scope": "Short-term illness, like the flu. Assume about 5 to 7 paid sick days a year.",
    "options": [
-    "Yes, at least 7 days a year, for all employers",
+    "Yes, for every employer, including small businesses",
     "Yes, but only employers with more than 50 workers",
     "No requirement; leave it to states and employers"
    ],
@@ -213,9 +222,9 @@
    "scope": "Think of companies with most of the business in their field, such as online search or meatpacking.",
    "options": [
     "Break them up, even if their prices are low",
-    "Break them up only if they are proven to hurt consumers, workers or competitors",
+    "Break them up only if a court finds they hurt consumers, workers or competitors",
     "Leave existing companies alone, but block them from buying rivals",
-    "Leave them alone; large size usually reflects success, and new competitors will emerge"
+    "Leave them alone, including when they buy rivals"
    ],
    "high_pole": "leave alone"
   },
@@ -249,7 +258,7 @@
     "Much stricter: break up the largest banks",
     "Stricter: make banks hold more of their own money as a cushion against losses",
     "About as strict as today",
-    "Looser than today, so banks can lend more"
+    "Looser: let banks hold less of their own money as a cushion"
    ],
    "high_pole": "looser"
   },
@@ -308,7 +317,7 @@
    "stem": "Should government limit how much businesses can charge for essentials like food, water and gas?",
    "scope": "Think of essentials, not luxuries. Rent is asked about separately.",
    "options": [
-    "Yes, including caps on prices for essentials when inflation is high",
+    "Yes: cap prices of essentials when inflation is high, and ban sharp price hikes after disasters",
     "Only after disasters: ban sharp price hikes during declared emergencies",
     "No; high prices draw in more supply and should be allowed, even after disasters"
    ],
@@ -430,9 +439,9 @@
    "stem": "Should states and cities offer tax breaks to persuade companies to build factories or offices there?",
    "scope": "Deals like tax breaks for a company that brings jobs to an area.",
    "options": [
-    "Yes, they bring jobs",
+    "Yes, on whatever terms the state or city negotiates",
     "Only with strict job guarantees and repayment if the company leaves",
-    "No; ban these deals"
+    "No; ban tax breaks aimed at individual companies"
    ],
    "high_pole": "ban"
   },
@@ -462,12 +471,12 @@
    ],
    "format": "position",
    "stem": "How much should the federal government spend on roads, bridges, water systems and the power grid?",
-   "scope": "Compared with today. “Much more” means about half again or more; “somewhat more” means a modest increase. Assume the money is borrowed or comes from taxes.",
+   "scope": "Compared with today. “Much more” means about half again or more; “somewhat more” means an increase of less than half. Assume the money is borrowed or comes from taxes.",
    "options": [
     "Much more",
     "Somewhat more",
     "About the same",
-    "Less; leave more to states and private companies"
+    "Less than today"
    ],
    "high_pole": "less"
   }

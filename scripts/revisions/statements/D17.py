@@ -50,6 +50,12 @@ T["psychedelics"] = [
       yes=["Keeping psilocybin banned"], no=["Any legal psilocybin use"]),
 ]
 
+C["supervised_sites"] = {
+    "why": "Ambiguity pass: option 2 bundled a reason with the rule.",
+    "options": {
+        "2": "No; make them illegal",
+    },
+}
 T["supervised_sites"] = [
     S("Cities should be able to run supervised drug use sites, with federal funding.",
       yes=["Overdose prevention sites", "Federal money for them"], no=["Banning these sites"]),
@@ -92,18 +98,31 @@ T["adult_content"] = [
       yes=["Banning pornography"], no=["Any legal pornography"]),
 ]
 
+C["aid_in_dying"] = {
+    "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example.",
+    "options": {
+        "0": "Yes, with one doctor's approval and a waiting period of about two weeks or less",
+        "1": "Yes, with stricter safeguards: two doctors' approval and a longer wait",
+    },
+}
 T["aid_in_dying"] = [
-    S("Doctors should be able to prescribe life-ending medicine to a dying, mentally capable adult, with a short wait.",
-      yes=["Medical aid in dying with a brief waiting period"], no=["Banning medical aid in dying"]),
-    S("Allow medical aid in dying only with strict safeguards, like two doctors' approval and a longer wait.",
+    S("Doctors should be able to prescribe life-ending medicine to a dying, mentally capable adult, with one doctor's approval and a wait of about two weeks or less.",
+      yes=["Medical aid in dying with one doctor's approval and a brief waiting period"], no=["Banning medical aid in dying"]),
+    S("Allow medical aid in dying only with stricter safeguards: two doctors' approval and a longer wait.",
       yes=["Strict safeguards and longer waits"], no=["Short waits", "A ban"]),
     S("Doctors shouldn't be allowed to prescribe life-ending medicine.",
       yes=["Banning medical aid in dying"], no=["Any legal aid in dying"]),
 ]
 T["aid_in_dying_cases"] = existing("D17", "aid_in_dying_cases")
 
+C["sin_taxes"] = {
+    "why": "Ambiguity pass: option 0 bundled a reason with the policy.",
+    "options": {
+        "0": "No extra taxes to discourage use, including on tobacco and alcohol",
+    },
+}
 T["sin_taxes"] = [
-    S("No extra taxes to discourage use; adults should make their own choices.",
+    S("No extra taxes to discourage use, including on tobacco and alcohol.",
       yes=["Ending extra taxes on tobacco and alcohol"], no=["Soda or junk food taxes"]),
     S("Extra taxes only on tobacco and alcohol, as today.",
       yes=["Today's tobacco and alcohol taxes"], no=["Soda and junk food taxes", "Ending these taxes"]),

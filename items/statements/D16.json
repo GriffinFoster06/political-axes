@@ -40,7 +40,7 @@
    ]
   },
   {
-   "t": "Fewer federal rules on buying handguns, such as ending required background checks.",
+   "t": "Fewer federal rules on buying handguns, including ending required background checks at dealers.",
    "yes": [
     "Ending federal background check requirements"
    ],
@@ -148,12 +148,12 @@
    ]
   },
   {
-   "t": "Limit magazines to about 15 to 20 rounds.",
+   "t": "Limit magazines to somewhere between 11 and 30 rounds.",
    "yes": [
-    "A cap around 15–20 rounds"
+    "A magazine cap set between 11 and 30 rounds"
    ],
    "no": [
-    "A 10-round cap",
+    "A cap of 10 rounds or fewer",
     "No limit"
    ]
   },

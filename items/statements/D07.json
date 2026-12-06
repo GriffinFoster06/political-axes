@@ -509,7 +509,7 @@
  ],
  "election_deepfakes": [
   {
-   "t": "It should be illegal for anyone to share unlabeled AI fakes of candidates in the months before an election.",
+   "t": "It should be illegal for anyone to share unlabeled AI fakes of candidates in the 90 days before an election.",
    "yes": [
     "Penalties for individuals and campaigns who share unlabeled deepfakes"
    ],
@@ -559,7 +559,7 @@
    ]
   },
   {
-   "t": "No automation tax; it would slow productivity growth.",
+   "t": "No automation tax, and keep today's tax breaks for machines.",
    "yes": [
     "Leaving automation decisions untaxed"
    ],

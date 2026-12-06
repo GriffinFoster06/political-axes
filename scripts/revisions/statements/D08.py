@@ -40,12 +40,19 @@ T["cameras_tradeoff"] = trade(
     S("You weigh privacy and solving crimes about equally.",
       means=["You'd allow cameras in high-crime spots with limits on how long footage is kept"]))
 
+C["encryption_access"] = {
+    "why": "Ambiguity pass: option 0 was a reason rather than a policy, and option 1 defined 'most serious cases' only by example.",
+    "options": {
+        "0": "No; never require a way to unlock encrypted phones or messages",
+        "1": "Only for terrorism, child exploitation and violent crimes",
+    },
+}
 T["encryption_access"] = [
     S("Tech companies shouldn't build a way to unlock encrypted phones and messages, even with a court order.",
       yes=["Strong encryption that no one, including the company, can unlock"],
       no=["Required back doors for police"]),
-    S("Require a way to unlock encrypted data only in the most serious cases, like terrorism or child exploitation.",
-      yes=["Court-ordered access for terrorism and child exploitation cases"],
+    S("Require a way to unlock encrypted data only for terrorism, child exploitation and violent crimes.",
+      yes=["Court-ordered access in terrorism, child exploitation and violent crime cases"],
       no=["Access in ordinary criminal cases", "No access at all"]),
     S("Tech companies should give police a way to unlock encrypted data in any criminal case with a court order.",
       yes=["Required unlock methods for any court order"],
@@ -68,6 +75,12 @@ T["facial_recognition"] = [
 ]
 T["facial_recognition_cases"] = existing("D08", "facial_recognition_cases")
 
+C["data_privacy_law"] = {
+    "why": "Ambiguity pass: option 3 was a reason rather than a policy, so it was unclear how it differed from option 2.",
+    "options": {
+        "3": "No new privacy laws at any level, federal or state",
+    },
+}
 T["data_privacy_law"] = [
     S("A strict federal privacy law: companies need your permission before collecting or selling your data.",
       yes=["Opt-in consent for collecting location, browsing and purchase data"],
@@ -78,7 +91,7 @@ T["data_privacy_law"] = [
     S("No federal privacy law; leave it to states.",
       yes=["State privacy laws like California's"],
       no=["A national privacy law"]),
-    S("No new privacy laws; people can choose which services to use.",
+    S("No new privacy laws at any level, federal or state.",
       yes=["Leaving data practices to companies and customers"],
       no=["Federal or state privacy rules"]),
 ]
@@ -134,6 +147,12 @@ T["dna_databases"] = [
       no=["Limits on police DNA searches"]),
 ]
 
+C["workplace_monitoring"] = {
+    "why": "Ambiguity pass: option 2 was a reason rather than a rule.",
+    "options": {
+        "2": "Yes, freely, with no requirement to tell workers",
+    },
+}
 T["workplace_monitoring"] = [
     S("Employers shouldn't monitor workers' computers, keystrokes or locations without agreement for specific reasons.",
       yes=["Monitoring only with worker consent and a stated reason"],
@@ -141,7 +160,7 @@ T["workplace_monitoring"] = [
     S("Employers can monitor workers, but must say exactly what is monitored.",
       yes=["Disclosure of what's tracked"],
       no=["Secret monitoring", "Banning monitoring"]),
-    S("Employers can monitor freely; it's their equipment and time.",
+    S("Employers can monitor freely, with no requirement to tell workers.",
       yes=["Keystroke, screen and location tracking on work devices and time"],
       no=["Limits or notice rules on workplace monitoring"]),
 ]

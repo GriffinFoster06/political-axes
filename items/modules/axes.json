@@ -326,16 +326,16 @@
    "axes": [
     {
      "id": "NORMS",
-     "name": "Presidential power",
+     "name": "Checks on power",
      "minus": "Checks and balances",
-     "plus": "Strong executive",
-     "about": "How much power presidents should have, and how much to rely on courts and checks.",
+     "plus": "Fewer checks",
+     "about": "How far power should be limited by courts, Congress, Senate rules and election results, especially a president's power.",
      "bands": [
-      "Strong checks and balances: limit presidential power, respect courts and institutional rules, whoever is president.",
-      "Lean toward checks on the president, with room to act in emergencies.",
-      "Balance presidential action with checks.",
-      "Presidents should have more room to act without Congress or courts.",
-      "A strong executive that can act decisively, even past traditional limits."
+      "Strong checks: courts, Congress and institutional rules should limit any president or majority, whoever is in power.",
+      "Lean toward checks, with room for leaders to act in real emergencies.",
+      "Balance checks against letting leaders and majorities act.",
+      "Leaders and majorities should have more room to act without being blocked by courts, rules or Congress.",
+      "Few checks: leaders should act decisively, even past traditional limits."
      ]
     },
     {
@@ -355,8 +355,8 @@
     {
      "id": "TRUST",
      "name": "Trust in government",
-     "minus": "Trusting",
-     "plus": "Distrusting",
+     "minus": "Trusts government",
+     "plus": "Distrusts government",
      "about": "How much you trust government to be honest and competent, whoever is in charge.",
      "bands": [
       "Government is mostly honest and competent, whoever is in charge.",
@@ -369,8 +369,8 @@
     {
      "id": "ESTAB",
      "name": "Trust in experts and media",
-     "minus": "Trusting",
-     "plus": "Distrusting",
+     "minus": "Trusts experts and media",
+     "plus": "Distrusts experts and media",
      "about": "How much you trust scientists, experts, news organizations and official statistics.",
      "bands": [
       "Trust scientists, experts, the news media and official statistics.",

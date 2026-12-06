@@ -235,7 +235,33 @@
     "Somewhat smaller",
     "Much smaller, doing far less"
    ],
-   "high_pole": "smaller"
+   "high_pole": "smaller",
+   "definitions": [
+    {
+     "term": "much bigger",
+     "text": "Federal spending up by a quarter or more.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat bigger",
+     "text": "Federal spending up, but by less than a quarter.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat smaller",
+     "text": "Federal spending down, but by less than a quarter.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "much smaller",
+     "text": "Federal spending down by a quarter or more.",
+     "source": "descriptive",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "experimentation_tradeoff",

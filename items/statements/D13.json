@@ -13,7 +13,7 @@
    ]
   },
   {
-   "t": "The gap comes from a mix of past discrimination and differences in choices, families and culture.",
+   "t": "The gap comes about equally from past discrimination and from differences in choices, families and culture.",
    "means": [
     "History and present-day choices both matter about equally"
    ]
@@ -29,51 +29,51 @@
   {
    "t": "Higher arrest rates for Black Americans mostly reflect bias in policing and courts.",
    "means": [
-    "Police stop, search and arrest Black people more for the same behavior"
+    "Most of the gap would disappear if policing and courts treated everyone the same"
    ]
   },
   {
    "t": "Higher arrest rates reflect bias and differences in crime rates about equally.",
    "means": [
-    "Both biased policing and more crime in some areas matter"
+    "Roughly half the gap is bias, and half is differences in crime rates"
    ]
   },
   {
-   "t": "Higher arrest rates mostly reflect higher crime rates driven by poverty and neighborhood conditions.",
+   "t": "Higher arrest rates mostly reflect differences in crime rates, with some bias.",
    "means": [
-    "Poor, high-crime neighborhoods explain most of the gap, more than police bias"
+    "Most of the gap comes from differences in crime rates, and a smaller part from bias"
    ]
   },
   {
-   "t": "Higher arrest rates mostly reflect higher crime rates driven by family and culture.",
+   "t": "Higher arrest rates almost entirely reflect differences in crime rates.",
    "means": [
-    "Family structure and culture explain most of the gap, more than police bias or poverty"
+    "Bias in policing and courts explains little or none of the gap"
    ]
   }
  ],
  "gap_cause_tests": [
   {
-   "t": "Racial gaps in test scores mostly reflect biased tests.",
+   "t": "Racial gaps in test scores mostly reflect unfair tests or unequal schools.",
    "means": [
-    "The tests measure background more than ability or learning"
-   ]
-  },
-  {
-   "t": "Racial gaps in test scores mostly reflect unequal schools and resources.",
-   "means": [
-    "Underfunded schools, weaker teachers and fewer resources explain most of the gap"
+    "Biased tests or worse-funded, worse-staffed schools explain most of the gap"
    ]
   },
   {
    "t": "Racial gaps in test scores mostly reflect family income and neighborhood conditions.",
    "means": [
-    "Poverty and the neighborhoods children grow up in explain most of the gap"
+    "Differences in money and neighborhoods, more than schools or family culture, explain most of the gap"
+   ]
+  },
+  {
+   "t": "Money and neighborhoods matter about as much as family structure and culture.",
+   "means": [
+    "Income and neighborhoods explain about half the gap, and family structure and culture about half"
    ]
   },
   {
    "t": "Racial gaps in test scores mostly reflect family structure and culture.",
    "means": [
-    "Differences in family life and attitudes toward school explain most of the gap"
+    "Things like two-parent homes and study habits explain most of the gap"
    ]
   }
  ],
@@ -606,7 +606,7 @@
    ]
   },
   {
-   "t": "Colleges should consider race only as a minor factor, like a tie-breaker.",
+   "t": "Colleges should consider race only as a tie-breaker between otherwise equal applicants.",
    "yes": [
     "Race as a tie-breaker"
    ],

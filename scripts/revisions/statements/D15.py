@@ -7,27 +7,33 @@ from statement_kit import S, trade, existing, write, write_clarity  # noqa: E402
 C, T = {}, {}
 
 C["police_spending"] = {
-    "why": "'A lot' and 'somewhat' had no scale.",
-    "scope": "Think about cities in general, not only your own. “A lot” means a quarter or more; “somewhat” means about 5% to 10%. Social services means things like mental health crisis teams, addiction treatment and youth programs.",
+    "why": "'A lot' and 'somewhat' had no scale. Ambiguity pass: 'somewhat' (5% to 10%) and 'a lot' (25%+) left 11% to 24% with no option, and the cuts and increases were bundled with what the money is for.",
+    "scope": "Think about cities in general, not only your own. “A lot” means by a quarter or more; “somewhat” means by less than a quarter.",
+    "options": {
+        "1": "Cut it a lot",
+        "2": "Cut it somewhat",
+        "4": "Increase it somewhat",
+        "5": "Increase it a lot",
+    },
 }
 T["police_spending"] = [
     S("Replace police departments with other public-safety services.",
       yes=["Abolishing police departments", "Crisis teams, violence interrupters and social services in their place"],
       no=["Keeping police departments"]),
-    S("Cut police budgets a lot and move the money to social services.",
-      yes=["Cutting police budgets by a quarter or more", "Funding crisis teams, treatment and youth programs"],
-      no=["Keeping or raising police budgets"]),
-    S("Cut police budgets somewhat and move some money to social services.",
-      yes=["Cuts of about 5–10% shifted to social services"],
+    S("Cut police budgets by a quarter or more.",
+      yes=["Cutting police budgets by 25% or more"],
+      no=["Keeping or raising police budgets", "Abolishing police departments"]),
+    S("Cut police budgets by less than a quarter.",
+      yes=["Police budget cuts of under 25%"],
       no=["Deep cuts", "Raising police budgets"]),
     S("Keep police spending about the same.",
       yes=["Today's police budgets"],
-      no=["Cutting or raising them"]),
-    S("Raise police spending somewhat, to hire and train more officers.",
-      yes=["About 5–10% more for hiring and training"],
-      no=["Cutting police budgets"]),
-    S("Raise police spending a lot, to hire and train many more officers.",
-      yes=["A quarter or more added to police budgets", "Many more officers on the streets"],
+      no=["Cutting police budgets", "Raising police budgets"]),
+    S("Raise police budgets by less than a quarter.",
+      yes=["Police budget increases of under 25%"],
+      no=["Cutting police budgets", "Raising budgets by a quarter or more"]),
+    S("Raise police budgets by a quarter or more.",
+      yes=["Adding 25% or more to police budgets"],
       no=["Cutting police budgets"]),
 ]
 
@@ -98,11 +104,17 @@ T["violent_sentences"] = [
       yes=["Substantially longer sentences for violent crimes"], no=["Shorter sentences"]),
 ]
 
+C["death_penalty"] = {
+    "why": "Ambiguity pass: 'the most extreme murders' was defined only by example.",
+    "options": {
+        "1": "Only for murders of several people or of a child",
+    },
+}
 T["death_penalty"] = [
     S("The death penalty should never be used for murder.",
       yes=["Abolishing the death penalty"], no=["Executions for any murder"]),
-    S("The death penalty only for the most extreme murders, like killing several people or a child.",
-      yes=["Executions limited to the worst murders"], no=["Abolishing the death penalty", "Using it for most planned murders"]),
+    S("The death penalty only for murders of several people or of a child.",
+      yes=["Executions limited to multiple murders and murders of children"], no=["Abolishing the death penalty", "Using it for most planned murders"]),
     S("The death penalty for most planned murders.",
       yes=["Wide use of the death penalty for premeditated murder"], no=["Abolishing or narrowly limiting it"]),
 ]
@@ -217,12 +229,18 @@ T["asset_forfeiture"] = [
       yes=["Today's civil forfeiture"], no=["Requiring a conviction"]),
 ]
 
+C["stop_and_frisk"] = {
+    "why": "Ambiguity pass: option 2 was a reason ('it helps prevent crime') rather than a rule.",
+    "options": {
+        "2": "Yes, whenever an officer finds someone suspicious",
+    },
+}
 T["stop_and_frisk"] = [
     S("Police shouldn't stop and frisk people they find suspicious.",
       yes=["Ending stop-and-frisk"], no=["Pat-downs based on suspicion"]),
     S("Stop-and-frisk only with specific reasons, recorded and reviewed for bias.",
       yes=["Documented, reviewed stops"], no=["Stops on hunches", "A total ban"]),
-    S("Police should stop and frisk suspicious people in high-crime areas.",
+    S("Police should be able to stop and frisk anyone they find suspicious in high-crime areas.",
       yes=["Wide use of stop-and-frisk"], no=["Limits that discourage stops"]),
 ]
 

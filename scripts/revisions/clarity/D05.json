@@ -1,4 +1,39 @@
 {
+ "climate_willing_to_pay": {
+  "why": "Ambiguity pass: '$50 or more', 'about $20' and 'about $5' left gaps; amounts like $10 or $35 fit no option.",
+  "options": {
+   "1": "$10 to $49",
+   "2": "$1 to $9"
+  }
+ },
+ "carbon_tax": {
+  "why": "Ambiguity pass: 'around $100' and '$25 to $50' left $60 to $90 with no option.",
+  "options": {
+   "0": "Yes, $75 a ton or more, rising over time",
+   "1": "Yes, under $75 a ton"
+  }
+ },
+ "nuclear_power": {
+  "why": "Ambiguity pass: options 2 and 3 crossed how many plants with how fast they're approved, so 'many plants under today's rules' had no answer. Approval speed is already asked in permitting_tradeoff, so the options are now only about how many plants. 'Some' and 'many' now have meanings.",
+  "scope": "Plants that make electricity from nuclear energy, whatever the approval process. How fast projects should be approved is asked separately.",
+  "context": "About 94 operating reactors make about 17% of US electricity.",
+  "options": {
+   "2": "Some new plants: about enough to replace the ones that close",
+   "3": "Many new plants: a large expansion of nuclear power"
+  }
+ },
+ "ev_requirement": {
+  "why": "Ambiguity pass: 'by 2035' made a different deadline (2040) fit no option.",
+  "options": {
+   "0": "Yes, by 2035 or another set date"
+  }
+ },
+ "ev_tax_credit": {
+  "why": "Ambiguity pass: option 1 bundled a smaller amount with an income limit.",
+  "options": {
+   "1": "Yes, a credit under $7,500"
+  }
+ },
  "env_jobs_tradeoff": {
   "why": "No examples of the rules or jobs at stake.",
   "scope": "Industries like coal and metal mining, oil and gas, and manufacturing. Rules like limits on mine runoff, smokestack emissions and drilling near water supplies."
@@ -8,9 +43,10 @@
   "scope": "Projects of any kind of energy. Reviews study effects on wildlife, water, air and nearby residents, and today can take 4 years or more for major projects."
  },
  "climate_action": {
-  "why": "'Fast, deep' and 'noticeably' had no scale.",
+  "why": "'Fast, deep' and 'noticeably' had no scale. Ambiguity pass: 'fast, deep cuts' was defined only by example ('such as halving'), and 'gradual' had no contrast point.",
   "options": {
-   "0": "Require fast, deep cuts in greenhouse gas emissions, such as halving them within 10 years, even if energy prices rise noticeably"
+   "0": "Require cuts of about half or more in greenhouse gas emissions within 10 years, even if energy prices rise noticeably",
+   "1": "Require slower cuts in emissions, accepting small increases in energy prices"
   }
  }
 }

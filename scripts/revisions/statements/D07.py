@@ -204,8 +204,14 @@ T["data_centers"] = [
       no=["Limits or extra charges on data centers"]),
 ]
 
+C["election_deepfakes"] = {
+    "why": "Ambiguity pass: 'in the months before an election' had no length.",
+    "options": {
+        "0": "Yes, for anyone sharing it in the 90 days before an election",
+    },
+}
 T["election_deepfakes"] = [
-    S("It should be illegal for anyone to share unlabeled AI fakes of candidates in the months before an election.",
+    S("It should be illegal for anyone to share unlabeled AI fakes of candidates in the 90 days before an election.",
       yes=["Penalties for individuals and campaigns who share unlabeled deepfakes"],
       no=["Relying only on fraud and defamation laws"]),
     S("Only campaigns and paid advertisers must label AI fakes; no penalties for individuals.",
@@ -216,6 +222,12 @@ T["election_deepfakes"] = [
       no=["Labeling rules or penalties for deepfakes"]),
 ]
 
+C["automation_tax"] = {
+    "why": "Ambiguity pass: option 2 was a reason rather than a policy.",
+    "options": {
+        "2": "No special tax and no change to tax breaks",
+    },
+}
 T["automation_tax"] = [
     S("Companies should pay a special tax when robots or AI replace workers, used to support those workers.",
       yes=["A tax on replacing workers with machines", "Using it to support displaced workers"],
@@ -223,7 +235,7 @@ T["automation_tax"] = [
     S("No special automation tax, but end tax breaks that favor machines over workers.",
       yes=["Ending write-offs that make machines cheaper than people"],
       no=["A robot tax", "Keeping those tax breaks"]),
-    S("No automation tax; it would slow productivity growth.",
+    S("No automation tax, and keep today's tax breaks for machines.",
       yes=["Leaving automation decisions untaxed"],
       no=["Any tax on replacing workers with machines"]),
 ]

@@ -310,16 +310,16 @@
  ],
  "aid_in_dying": [
   {
-   "t": "Doctors should be able to prescribe life-ending medicine to a dying, mentally capable adult, with a short wait.",
+   "t": "Doctors should be able to prescribe life-ending medicine to a dying, mentally capable adult, with one doctor's approval and a wait of about two weeks or less.",
    "yes": [
-    "Medical aid in dying with a brief waiting period"
+    "Medical aid in dying with one doctor's approval and a brief waiting period"
    ],
    "no": [
     "Banning medical aid in dying"
    ]
   },
   {
-   "t": "Allow medical aid in dying only with strict safeguards, like two doctors' approval and a longer wait.",
+   "t": "Allow medical aid in dying only with stricter safeguards: two doctors' approval and a longer wait.",
    "yes": [
     "Strict safeguards and longer waits"
    ],
@@ -344,7 +344,7 @@
  ],
  "sin_taxes": [
   {
-   "t": "No extra taxes to discourage use; adults should make their own choices.",
+   "t": "No extra taxes to discourage use, including on tobacco and alcohol.",
    "yes": [
     "Ending extra taxes on tobacco and alcohol"
    ],

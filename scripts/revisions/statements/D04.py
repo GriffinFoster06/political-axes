@@ -6,16 +6,27 @@ from statement_kit import S, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["zoning_density"] = {
+    "why": "Ambiguity pass: the question asked what cities should allow, but option 0 required cities (who decides?) and option 2 handed the decision to neighborhoods. The options are now all about what gets allowed. 'Apartment buildings' now has a size.",
+    "stem": "What should be allowed in city and suburban neighborhoods now zoned only for single-family houses?",
+    "scope": "Neighborhoods in cities and suburbs with high housing costs. Whether states should override local zoning is asked next.",
+    "options": {
+        "0": "Apartment buildings (5 or more homes) in most of these neighborhoods",
+        "1": "Duplexes, triplexes and townhomes, but not apartment buildings of 5 or more homes",
+        "2": "More homes only where the neighborhood itself agrees",
+        "3": "Single-family houses only, as now",
+    },
+}
 T["zoning_density"] = [
-    S("Cities should be required to allow apartment buildings in most neighborhoods.",
-      yes=["Ending single-family-only zoning in high-cost cities and suburbs", "Apartment buildings on most residential streets"],
+    S("Allow apartment buildings in most neighborhoods now zoned for single-family houses.",
+      yes=["Ending single-family-only zoning in high-cost cities and suburbs", "Buildings of 5 or more homes on most residential streets"],
       no=["Keeping neighborhoods limited to single houses"]),
-    S("Allow duplexes and townhomes in single-family neighborhoods, but not large apartment buildings.",
+    S("Allow duplexes, triplexes and townhomes in single-family neighborhoods, but not apartment buildings.",
       yes=["Two- to four-unit homes and townhomes on single-family lots"],
-      no=["Large apartment buildings in those neighborhoods", "Keeping single-family-only zoning"]),
-    S("Each neighborhood should decide what can be built.",
+      no=["Buildings of 5 or more homes in those neighborhoods", "Keeping single-family-only zoning"]),
+    S("Allow more homes only where the neighborhood agrees.",
       yes=["Neighborhood votes or local boards deciding on new housing types"],
-      no=["City or state rules requiring more housing types"]),
+      no=["Allowing more homes over a neighborhood's objection"]),
     S("Keep single-family zoning.",
       yes=["Neighborhoods limited to one house per lot"],
       no=["Duplexes, townhomes or apartments in those neighborhoods"]),
@@ -45,19 +56,29 @@ T["housing_approval"] = [
       no=["Automatic approval"]),
 ]
 
+C["rent_control"] = {
+    "why": "Ambiguity pass: the stem asked whether cities should be 'allowed' to cap rent, but the options were about the caps themselves, so 'No limits' also meant banning cities from deciding. Option 1 bundled an exemption for new buildings, and 'a few percent' had no size.",
+    "stem": "What limit, if any, should there be on how much landlords can raise the rent each year?",
+    "scope": "Limits for existing tenants in existing buildings. This is about the rule you want, not which level of government should set it.",
+    "options": {
+        "0": "A strict limit: no more than inflation",
+        "1": "A moderate limit: inflation plus up to about 5 percentage points",
+        "2": "Limits only temporarily, during declared emergencies",
+    },
+}
 T["rent_control"] = [
-    S("Cities should strictly limit rent increases, such as to inflation.",
+    S("Rent increases for existing tenants should be capped at inflation.",
       yes=["Capping yearly rent increases for existing tenants at inflation"],
-      no=["Exempting new buildings", "No limits"]),
-    S("Moderate limits on rent increases, with new buildings exempt.",
-      yes=["Caps of about inflation plus a few percent", "Exempting newly built housing"],
+      no=["Caps above inflation", "No limits"]),
+    S("Rent increases should be capped at inflation plus up to about 5 points.",
+      yes=["Caps of about inflation plus a few points, up to about 5"],
       no=["Strict inflation-only caps", "No limits"]),
-    S("Limit rent increases only temporarily during emergencies.",
+    S("Limit rent increases only temporarily, during declared emergencies.",
       yes=["Emergency caps after disasters"],
       no=["Permanent rent control"]),
     S("No limits on rent increases.",
-      yes=["Letting landlords set rents freely", "State bans on local rent control"],
-      no=["Any rent control"]),
+      yes=["Letting landlords set rents freely"],
+      no=["Any permanent or emergency rent cap"]),
 ]
 
 T["eviction_cause"] = [
@@ -141,6 +162,12 @@ T["involuntary_treatment"] = [
       no=["Today's narrow standard"]),
 ]
 
+C["investor_homes"] = {
+    "why": "Ambiguity pass: option 2 was a reason ('they add rental housing') rather than a policy.",
+    "options": {
+        "2": "Yes, with no special limits",
+    },
+}
 T["investor_homes"] = [
     S("Ban large investment firms from buying single-family homes to rent out.",
       yes=["Barring firms with hundreds of homes from buying more"],
@@ -148,7 +175,7 @@ T["investor_homes"] = [
     S("Allow large investors to buy homes, but with limits or extra taxes.",
       yes=["Caps or extra taxes on large investors' home purchases"],
       no=["An outright ban", "No limits"]),
-    S("Let large investment firms buy homes to rent; they add rental housing.",
+    S("Let large investment firms buy homes to rent, with no special limits.",
       yes=["No limits on investor purchases"],
       no=["Bans or extra taxes on investors"]),
 ]
@@ -168,24 +195,42 @@ T["short_term_rentals"] = [
       no=["Bans or registration rules"]),
 ]
 
+C["mortgage_deduction"] = {
+    "why": "Ambiguity pass: option 0 bundled what to do with the savings, and 'smaller mortgages' had no threshold.",
+    "context": "Today the deduction covers interest on up to $750,000 of mortgage debt.",
+    "options": {
+        "0": "No; end it",
+        "1": "Keep it, but only for mortgages smaller than today's $750,000 limit",
+    },
+}
 T["mortgage_deduction"] = [
-    S("End the mortgage interest deduction and use the money for renters or first-time buyers.",
-      yes=["Repealing the deduction", "Aid for renters or first-time buyers"],
-      no=["Keeping the deduction"]),
-    S("Keep the mortgage interest deduction only for smaller mortgages.",
-      yes=["Lowering the cap on mortgages that qualify"],
-      no=["Repealing the deduction", "Keeping it as is"]),
+    S("End the mortgage interest deduction.",
+      yes=["Repealing the mortgage interest deduction"],
+      no=["Keeping the deduction in any form"]),
+    S("Keep the mortgage interest deduction, but lower the $750,000 limit.",
+      yes=["A mortgage limit below $750,000 for the deduction"],
+      no=["Ending the deduction", "Keeping today's $750,000 limit"]),
     S("Keep the mortgage interest deduction as it is.",
-      yes=["Today's deduction"],
-      no=["Cutting or expanding it"]),
+      yes=["Today's deduction, on up to $750,000 of mortgage debt"],
+      no=["Cutting or expanding the deduction"]),
     S("Expand the mortgage interest deduction to help more homeowners.",
-      yes=["Letting homeowners who don't itemize claim it", "A higher cap"],
-      no=["Limiting or repealing it"]),
+      yes=["Letting homeowners who don't itemize claim the deduction", "A limit above $750,000"],
+      no=["Limiting or repealing the deduction"]),
 ]
 
 C["transit_vs_roads"] = {
-    "why": "Didn't say what kinds of spending are in play.",
+    "why": "Didn't say what kinds of spending are in play. Ambiguity pass: 'much more' and 'somewhat more' had no size.",
     "scope": "Federal and state transportation spending. Transit means buses, subways, light rail and commuter trains; roads means highways, new lanes and bridges.",
+    "definitions": [
+        {
+            "term": "much more to transit",
+            "text": "Moving a quarter or more of today's road money to transit.",
+        },
+        {
+            "term": "somewhat more to transit",
+            "text": "Moving less than a quarter of today's road money to transit.",
+        },
+    ],
 }
 T["transit_vs_roads"] = [
     S("Shift much more transportation money to transit and away from new roads.",

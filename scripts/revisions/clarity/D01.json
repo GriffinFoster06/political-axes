@@ -1,25 +1,110 @@
 {
+ "income_tax_structure": {
+  "why": "Ambiguity pass: options 1 and 3 had no top-rate boundary, so a 45% or 35% top rate fit nowhere clearly.",
+  "options": {
+   "1": "Somewhat more graduated: a top rate between 38% and 50%, with middle-income rates the same or lower",
+   "3": "Fewer rates (two or three) and a top rate below 37%"
+  }
+ },
+ "low_income_tax": {
+  "why": "Ambiguity pass: 'households with low incomes' had no definition.",
+  "scope": "Federal income tax only. Payroll taxes for Social Security and Medicare are separate. “Households with low incomes” means the roughly 4 in 10 households that owe no federal income tax today."
+ },
+ "tax_burden_principle": {
+  "why": "Ambiguity pass: 'much larger' and 'somewhat larger' had no size.",
+  "scope": "Count all the taxes a person pays, not only income tax.",
+  "definitions": [
+   {
+    "term": "much larger share",
+    "text": "At least twice the share of income that a middle earner pays, for example 40% against 20%."
+   },
+   {
+    "term": "somewhat larger share",
+    "text": "A bigger share of income than a middle earner pays, but less than twice as big."
+   }
+  ]
+ },
  "top_income_tax": {
-  "why": "'A lot' and 'somewhat' had no numbers.",
-  "scope": "Today the top rate is 37%. Raising or lowering a lot means by about 10 percentage points or more; somewhat means by a few points. Assume the money raised or lost changes the federal budget, not your own taxes."
+  "why": "'A lot' and 'somewhat' had no numbers. Ambiguity pass: 'somewhat' meant 'a few points' while 'a lot' meant 10 or more, so a 6-point change fit neither.",
+  "scope": "Today the top rate is 37%. Raising or lowering “a lot” means by 10 percentage points or more; “somewhat” means by less than 10. Assume the money raised or lost changes the federal budget, not your own taxes."
+ },
+ "top_rate_number": {
+  "why": "Ambiguity pass: the ranges left gaps (46%, 33%, 22% fit no option). They now cover every rate.",
+  "options": {
+   "1": "50% to 69%",
+   "2": "38% to 49%",
+   "4": "25% to 36%",
+   "5": "Below 25%"
+  }
+ },
+ "corporate_rate": {
+  "why": "Ambiguity pass: 'about 28%' and 'about 15%' left gaps (25%, 18%, 32% fit no option). The ranges now cover every rate.",
+  "options": {
+   "0": "30% or higher",
+   "1": "22% to 29%",
+   "3": "Below 21%"
+  }
+ },
+ "wealth_tax": {
+  "why": "Ambiguity pass: options 1 and 2 left a gap between 2% and 3%, and option 2 tied the answer to the separate gains-at-death question.",
+  "options": {
+   "1": "Yes, less than 3% a year",
+   "2": "No yearly wealth tax, but tax the richest more through income, estate or investment-gains taxes",
+   "3": "No yearly wealth tax and no new taxes aimed at the richest"
+  }
  },
  "large_fortunes": {
   "why": "'Much more' and 'somewhat more' had no scale.",
   "scope": "Think about taxes, not any particular person. “Much more” means something like a wealth tax or top rates near 50%; “somewhat more” means closing a few tax breaks or raising rates a few points."
  },
+ "inheritance_principle": {
+  "why": "Ambiguity pass: 'large share', 'moderate' and 'small' had no size, and 'the very largest' had no threshold.",
+  "options": {
+   "0": "More than half should go to the public, so wealth doesn't build up across generations",
+   "1": "A tax of roughly 20% to 50% is fair",
+   "2": "A tax under 20%, and only on inheritances above about $10 million"
+  }
+ },
  "cash_aid_level": {
-  "why": "'Enough to stay above the poverty line' had no figure.",
-  "context": "The federal poverty line is about $32,000 a year for a family of four."
+  "why": "'Enough to stay above the poverty line' had no figure. Ambiguity pass: options 1 and 3 bundled a reason or a target group with the spending level.",
+  "context": "The federal poverty line is about $32,000 a year for a family of four.",
+  "options": {
+   "1": "Spend more than today, but without guaranteeing every household",
+   "3": "Spend less than today"
+  }
+ },
+ "aid_form": {
+  "why": "Ambiguity pass: option 3 used an example ('such as no soda or candy') as its defining rule.",
+  "options": {
+   "3": "Benefits for specific needs, and bar soda, candy and similar junk food from food aid"
+  }
+ },
+ "ubi": {
+  "why": "Ambiguity pass: '$500' and '$1,500 or more' left payments of $600 to $1,400 with no option.",
+  "options": {
+   "1": "Yes, a smaller payment, under $1,500 a month"
+  }
+ },
+ "child_benefit_level": {
+  "why": "Ambiguity pass: option 1 bundled 'larger' with 'full amount for low-income families', leaving no answer for keeping today's size but paying it in full.",
+  "options": {
+   "1": "Today's credit or a larger one, with the full amount paid to low-income families too"
+  }
  },
  "inequality_tradeoff": {
   "why": "'The gap' and the ways to reduce it were abstract.",
   "scope": "Today the top 10% of earners take home nearly half of all income. Reducing the gap would mean things like higher taxes on top earners and more aid for low earners."
  },
  "poverty_cause": {
-  "why": "'An unfair economic system' and 'circumstances' had no examples.",
+  "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight.",
   "options": {
    "0": "An economic system that is unfair to them, such as low wages, too few good jobs, or discrimination",
-   "1": "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck"
+   "1": "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck",
+   "2": "About equally their circumstances and their own choices"
   }
+ },
+ "tips_overtime_tax": {
+  "why": "Ambiguity pass: no context on the 2025 law, so people couldn't tell which option describes today.",
+  "context": "From 2025 through 2028, workers can deduct up to $25,000 of tips and $12,500 of overtime pay from income tax. The break phases out above $150,000 of income for single filers."
  }
 }

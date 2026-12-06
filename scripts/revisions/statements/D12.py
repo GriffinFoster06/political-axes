@@ -15,12 +15,18 @@ T["work_arrangement"] = [
       means=["Even when two incomes are affordable, a parent at home full time is better for young children"]),
 ]
 
+C["caregiver_parent"] = {
+    "why": "Ambiguity pass: option 2 bundled a reason with the answer.",
+    "options": {
+        "2": "The mother, not the father",
+    },
+}
 T["caregiver_parent"] = [
     S("Which parent stays home should depend on who wants to or who earns less, not on sex.",
       means=["A father staying home is just as good as a mother doing it"]),
     S("Usually the mother should stay home, but either is fine.",
       means=["Mothers are a slightly better default, though fathers can do it well"]),
-    S("The mother should stay home; young children need their mother.",
+    S("The mother, not the father, should stay home.",
       means=["A father at home isn't an equal substitute for a mother at home"]),
 ]
 
@@ -33,6 +39,12 @@ T["marriage_decisions"] = [
       means=["When spouses disagree on where to live or big spending, the husband decides"]),
 ]
 
+C["promote_marriage"] = {
+    "why": "Ambiguity pass: option 2 used an example ('such as with bonuses') as its definition.",
+    "options": {
+        "2": "Yes, actively, with extra benefits or payments for married couples",
+    },
+}
 T["promote_marriage"] = [
     S("Government shouldn't favor married people over unmarried people.",
       yes=["Treating married and unmarried people alike in taxes and benefits"],
@@ -40,7 +52,7 @@ T["promote_marriage"] = [
     S("Government should only remove tax and benefit rules that penalize marriage.",
       yes=["Fixing marriage penalties in taxes and aid"],
       no=["Active bonuses for marrying", "Leaving penalties in place"]),
-    S("Government should actively encourage marriage.",
+    S("Government should actively encourage marriage, with extra benefits or payments for married couples.",
       yes=["Bonuses or tax breaks for married couples", "Public campaigns promoting marriage"],
       no=["Treating marriage as a private matter"]),
 ]
@@ -72,11 +84,17 @@ T["childcare_spending"] = [
       no=["Any public childcare aid"]),
 ]
 
+C["childcare_form"] = {
+    "why": "Ambiguity pass: 'split' didn't say how evenly.",
+    "options": {
+        "1": "About evenly split between both",
+    },
+}
 T["childcare_form"] = [
     S("Help for families with young children should go mainly to childcare programs, so parents can work.",
       yes=["Funding daycare and preschool programs"],
       no=["Cash to parents as the main form of help"]),
-    S("Help should be split between childcare programs and cash to parents.",
+    S("Help should be split about evenly between childcare programs and cash to parents.",
       yes=["Both childcare funding and cash payments"],
       no=["Putting it all into one or the other"]),
     S("Help should go mainly to parents as cash, whether they use childcare or stay home.",
@@ -120,9 +138,15 @@ T["pay_transparency"] = [
       no=["Pay range or pay-by-gender rules"]),
 ]
 
+C["board_gender_rules"] = {
+    "why": "Ambiguity pass: 'at least 40%' left people who want a lower quota with no option.",
+    "options": {
+        "0": "Yes, a required minimum share of women",
+    },
+}
 T["board_gender_rules"] = [
-    S("Large public companies should have at least 40% women on their boards.",
-      yes=["A legal minimum of 40% women on boards"],
+    S("Large public companies should be required to have a minimum share of women on their boards.",
+      yes=["A legal minimum share of women on boards, such as 30% or 40%"],
       no=["Leaving board makeup to companies"]),
     S("No board quota, but companies must report how many women serve.",
       yes=["Required reporting of board gender"],

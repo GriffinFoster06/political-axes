@@ -15,7 +15,7 @@
    "scope": "Speech only. Threats and calls for violence are already crimes and are not what this asks about.",
    "options": [
     "No; government should not punish speech, however hateful, unless it threatens or incites violence (as today)",
-    "Yes, but only the most extreme public speech, such as calling a group subhuman",
+    "Yes, but only dehumanizing speech, like calling a group subhuman or vermin",
     "Yes, with fines or jail"
    ],
    "high_pole": "crime"
@@ -128,7 +128,7 @@
    "stem": "Should it be illegal to wear a mask to hide your identity at a protest?",
    "scope": "Masks worn for health reasons would be allowed under every option.",
    "options": [
-    "No; anonymity protects protesters from retaliation",
+    "No; masks should be legal at any protest",
     "Only while committing a crime",
     "Yes, at any protest"
    ],
@@ -298,7 +298,7 @@
    "scope": "Today a public figure must prove the outlet knew the story was false or recklessly ignored the truth.",
    "options": [
     "No; keep today's high bar",
-    "Somewhat easier",
+    "Somewhat easier: proving the outlet was careless with the facts should be enough",
     "Much easier: proving the story was false and harmful should be enough"
    ],
    "high_pole": "much easier"
@@ -319,7 +319,16 @@
     "No federal funding"
    ],
    "high_pole": "none",
-   "notes": "Federal funding was cut in 2025; wording avoids 'today' so it doesn't cue the current administration."
+   "notes": "Federal funding was cut in 2025; wording avoids 'today' so it doesn't cue the current administration.",
+   "context": "In 2025 Congress canceled federal funding for public broadcasting.",
+   "facts": [
+    {
+     "claim": "Rescissions Act of 2025 canceled about $1.1 billion for the Corporation for Public Broadcasting for FY2026-2027",
+     "source": "H.R. 4, Rescissions Act of 2025 (July 2025)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "campus_speech_codes",

@@ -33,7 +33,7 @@
    ]
   },
   {
-   "t": "The mother should stay home; young children need their mother.",
+   "t": "The mother, not the father, should stay home.",
    "means": [
     "A father at home isn't an equal substitute for a mother at home"
    ]
@@ -80,7 +80,7 @@
    ]
   },
   {
-   "t": "Government should actively encourage marriage.",
+   "t": "Government should actively encourage marriage, with extra benefits or payments for married couples.",
    "yes": [
     "Bonuses or tax breaks for married couples",
     "Public campaigns promoting marriage"
@@ -170,7 +170,7 @@
    ]
   },
   {
-   "t": "Help should be split between childcare programs and cash to parents.",
+   "t": "Help should be split about evenly between childcare programs and cash to parents.",
    "yes": [
     "Both childcare funding and cash payments"
    ],
@@ -280,9 +280,9 @@
  ],
  "board_gender_rules": [
   {
-   "t": "Large public companies should have at least 40% women on their boards.",
+   "t": "Large public companies should be required to have a minimum share of women on their boards.",
    "yes": [
-    "A legal minimum of 40% women on boards"
+    "A legal minimum share of women on boards, such as 30% or 40%"
    ],
    "no": [
     "Leaving board makeup to companies"

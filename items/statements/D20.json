@@ -108,21 +108,22 @@
  ],
  "mail_ballot_deadline": [
   {
-   "t": "Count mail ballots postmarked by Election Day that arrive within a week or more.",
+   "t": "Count mail ballots postmarked by Election Day that arrive within a week or longer.",
    "yes": [
     "A grace period of a week or longer"
    ],
    "no": [
-    "Election Day receipt deadlines"
+    "Election Day receipt deadlines",
+    "Grace periods shorter than a week"
    ]
   },
   {
-   "t": "Count postmarked mail ballots that arrive within 3 days.",
+   "t": "Count postmarked mail ballots only if they arrive within less than a week.",
    "yes": [
-    "A 3-day grace period"
+    "A grace period of a few days, under a week"
    ],
    "no": [
-    "Longer grace periods",
+    "Grace periods of a week or longer",
     "No grace period"
    ]
   },
@@ -383,9 +384,9 @@
    ]
   },
   {
-   "t": "Members of Congress should be limited to about 18 to 24 years.",
+   "t": "Members of Congress should have term limits longer than 12 years.",
    "yes": [
-    "Long term limits"
+    "Term limits of more than 12 years"
    ],
    "no": [
     "Short limits",
@@ -404,21 +405,21 @@
  ],
  "court_term_limits": [
   {
-   "t": "Future Supreme Court justices should serve 18-year terms.",
+   "t": "Future Supreme Court justices should serve terms of 18 years or less.",
    "yes": [
-    "18-year terms"
+    "Terms of 18 years or less"
    ],
    "no": [
     "Life tenure"
    ]
   },
   {
-   "t": "Future justices should serve fixed terms of about 25 years.",
+   "t": "Future justices should serve fixed terms longer than 18 years.",
    "yes": [
-    "Terms of about 25 years"
+    "Fixed terms longer than 18 years"
    ],
    "no": [
-    "18-year terms",
+    "Terms of 18 years or less",
     "Life tenure"
    ]
   },

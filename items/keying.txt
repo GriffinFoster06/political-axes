@@ -171,7 +171,7 @@ digital_id 0 PRIVACY+
 border_device_search + PRIVACY+
 dna_databases 0 PRIVACY+ ORDER+
 workplace_monitoring + PRIVACY+ REG+
-abortion_who_decides + FED+
+abortion_who_decides 0 FED+  # ambiguity pass: one national law is wanted by both sides
 abortion_pills_mail + MORAL+
 abortion_shield_laws + MORAL+
 abortion_public_funding + MORAL+

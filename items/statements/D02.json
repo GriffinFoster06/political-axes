@@ -1,44 +1,43 @@
 {
  "min_wage_jobs": [
   {
-   "t": "Raise the minimum wage to $15 quickly; higher pay for many is worth some lost jobs.",
+   "t": "Raise the federal minimum wage to $15 within about two years, accepting some lost jobs.",
    "yes": [
-    "Going from $7.25 to $15 within a year or two",
-    "Accepting that some low-wage jobs disappear"
+    "A $15 federal minimum wage phased in within about two years"
    ],
    "no": [
     "A slow phase-in",
-    "Leaving the minimum where it is"
-   ]
-  },
-  {
-   "t": "Raise the minimum wage to $15 over several years to limit job losses.",
-   "yes": [
-    "Phasing in $15 step by step over several years"
-   ],
-   "no": [
-    "Jumping straight to $15",
     "Leaving the minimum at $7.25"
    ]
   },
   {
-   "t": "Raise the minimum wage only part of the way, or only where living costs are high.",
+   "t": "Raise the federal minimum wage to $15 over about five years or more, to limit job losses.",
    "yes": [
-    "A smaller raise, such as $10–12",
-    "Higher minimums only in high-cost areas"
+    "A $15 federal minimum phased in over five years or more"
    ],
    "no": [
-    "$15 nationwide",
-    "No raise at all"
+    "A fast increase to $15",
+    "Leaving the minimum at $7.25"
    ]
   },
   {
-   "t": "Don't raise the minimum wage; lost jobs would hurt the least experienced workers most.",
+   "t": "Raise the federal minimum wage only part of the way to $15, or only in high-cost areas.",
+   "yes": [
+    "A federal minimum somewhere between $7.25 and $15",
+    "Higher minimums only where living costs are high"
+   ],
+   "no": [
+    "A $15 federal minimum everywhere",
+    "No increase at all"
+   ]
+  },
+  {
+   "t": "Don't raise the federal minimum wage.",
    "yes": [
     "Keeping the federal minimum at $7.25"
    ],
    "no": [
-    "Raising it to $15, quickly or slowly"
+    "Any federal minimum wage increase"
    ]
   }
  ],
@@ -75,20 +74,19 @@
  ],
  "union_organizing": [
   {
-   "t": "Make forming a union much easier.",
+   "t": "A union should be recognized once most workers sign cards, with no separate vote.",
    "yes": [
-    "Recognizing a union once most workers sign cards, without a separate vote",
-    "Large fines for employers who interfere"
+    "Recognizing a union once most workers sign cards, without a secret-ballot vote"
    ],
    "no": [
-    "Keeping today's election process",
-    "Requiring unions to win new votes regularly"
+    "Requiring a secret-ballot election",
+    "Making it harder to form or keep a union"
    ]
   },
   {
-   "t": "Make forming a union somewhat easier.",
+   "t": "Keep secret-ballot union votes, but make them faster and fine illegal interference more.",
    "yes": [
-    "Faster union votes",
+    "Faster union elections",
     "Larger fines for illegal interference by employers"
    ],
    "no": [
@@ -102,12 +100,14 @@
     "Today's election process and penalties"
    ],
    "no": [
-    "Making it easier or harder"
+    "Making it easier to form a union",
+    "Making it harder to form a union"
    ]
   },
   {
-   "t": "Make it harder to keep a union.",
+   "t": "Make it harder to form or keep a union than today.",
    "yes": [
+    "More steps before a union vote",
     "New votes every few years for workers to keep their union"
    ],
    "no": [
@@ -160,32 +160,33 @@
  ],
  "paid_leave": [
   {
-   "t": "Federal law should guarantee 12 weeks or more of paid leave, funded by a payroll tax.",
+   "t": "Federal law should guarantee 12 weeks or more of paid family and medical leave.",
    "yes": [
-    "A national paid leave program for a new child or serious illness",
-    "A payroll tax on workers and employers to fund it"
+    "12+ weeks of paid leave for a new child or serious illness",
+    "A payroll tax to pay for it"
    ],
    "no": [
     "Leaving paid leave to employers and states"
    ]
   },
   {
-   "t": "Federal law should guarantee a shorter paid leave, such as 4 to 6 weeks.",
+   "t": "Federal law should guarantee paid leave of less than 12 weeks.",
    "yes": [
-    "A national paid leave of 4–6 weeks"
+    "A guaranteed paid leave shorter than 12 weeks",
+    "A payroll tax to pay for it"
    ],
    "no": [
-    "12+ weeks of paid leave",
-    "No federal paid leave"
+    "12 weeks or more",
+    "No guarantee at all"
    ]
   },
   {
-   "t": "No requirement, but tax credits for employers who offer paid leave.",
+   "t": "No paid leave requirement, but tax credits for employers who offer it.",
    "yes": [
-    "Tax credits to encourage employers to offer paid leave"
+    "Tax credits for employers that offer paid leave"
    ],
    "no": [
-    "A national paid leave requirement"
+    "A federal paid leave guarantee"
    ]
   },
   {
@@ -194,39 +195,39 @@
     "Leaving paid leave to employers and states"
    ],
    "no": [
-    "A federal paid leave program",
-    "Federal tax credits for it"
+    "A federal guarantee",
+    "Federal tax credits for paid leave"
    ]
   }
  ],
  "sick_days": [
   {
-   "t": "All employers should give at least 7 paid sick days a year.",
+   "t": "All employers should have to give paid sick days.",
    "yes": [
-    "A national paid sick day requirement covering every employer, including small ones"
+    "About 5 to 7 paid sick days a year at every employer, large or small"
    ],
    "no": [
-    "Exempting small businesses"
+    "Exempting small businesses",
+    "Leaving sick days to employers"
    ]
   },
   {
-   "t": "Employers with more than 50 workers should give paid sick days.",
+   "t": "Only employers with more than 50 workers should have to give paid sick days.",
    "yes": [
-    "A paid sick day requirement for larger employers",
-    "Exempting small businesses"
+    "Paid sick days required at employers with more than 50 workers"
    ],
    "no": [
-    "Requiring it of all employers",
-    "No requirement"
+    "Requiring them at small businesses",
+    "No requirement at all"
    ]
   },
   {
-   "t": "No federal requirement for paid sick days.",
+   "t": "No paid sick day requirement.",
    "yes": [
-    "Leaving sick days to states and employers"
+    "Leaving paid sick days to states and employers"
    ],
    "no": [
-    "A national paid sick day law"
+    "A federal paid sick day requirement"
    ]
   }
  ],
@@ -362,41 +363,44 @@
  },
  "big_company_breakup": [
   {
-   "t": "Break up companies that control most of their market, even if their prices are low.",
+   "t": "Break up companies that dominate their market, even if their prices are low.",
    "yes": [
-    "Splitting up dominant firms in fields like online search or meatpacking"
+    "Antitrust cases to split up dominant companies",
+    "Acting on size and market power alone"
    ],
    "no": [
-    "Leaving dominant firms alone because prices are low"
+    "Waiting for proof of harm to consumers"
    ]
   },
   {
-   "t": "Break up dominant companies only if they're proven to hurt consumers, workers or competitors.",
+   "t": "Break up dominant companies only if a court finds they cause harm.",
    "yes": [
-    "Antitrust cases against firms shown to cause harm"
+    "Breakups after a court finds harm to consumers, workers or competitors"
    ],
    "no": [
-    "Breaking up firms just for being big",
-    "Leaving harmful monopolies alone"
+    "Breaking up companies for size alone",
+    "Never breaking up companies"
    ]
   },
   {
-   "t": "Leave dominant companies as they are, but block them from buying rivals.",
+   "t": "Don't break up dominant companies, but block them from buying rivals.",
    "yes": [
-    "Blocking acquisitions by the biggest firms"
+    "Blocking acquisitions by dominant companies"
    ],
    "no": [
-    "Breaking up existing companies"
+    "Breaking up existing companies",
+    "Letting dominant companies buy rivals"
    ]
   },
   {
-   "t": "Leave dominant companies alone; size usually reflects success.",
+   "t": "Leave dominant companies alone, including when they buy rivals.",
    "yes": [
-    "Leaving market leaders and their acquisitions alone"
+    "No breakups",
+    "Letting dominant companies buy rivals"
    ],
    "no": [
-    "Antitrust break-ups",
-    "Blocking their mergers"
+    "Antitrust breakups",
+    "Blocking acquisitions"
    ]
   }
  ],
@@ -469,7 +473,7 @@
    ]
   },
   {
-   "t": "Loosen rules on large banks so they can lend more.",
+   "t": "Loosen rules on large banks, letting them hold less of their own money as a cushion.",
    "yes": [
     "Lower capital requirements and lighter oversight"
    ],
@@ -560,7 +564,7 @@
  ],
  "price_controls": [
   {
-   "t": "Government should cap prices on essentials like food, water and gas when inflation is high.",
+   "t": "Government should cap prices on essentials like food, water and gas when inflation is high, and after disasters.",
    "yes": [
     "Price caps on essentials during high inflation",
     "Bans on price gouging after disasters"
@@ -831,12 +835,13 @@
  ],
  "business_incentives": [
   {
-   "t": "States and cities should offer tax breaks to attract factories and offices.",
+   "t": "States and cities should offer tax breaks to attract factories and offices, on whatever terms they negotiate.",
    "yes": [
-    "Tax-break deals to bring jobs"
+    "Tax-break deals to bring jobs, with or without job guarantees"
    ],
    "no": [
-    "Banning these deals"
+    "Banning these deals",
+    "Requiring job guarantees and repayment in every deal"
    ]
   },
   {
@@ -902,7 +907,7 @@
    ]
   },
   {
-   "t": "Spend somewhat more on infrastructure.",
+   "t": "Spend somewhat more on infrastructure: an increase of less than half.",
    "yes": [
     "A modest increase in federal infrastructure spending"
    ],
@@ -921,10 +926,9 @@
    ]
   },
   {
-   "t": "Spend less on infrastructure; leave more to states and private companies.",
+   "t": "Spend less on infrastructure than today.",
    "yes": [
-    "Cutting federal infrastructure spending",
-    "More toll roads and private investment"
+    "Cutting federal infrastructure spending"
    ],
    "no": [
     "New federal infrastructure spending"
@@ -933,32 +937,32 @@
  ],
  "min_wage": [
   {
-   "t": "A federal minimum wage of $20 an hour or more, rising with inflation.",
+   "t": "A federal minimum wage of $20 an hour or more.",
    "yes": [
     "Raising the federal minimum from $7.25 to $20+",
     "Automatic yearly raises tied to inflation"
    ],
    "no": [
-    "A $15 minimum",
+    "A federal minimum under $20",
     "Keeping $7.25"
    ]
   },
   {
-   "t": "A federal minimum wage of about $15 an hour, rising with inflation.",
+   "t": "A federal minimum wage of $15 to $19 an hour.",
    "yes": [
-    "Raising the federal minimum from $7.25 to about $15",
+    "Raising the federal minimum from $7.25 to between $15 and $19",
     "Automatic yearly raises tied to inflation"
    ],
    "no": [
-    "Going as high as $20",
+    "Going to $20 or more",
     "Keeping $7.25",
     "Ending the federal minimum"
    ]
   },
   {
-   "t": "A federal minimum wage of about $10 to $12 an hour.",
+   "t": "A federal minimum wage of $8 to $14 an hour.",
    "yes": [
-    "A modest raise from $7.25"
+    "A raise from $7.25 to somewhere between $8 and $14"
    ],
    "no": [
     "$15 or more",
@@ -968,7 +972,7 @@
   {
    "t": "Keep the federal minimum wage at $7.25 an hour.",
    "yes": [
-    "Leaving it where it's been since 2009",
+    "Leaving the federal minimum where it's been since 2009",
     "Letting states set higher minimums"
    ],
    "no": [

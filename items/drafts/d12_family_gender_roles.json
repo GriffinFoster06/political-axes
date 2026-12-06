@@ -1,270 +1,270 @@
 {
-  "domain_id": "D12",
-  "domain": "Family & gender roles",
-  "status": "DRAFT v0.1: not yet reviewed, pretested or calibrated.",
-  "notes": "Uses concrete household arrangements instead of agree/disagree statements (the ANES gender items split by keying). High pole is consistently 'more traditional / more family responsibility'.",
-  "items": [
+ "domain_id": "D12",
+ "domain": "Family & gender roles",
+ "status": "DRAFT v0.1: not yet reviewed, pretested or calibrated.",
+ "notes": "Uses concrete household arrangements instead of agree/disagree statements (the ANES gender items split by keying). High pole is consistently 'more traditional / more family responsibility'.",
+ "items": [
+  {
+   "id": "work_arrangement",
+   "subtopic": "Traditional roles at home and work",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "For a married couple with young children, which arrangement do you think is usually best?",
+   "scope": "Assume any of these is affordable for them.",
+   "options": [
+    "Both parents work full time and share childcare",
+    "Both work, with one part time",
+    "One parent stays home while the children are young"
+   ],
+   "high_pole": "one at home"
+  },
+  {
+   "id": "caregiver_parent",
+   "subtopic": "Traditional roles at home and work",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "When one parent stays home with young children, who should it usually be?",
+   "scope": "Married couples of a man and a woman.",
+   "options": [
+    "Whoever wants to or earns less; it shouldn't depend on sex",
+    "Usually the mother, but either is fine",
+    "The mother, not the father"
+   ],
+   "high_pole": "mother"
+  },
+  {
+   "id": "marriage_decisions",
+   "subtopic": "Traditional roles at home and work",
+   "axis": [
+    "FAMILY",
+    "RELIGION"
+   ],
+   "format": "position",
+   "stem": "In a marriage between a man and a woman, how should major family decisions be made?",
+   "scope": "Decisions like where to live or how to spend large sums.",
+   "options": [
+    "Equally by both spouses",
+    "Equally, but each spouse leads in different areas",
+    "The husband should have the final say"
+   ],
+   "high_pole": "husband",
+   "issue_map_only": true
+  },
+  {
+   "id": "promote_marriage",
+   "subtopic": "Government support for marriage",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "Should government policies encourage people to marry?",
+   "scope": "Through taxes, benefits or public messages.",
+   "options": [
+    "No; government should not favor married people over unmarried people",
+    "Only remove tax and benefit rules that penalize marriage",
+    "Yes, actively, with extra benefits or payments for married couples"
+   ],
+   "high_pole": "actively"
+  },
+  {
+   "id": "unmarried_partner_rights",
+   "subtopic": "Government support for marriage",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "Should unmarried couples who live together have the same legal rights as married couples, such as inheritance and hospital visits?",
+   "scope": "Couples who have not signed any legal agreement.",
+   "options": [
+    "Yes, the same rights",
+    "Some rights after living together several years",
+    "No; those rights come with marriage"
+   ],
+   "high_pole": "marriage only"
+  },
+  {
+   "id": "childcare_spending",
+   "subtopic": "Public childcare vs family care",
+   "axis": [
+    "FAMILY",
+    "REDIS"
+   ],
+   "format": "position",
+   "stem": "How much should government spend to help families with the cost of care for children under 5?",
+   "scope": "Think about families of all incomes. How the help is given is asked next.",
+   "options": [
+    "Enough to make childcare free for every family",
+    "Enough that no family pays more than about 7% of its income",
+    "Help for low-income families only, as today",
+    "No government help"
+   ],
+   "high_pole": "none"
+  },
+  {
+   "id": "childcare_form",
+   "subtopic": "Public childcare vs family care",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "Should government help for families with young children go mainly to childcare programs or directly to parents?",
+   "scope": "Answer about the form of help, whatever amount you prefer.",
+   "options": [
+    "Mainly to childcare programs, so parents can work",
+    "About evenly split between both",
+    "Mainly to parents as cash, whether they use childcare or stay home"
+   ],
+   "high_pole": "cash to parents"
+  },
+  {
+   "id": "stay_home_support",
+   "subtopic": "Public childcare vs family care",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "Should parents who stay home with young children get the same government support as parents who pay for childcare?",
+   "scope": "Support like tax credits or subsidies.",
+   "options": [
+    "No; support should go to childcare so parents can work",
+    "Some support for both, but more for childcare",
+    "Yes, the same support either way"
+   ],
+   "high_pole": "same"
+  },
+  {
+   "id": "no_fault_divorce",
+   "subtopic": "Divorce law",
+   "axis": [
+    "FAMILY",
+    "MORAL"
+   ],
+   "format": "position",
+   "stem": "Should one spouse be able to get a divorce without the other's agreement or proof of wrongdoing?",
+   "scope": "Today every state allows this.",
+   "options": [
+    "Yes, as today",
+    "Yes, but with a longer waiting period when there are children",
+    "No; require agreement or proof of fault, such as abuse or adultery"
+   ],
+   "high_pole": "require fault"
+  },
+  {
+   "id": "pay_transparency",
+   "subtopic": "Gender equality policies at work",
+   "axis": [
+    "FAMILY",
+    "REG"
+   ],
+   "format": "position",
+   "stem": "Should large employers be required to post pay ranges for jobs and report pay by gender to the government?",
+   "scope": "Employers with 100 or more workers.",
+   "options": [
+    "Yes, both",
+    "Post pay ranges only",
+    "Neither"
+   ],
+   "high_pole": "neither"
+  },
+  {
+   "id": "board_gender_rules",
+   "subtopic": "Gender equality policies at work",
+   "axis": [
+    "FAMILY",
+    "EQUITY"
+   ],
+   "format": "position",
+   "stem": "Should large public companies be required to have a minimum share of women on their boards?",
+   "scope": "Companies listed on stock exchanges.",
+   "options": [
+    "Yes, a required minimum share of women",
+    "No requirement, but they must report the numbers",
+    "No requirement or reporting"
+   ],
+   "high_pole": "none"
+  },
+  {
+   "id": "birth_rate_policy",
+   "subtopic": "Birth rates and pro-family policy",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "position",
+   "stem": "US birth rates are at a record low. What should government do about it?",
+   "scope": "Policies aimed at families having children.",
+   "options": [
+    "Nothing; it's a personal choice, not a government concern",
+    "Make raising children more affordable, but not aim at raising birth rates",
+    "Aim to raise birth rates, with large payments or tax breaks for each child born"
+   ],
+   "high_pole": "raise births",
+   "facts": [
     {
-      "id": "work_arrangement",
-      "subtopic": "Traditional roles at home and work",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "For a married couple with young children, which arrangement do you think is usually best?",
-      "scope": "Assume any of these is affordable for them.",
-      "options": [
-        "Both parents work full time and share childcare",
-        "Both work, with one part time",
-        "One parent stays home while the children are young"
-      ],
-      "high_pole": "one at home"
-    },
-    {
-      "id": "caregiver_parent",
-      "subtopic": "Traditional roles at home and work",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "When one parent stays home with young children, who should it usually be?",
-      "scope": "Married couples of a man and a woman.",
-      "options": [
-        "Whoever wants to or earns less; it shouldn't depend on sex",
-        "Usually the mother, but either is fine",
-        "The mother; young children need their mother at home"
-      ],
-      "high_pole": "mother"
-    },
-    {
-      "id": "marriage_decisions",
-      "subtopic": "Traditional roles at home and work",
-      "axis": [
-        "FAMILY",
-        "RELIGION"
-      ],
-      "format": "position",
-      "stem": "In a marriage between a man and a woman, how should major family decisions be made?",
-      "scope": "Decisions like where to live or how to spend large sums.",
-      "options": [
-        "Equally by both spouses",
-        "Equally, but each spouse leads in different areas",
-        "The husband should have the final say"
-      ],
-      "high_pole": "husband",
-      "issue_map_only": true
-    },
-    {
-      "id": "promote_marriage",
-      "subtopic": "Government support for marriage",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "Should government policies encourage people to marry?",
-      "scope": "Through taxes, benefits or public messages.",
-      "options": [
-        "No; government should not favor married people over unmarried people",
-        "Only remove tax and benefit rules that penalize marriage",
-        "Yes, actively, such as with bonuses for married couples"
-      ],
-      "high_pole": "actively"
-    },
-    {
-      "id": "unmarried_partner_rights",
-      "subtopic": "Government support for marriage",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "Should unmarried couples who live together have the same legal rights as married couples, such as inheritance and hospital visits?",
-      "scope": "Couples who have not signed any legal agreement.",
-      "options": [
-        "Yes, the same rights",
-        "Some rights after living together several years",
-        "No; those rights come with marriage"
-      ],
-      "high_pole": "marriage only"
-    },
-    {
-      "id": "childcare_spending",
-      "subtopic": "Public childcare vs family care",
-      "axis": [
-        "FAMILY",
-        "REDIS"
-      ],
-      "format": "position",
-      "stem": "How much should government spend to help families with the cost of care for children under 5?",
-      "scope": "Think about families of all incomes. How the help is given is asked next.",
-      "options": [
-        "Enough to make childcare free for every family",
-        "Enough that no family pays more than about 7% of its income",
-        "Help for low-income families only, as today",
-        "No government help"
-      ],
-      "high_pole": "none"
-    },
-    {
-      "id": "childcare_form",
-      "subtopic": "Public childcare vs family care",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "Should government help for families with young children go mainly to childcare programs or directly to parents?",
-      "scope": "Answer about the form of help, whatever amount you prefer.",
-      "options": [
-        "Mainly to childcare programs, so parents can work",
-        "Split between both",
-        "Mainly to parents as cash, whether they use childcare or stay home"
-      ],
-      "high_pole": "cash to parents"
-    },
-    {
-      "id": "stay_home_support",
-      "subtopic": "Public childcare vs family care",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "Should parents who stay home with young children get the same government support as parents who pay for childcare?",
-      "scope": "Support like tax credits or subsidies.",
-      "options": [
-        "No; support should go to childcare so parents can work",
-        "Some support for both, but more for childcare",
-        "Yes, the same support either way"
-      ],
-      "high_pole": "same"
-    },
-    {
-      "id": "no_fault_divorce",
-      "subtopic": "Divorce law",
-      "axis": [
-        "FAMILY",
-        "MORAL"
-      ],
-      "format": "position",
-      "stem": "Should one spouse be able to get a divorce without the other's agreement or proof of wrongdoing?",
-      "scope": "Today every state allows this.",
-      "options": [
-        "Yes, as today",
-        "Yes, but with a longer waiting period when there are children",
-        "No; require agreement or proof of fault, such as abuse or adultery"
-      ],
-      "high_pole": "require fault"
-    },
-    {
-      "id": "pay_transparency",
-      "subtopic": "Gender equality policies at work",
-      "axis": [
-        "FAMILY",
-        "REG"
-      ],
-      "format": "position",
-      "stem": "Should large employers be required to post pay ranges for jobs and report pay by gender to the government?",
-      "scope": "Employers with 100 or more workers.",
-      "options": [
-        "Yes, both",
-        "Post pay ranges only",
-        "Neither"
-      ],
-      "high_pole": "neither"
-    },
-    {
-      "id": "board_gender_rules",
-      "subtopic": "Gender equality policies at work",
-      "axis": [
-        "FAMILY",
-        "EQUITY"
-      ],
-      "format": "position",
-      "stem": "Should large public companies be required to have a minimum share of women on their boards?",
-      "scope": "Companies listed on stock exchanges.",
-      "options": [
-        "Yes, at least 40%",
-        "No requirement, but they must report the numbers",
-        "No requirement or reporting"
-      ],
-      "high_pole": "none"
-    },
-    {
-      "id": "birth_rate_policy",
-      "subtopic": "Birth rates and pro-family policy",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "position",
-      "stem": "US birth rates are at a record low. What should government do about it?",
-      "scope": "Policies aimed at families having children.",
-      "options": [
-        "Nothing; it's a personal choice, not a government concern",
-        "Make raising children more affordable, but not aim at raising birth rates",
-        "Aim to raise birth rates, with large payments or tax breaks for each child born"
-      ],
-      "high_pole": "raise births",
-      "facts": [
-        {
-          "claim": "US fertility rate fell to a record low in 2025 (CDC provisional data, released April 2026)",
-          "source": "CDC National Center for Health Statistics, provisional 2025 births",
-          "checked": "2026-10-12",
-          "verify": false
-        }
-      ],
-      "notes": "Cross-cutting candidate; direction relative to G unclear."
-    },
-    {
-      "id": "workplace_gender_programs",
-      "subtopic": "Gender equality policies at work",
-      "axis": [
-        "FAMILY",
-        "EQUITY"
-      ],
-      "format": "position",
-      "stem": "Should large employers run programs to increase the share of women in jobs and leadership roles where they are few?",
-      "scope": "Private companies with more than 500 employees.",
-      "options": [
-        "Yes, with specific hiring targets and required training",
-        "Yes, through outreach and mentoring, without targets",
-        "Only general training on treating everyone equally",
-        "No such programs, but leave the choice to each company",
-        "No such programs, and government should bar them at companies with federal contracts"
-      ],
-      "high_pole": "no programs"
-    },
-    {
-      "id": "women_draft",
-      "subtopic": "Women in the draft and combat",
-      "axis": [
-        "FAMILY",
-        "HAWK"
-      ],
-      "format": "position",
-      "stem": "If the US ever brought back a military draft, should women be drafted too?",
-      "scope": "Today only men must register for the draft.",
-      "options": [
-        "Yes, on the same terms as men",
-        "Yes, but only for non-combat roles",
-        "No; only men"
-      ],
-      "high_pole": "only men"
-    },
-    {
-      "id": "natural_roles",
-      "subtopic": "Nature vs culture in gender roles (belief)",
-      "axis": [
-        "FAMILY"
-      ],
-      "format": "belief",
-      "stem": "Where do differences in men's and women's roles in family life mostly come from?",
-      "scope": "Think about typical differences, not every person.",
-      "options": [
-        "Almost entirely from upbringing and culture",
-        "Mostly from culture, partly from nature",
-        "About equally from both",
-        "Mostly from natural differences between the sexes",
-        "Almost entirely from nature; men and women are suited to different roles"
-      ],
-      "high_pole": "nature"
+     "claim": "US fertility rate fell to a record low in 2025 (CDC provisional data, released April 2026)",
+     "source": "CDC National Center for Health Statistics, provisional 2025 births",
+     "checked": "2026-10-12",
+     "verify": false
     }
-  ]
+   ],
+   "notes": "Cross-cutting candidate; direction relative to G unclear."
+  },
+  {
+   "id": "workplace_gender_programs",
+   "subtopic": "Gender equality policies at work",
+   "axis": [
+    "FAMILY",
+    "EQUITY"
+   ],
+   "format": "position",
+   "stem": "Should large employers run programs to increase the share of women in jobs and leadership roles where they are few?",
+   "scope": "Private companies with more than 500 employees.",
+   "options": [
+    "Yes, with specific hiring targets and required training",
+    "Yes, through outreach and mentoring, without targets",
+    "Only general training on treating everyone equally",
+    "No such programs, but leave the choice to each company",
+    "No such programs, and government should bar them at companies with federal contracts"
+   ],
+   "high_pole": "no programs"
+  },
+  {
+   "id": "women_draft",
+   "subtopic": "Women in the draft and combat",
+   "axis": [
+    "FAMILY",
+    "HAWK"
+   ],
+   "format": "position",
+   "stem": "If the US ever brought back a military draft, should women be drafted too?",
+   "scope": "Today only men must register for the draft.",
+   "options": [
+    "Yes, on the same terms as men",
+    "Yes, but only for non-combat roles",
+    "No; only men"
+   ],
+   "high_pole": "only men"
+  },
+  {
+   "id": "natural_roles",
+   "subtopic": "Nature vs culture in gender roles (belief)",
+   "axis": [
+    "FAMILY"
+   ],
+   "format": "belief",
+   "stem": "Where do differences in men's and women's roles in family life mostly come from?",
+   "scope": "Think about typical differences, not every person.",
+   "options": [
+    "Almost entirely from upbringing and culture",
+    "Mostly from culture, partly from nature",
+    "About equally from both",
+    "Mostly from natural differences between the sexes",
+    "Almost entirely from nature; men and women are suited to different roles"
+   ],
+   "high_pole": "nature"
+  }
+ ]
 }

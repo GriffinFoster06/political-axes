@@ -6,27 +6,38 @@ from statement_kit import S, trade, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["income_tax_structure"] = {
+    "why": "Ambiguity pass: options 1 and 3 had no top-rate boundary, so a 45% or 35% top rate fit nowhere clearly.",
+    "options": {
+        "1": "Somewhat more graduated: a top rate between 38% and 50%, with middle-income rates the same or lower",
+        "3": "Fewer rates (two or three) and a top rate below 37%",
+    },
+}
 T["income_tax_structure"] = [
-    S("Income tax should rise much more steeply with income than today.",
+    S("Income tax should rise much more steeply with income than today, with a top rate above 50%.",
       yes=["A top income tax rate above 50% on the highest incomes", "New brackets above today's 37% rate"],
       no=["Keeping the top rate at 37%", "A flat tax or fewer brackets"]),
-    S("The highest incomes should be taxed more; middle incomes no more than now.",
-      yes=["Raising rates on the highest incomes above 37%", "Keeping or cutting rates on middle incomes"],
+    S("The highest incomes should be taxed more, at a top rate between 38% and 50%; middle incomes no more than now.",
+      yes=["A top rate between 38% and 50% on the highest incomes", "Keeping or cutting rates on middle incomes"],
       no=["A top rate above 50%", "Flattening the rates"]),
     S("Keep today's seven rates, from 10% to 37%.",
       yes=["Today's brackets and top rate of 37%"],
       no=["Raising the top rate", "Cutting to two or three rates or a flat tax"]),
-    S("Simplify to a few rates with a lower top rate.",
-      yes=["Two or three rates between about 10% and 30%", "Cutting the top rate below 37%"],
+    S("Simplify to two or three rates with a top rate below 37%.",
+      yes=["Two or three income tax rates instead of seven", "A top rate below 37%"],
       no=["Raising rates on high incomes", "Keeping seven brackets"]),
     S("Everyone should pay one flat rate on income above a tax-free amount.",
       yes=["A single income tax rate for everyone", "A basic tax-free amount so the lowest earners pay nothing"],
       no=["Higher rates for higher incomes", "Today's seven brackets"]),
     S("Abolish the federal income tax and raise the money another way.",
-      yes=["Ending the federal income tax", "Replacing it with something like a national sales tax"],
+      yes=["Ending the federal income tax", "Replacing it with a different tax, like a national sales tax"],
       no=["Any federal tax on income, flat or graduated"]),
 ]
 
+C["low_income_tax"] = {
+    "why": "Ambiguity pass: 'households with low incomes' had no definition.",
+    "scope": "Federal income tax only. Payroll taxes for Social Security and Medicare are separate. “Households with low incomes” means the roughly 4 in 10 households that owe no federal income tax today.",
+}
 T["low_income_tax"] = [
     S("Low-income households should owe no income tax and get bigger credits.",
       yes=["Larger refundable credits like the Earned Income Tax Credit", "No federal income tax for low-income households"],
@@ -45,13 +56,27 @@ T["low_income_tax"] = [
       no=["Tax-free amounts and refundable credits for low earners"]),
 ]
 
+C["tax_burden_principle"] = {
+    "why": "Ambiguity pass: 'much larger' and 'somewhat larger' had no size.",
+    "scope": "Count all the taxes a person pays, not only income tax.",
+    "definitions": [
+        {
+            "term": "much larger share",
+            "text": "At least twice the share of income that a middle earner pays, for example 40% against 20%.",
+        },
+        {
+            "term": "somewhat larger share",
+            "text": "A bigger share of income than a middle earner pays, but less than twice as big.",
+        },
+    ],
+}
 T["tax_burden_principle"] = [
-    S("High earners should pay a much larger share of their income in taxes.",
-      yes=["Tax rates that climb steeply with income", "Higher taxes on top earners' investment income too"],
+    S("High earners should pay at least twice the share of their income in taxes that middle earners pay.",
+      yes=["Tax rates that climb steeply with income", "High earners paying, say, 40% of income in all taxes when middle earners pay 20%"],
       no=["A flat tax", "Cutting top rates"]),
-    S("High earners should pay a somewhat larger share of their income.",
+    S("High earners should pay a larger share of their income than middle earners, but less than twice as large.",
       yes=["Rates that rise moderately with income"],
-      no=["Steep rates on top earners", "A flat tax"]),
+      no=["High earners paying twice the share of middle earners or more", "A flat tax"]),
     S("Everyone should pay the same share of income above a basic tax-free amount.",
       yes=["A flat tax with a tax-free allowance"],
       no=["Higher rates for higher incomes", "Taxing the first dollar of income"]),
@@ -61,8 +86,8 @@ T["tax_burden_principle"] = [
 ]
 
 C["top_income_tax"] = {
-    "why": "'A lot' and 'somewhat' had no numbers.",
-    "scope": "Today the top rate is 37%. Raising or lowering a lot means by about 10 percentage points or more; somewhat means by a few points. Assume the money raised or lost changes the federal budget, not your own taxes.",
+    "why": "'A lot' and 'somewhat' had no numbers. Ambiguity pass: 'somewhat' meant 'a few points' while 'a lot' meant 10 or more, so a 6-point change fit neither.",
+    "scope": "Today the top rate is 37%. Raising or lowering “a lot” means by 10 percentage points or more; “somewhat” means by less than 10. Assume the money raised or lost changes the federal budget, not your own taxes.",
 }
 T["top_income_tax"] = [
     S("Raise income taxes on people earning over $1 million a year a lot.",
@@ -82,55 +107,80 @@ T["top_income_tax"] = [
       no=["Keeping 37%", "Raising taxes on top earners"]),
 ]
 
+C["top_rate_number"] = {
+    "why": "Ambiguity pass: the ranges left gaps (46%, 33%, 22% fit no option). They now cover every rate.",
+    "options": {
+        "1": "50% to 69%",
+        "2": "38% to 49%",
+        "4": "25% to 36%",
+        "5": "Below 25%",
+    },
+}
 T["top_rate_number"] = [
     S("Income above $1 million a year should be taxed at 70% or more.",
       yes=["A 70%+ rate on each dollar above $1 million, like the top rates of the 1950s to 1970s"],
-      no=["Any top rate near today's 37%"]),
-    S("Income above $1 million a year should be taxed at about 50% to 60%.",
-      yes=["A new top rate of 50% to 60% on income over $1 million"],
+      no=["Any top rate below 70%"]),
+    S("Income above $1 million a year should be taxed at 50% to 69%.",
+      yes=["A new top rate between 50% and 69% on income over $1 million"],
       no=["Keeping 37%", "Going to 70% or more"]),
-    S("Income above $1 million a year should be taxed at about 40% to 45%.",
-      yes=["A modest increase from 37% to 40–45% on income over $1 million"],
-      no=["A rate of 50% or more", "Cutting the top rate"]),
+    S("Income above $1 million a year should be taxed at 38% to 49%.",
+      yes=["A top rate between 38% and 49% on income over $1 million"],
+      no=["A rate of 50% or more", "Keeping or cutting the 37% top rate"]),
     S("Keep the top rate at 37%.",
       yes=["Today's 37% top rate"],
-      no=["Raising or lowering it"]),
-    S("Cut the top rate to about 25% to 30%.",
-      yes=["A top rate of 25–30% on income over $1 million"],
-      no=["Keeping 37%", "Raising rates on top earners"]),
-    S("Cut the top rate to 20% or lower.",
-      yes=["A top rate of 20% or less, even for the highest earners"],
-      no=["Keeping 37%", "Any rate above about 20%"]),
+      no=["Raising the top rate", "Lowering the top rate"]),
+    S("Cut the top rate to 25% to 36%.",
+      yes=["A top rate between 25% and 36% on income over $1 million"],
+      no=["Keeping 37%", "A top rate below 25%"]),
+    S("Cut the top rate below 25%.",
+      yes=["A top rate under 25%, even for the highest earners"],
+      no=["Keeping 37%", "Any top rate of 25% or more"]),
 ]
 
+C["corporate_rate"] = {
+    "why": "Ambiguity pass: 'about 28%' and 'about 15%' left gaps (25%, 18%, 32% fit no option). The ranges now cover every rate.",
+    "options": {
+        "0": "30% or higher",
+        "1": "22% to 29%",
+        "3": "Below 21%",
+    },
+}
 T["corporate_rate"] = [
-    S("Raise the corporate tax rate back to 35% or higher.",
-      yes=["Undoing the 2017 cut from 35% to 21%"],
+    S("Raise the corporate tax rate to 30% or higher.",
+      yes=["Undoing most or all of the 2017 cut from 35% to 21%"],
       no=["Keeping 21%", "Cutting the corporate rate below 21%"]),
-    S("Raise the corporate tax rate to about 28%.",
-      yes=["A partial increase, from 21% to about 28%"],
-      no=["Going back to 35%", "Keeping 21% or cutting it"]),
+    S("Raise the corporate tax rate to between 22% and 29%.",
+      yes=["A partial increase from 21%, to somewhere between 22% and 29%"],
+      no=["Going to 30% or higher", "Keeping 21% or cutting it"]),
     S("Keep the corporate tax rate at 21%.",
       yes=["The 21% rate set in 2018"],
       no=["Raising the corporate rate", "Cutting the corporate rate"]),
-    S("Cut the corporate tax rate to about 15%.",
-      yes=["Lowering the rate from 21% to about 15%"],
+    S("Cut the corporate tax rate below 21%.",
+      yes=["A corporate rate under 21%"],
       no=["Keeping 21%", "Raising the corporate rate"]),
 ]
 
+C["wealth_tax"] = {
+    "why": "Ambiguity pass: options 1 and 2 left a gap between 2% and 3%, and option 2 tied the answer to the separate gains-at-death question.",
+    "options": {
+        "1": "Yes, less than 3% a year",
+        "2": "No yearly wealth tax, but tax the richest more through income, estate or investment-gains taxes",
+        "3": "No yearly wealth tax and no new taxes aimed at the richest",
+    },
+}
 T["wealth_tax"] = [
     S("Tax wealth above $50 million at 3% or more every year.",
       yes=["A yearly tax of 3%+ on stocks, businesses, property and savings above $50 million"],
-      no=["Taxing only income, not wealth"]),
-    S("Tax wealth above $50 million at about 1% to 2% every year.",
-      yes=["A yearly 1–2% tax on fortunes above $50 million"],
+      no=["Taxing only income, not wealth", "A wealth tax below 3%"]),
+    S("Tax wealth above $50 million every year, at a rate below 3%.",
+      yes=["A yearly tax under 3% on fortunes above $50 million"],
       no=["A rate of 3% or more", "No yearly wealth tax"]),
-    S("No yearly wealth tax, but tax big gains in value when the owner dies.",
-      yes=["Taxing untaxed investment gains on large estates at death"],
-      no=["A yearly tax on total wealth"]),
-    S("Tax income, not wealth.",
-      yes=["Taxing money only when it's earned or an investment is sold"],
-      no=["Any yearly tax on total wealth", "Taxing gains at death"]),
+    S("No yearly wealth tax, but the richest should pay more through other taxes.",
+      yes=["Higher income, estate or investment-gains taxes on the richest"],
+      no=["A yearly tax on total wealth", "Leaving taxes on the richest as they are"]),
+    S("No yearly wealth tax, and no new taxes aimed at the richest.",
+      yes=["Taxing the richest under today's rules"],
+      no=["Any yearly tax on total wealth", "New taxes targeted at the richest"]),
 ]
 
 C["large_fortunes"] = {
@@ -173,16 +223,24 @@ T["estate_tax_level"] = [
       no=["Any estate tax, even on the largest fortunes"]),
 ]
 
+C["inheritance_principle"] = {
+    "why": "Ambiguity pass: 'large share', 'moderate' and 'small' had no size, and 'the very largest' had no threshold.",
+    "options": {
+        "0": "More than half should go to the public, so wealth doesn't build up across generations",
+        "1": "A tax of roughly 20% to 50% is fair",
+        "2": "A tax under 20%, and only on inheritances above about $10 million",
+    },
+}
 T["inheritance_principle"] = [
-    S("A large share of very big inheritances should go to the public.",
-      yes=["Heavy taxes on inheritances of several million dollars or more", "Stopping fortunes from building up across generations"],
+    S("More than half of a very big inheritance should go to the public.",
+      yes=["Taxes above 50% on inheritances of several million dollars or more", "Stopping fortunes from building up across generations"],
       no=["Letting heirs keep most of a large inheritance"]),
-    S("A moderate tax on very large inheritances is fair.",
-      yes=["A tax on inheritances of several million dollars or more at moderate rates"],
-      no=["Taking most of a large inheritance", "No inheritance tax"]),
-    S("Only a small tax, and only on the very largest inheritances.",
-      yes=["A low tax rate that applies only to the biggest inheritances"],
-      no=["Moderate or heavy taxes on inheritances"]),
+    S("A tax of roughly 20% to 50% on very large inheritances is fair.",
+      yes=["Taxing inheritances of several million dollars or more at 20% to 50%"],
+      no=["Taking more than half of a large inheritance", "No inheritance tax"]),
+    S("Only a tax under 20%, and only on inheritances above about $10 million.",
+      yes=["A rate under 20% that starts above about $10 million"],
+      no=["Rates of 20% or more on inheritances", "Taxing inheritances below about $10 million"]),
     S("Inheritances shouldn't be taxed at all; the money was already taxed when it was earned.",
       yes=["Ending taxes on inheritances and estates"],
       no=["Any tax on what heirs receive"]),
@@ -219,27 +277,37 @@ T["gains_at_death"] = [
 ]
 
 C["cash_aid_level"] = {
-    "why": "'Enough to stay above the poverty line' had no figure.",
+    "why": "'Enough to stay above the poverty line' had no figure. Ambiguity pass: options 1 and 3 bundled a reason or a target group with the spending level.",
     "context": "The federal poverty line is about $32,000 a year for a family of four.",
+    "options": {
+        "1": "Spend more than today, but without guaranteeing every household",
+        "3": "Spend less than today",
+    },
 }
 T["cash_aid_level"] = [
     S("Guarantee every household enough to stay above the poverty line.",
       yes=["Cash and food aid topping up any household below about $32,000 a year for a family of four"],
       no=["Leaving any household below the poverty line", "Cutting today's aid"]),
-    S("Spend more on cash and food aid, mainly for families with children and people who can't work.",
-      yes=["Larger food stamps, Earned Income Tax Credit and cash welfare for these groups"],
-      no=["A guaranteed income for all", "Cutting aid"]),
+    S("Spend more on cash and food aid than today, without guaranteeing every household.",
+      yes=["Larger food stamp, Earned Income Tax Credit or cash welfare budgets"],
+      no=["A guaranteed income above the poverty line for all", "Cutting aid"]),
     S("Keep cash and food aid at about today's level.",
       yes=["Today's SNAP, Earned Income Tax Credit and cash welfare"],
       no=["Expanding food and cash aid", "Cutting food and cash aid"]),
-    S("Spend less on cash and food aid, with charities, churches and families doing more.",
-      yes=["Smaller food stamps and welfare budgets", "More help from charities, churches and families"],
-      no=["Expanding aid"]),
+    S("Spend less on cash and food aid than today.",
+      yes=["Smaller federal food stamp and welfare budgets"],
+      no=["Expanding aid", "Ending most federal aid"]),
     S("End most federal cash and food aid.",
       yes=["Ending most federal food stamps and cash welfare", "Leaving it to states, charities and families"],
       no=["Keeping today's federal aid"]),
 ]
 
+C["aid_form"] = {
+    "why": "Ambiguity pass: option 3 used an example ('such as no soda or candy') as its defining rule.",
+    "options": {
+        "3": "Benefits for specific needs, and bar soda, candy and similar junk food from food aid",
+    },
+}
 T["aid_form"] = [
     S("Aid should be mostly cash that people spend as they choose.",
       yes=["Replacing food and housing benefits with cash"],
@@ -250,8 +318,8 @@ T["aid_form"] = [
     S("Aid should mostly be for specific needs like food and rent.",
       yes=["Food stamps and housing vouchers rather than cash"],
       no=["Turning benefits into cash", "Banning specific foods"]),
-    S("Aid should be for specific needs, with limits on what can be bought.",
-      yes=["Banning soda and candy purchases with food aid", "Benefits that can only be spent on essentials"],
+    S("Aid should be for specific needs, and food aid shouldn't buy soda, candy or similar junk food.",
+      yes=["Banning soda, candy and similar junk food from food aid", "Benefits that can only be spent on essentials"],
       no=["Cash aid people can spend freely"]),
 ]
 
@@ -271,13 +339,19 @@ T["work_req_rule"] = [
 ]
 T["work_req_cases"] = existing("D01", "work_req_cases")
 
+C["ubi"] = {
+    "why": "Ambiguity pass: '$500' and '$1,500 or more' left payments of $600 to $1,400 with no option.",
+    "options": {
+        "1": "Yes, a smaller payment, under $1,500 a month",
+    },
+}
 T["ubi"] = [
     S("Every adult should get about $1,500 a month or more, enough to live on.",
       yes=["A universal basic income for every adult, working or not", "Higher taxes to pay for it"],
       no=["Means-tested aid only"]),
-    S("Every adult should get about $500 a month.",
-      yes=["A smaller universal payment to every adult", "Higher taxes to pay for it"],
-      no=["A full living income for all", "No universal payment"]),
+    S("Every adult should get a regular payment of less than $1,500 a month.",
+      yes=["A smaller universal payment to every adult, under $1,500 a month", "Higher taxes to pay for it"],
+      no=["A payment of $1,500 a month or more", "No universal payment"]),
     S("No payment to everyone, but a guaranteed minimum income for anyone below a set level.",
       yes=["Topping up incomes below a set floor"],
       no=["Sending checks to every adult regardless of income"]),
@@ -286,15 +360,21 @@ T["ubi"] = [
       no=["Universal payments", "A guaranteed minimum income"]),
 ]
 
+C["child_benefit_level"] = {
+    "why": "Ambiguity pass: option 1 bundled 'larger' with 'full amount for low-income families', leaving no answer for keeping today's size but paying it in full.",
+    "options": {
+        "1": "Today's credit or a larger one, with the full amount paid to low-income families too",
+    },
+}
 T["child_benefit_level"] = [
     S("Every child should bring about $300 a month, whatever the parents earn.",
       yes=["A monthly payment of about $300 per child, for all families"],
       no=["Linking child support to parents' income or taxes"]),
-    S("A bigger child credit than today, with the full amount for low-income families.",
-      yes=["Raising the $2,200 credit", "Paying the full credit to families with low earnings"],
-      no=["Keeping or cutting today's credit"]),
+    S("Keep or raise the child credit, and pay the full amount to low-income families too.",
+      yes=["A credit of $2,200 per child or more", "Paying the full credit to families with low earnings"],
+      no=["Paying low-earning families only part of the credit", "Cutting the credit"]),
     S("Keep about today's child tax credit of up to $2,200.",
-      yes=["Today's credit and rules"],
+      yes=["Today's credit and rules, including partial payment for low earners"],
       no=["Expanding the child credit", "Cutting the child credit"]),
     S("A smaller child credit, and only for families who owe income tax.",
       yes=["Shrinking the credit", "Ending refunds to families who owe no income tax"],
@@ -361,10 +441,11 @@ T["balanced_budget_amendment"] = [
 ]
 
 C["poverty_cause"] = {
-    "why": "'An unfair economic system' and 'circumstances' had no examples.",
+    "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight.",
     "options": {
         "0": "An economic system that is unfair to them, such as low wages, too few good jobs, or discrimination",
         "1": "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck",
+        "2": "About equally their circumstances and their own choices",
     },
 }
 T["poverty_cause"] = [
@@ -372,7 +453,7 @@ T["poverty_cause"] = [
       means=["Low wages, too few good jobs and discrimination keep most poor adults poor, more than their own choices"]),
     S("Poverty is mainly caused by circumstances people didn't choose.",
       means=["Where people grew up, family illness or bad luck explain most poverty, more than their own choices"]),
-    S("Poverty comes from a mix of circumstances and choices.",
+    S("Poverty comes about equally from circumstances and choices.",
       means=["Both what happens to people and what they decide, like schooling and work, matter about equally"]),
     S("Poverty is mainly caused by people's own choices.",
       means=["Choices like dropping out of school, not working or having children early explain most poverty among able adults"]),
@@ -395,6 +476,10 @@ T["job_guarantee"] = [
       no=["Government jobs programs", "Federal job training programs"]),
 ]
 
+C["tips_overtime_tax"] = {
+    "why": "Ambiguity pass: no context on the 2025 law, so people couldn't tell which option describes today.",
+    "context": "From 2025 through 2028, workers can deduct up to $25,000 of tips and $12,500 of overtime pay from income tax. The break phases out above $150,000 of income for single filers.",
+}
 T["tips_overtime_tax"] = [
     S("Tips and overtime should be taxed like any other pay.",
       yes=["Taxing all pay the same way"],

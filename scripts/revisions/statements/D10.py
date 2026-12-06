@@ -160,11 +160,17 @@ T["gender_belief"] = [
       means=["A person born male is a man, whatever their gender identity"]),
 ]
 
+C["trans_school_sports"] = {
+    "why": "Ambiguity pass: 'medical criteria, such as hormone levels' defined the rule only by example.",
+    "options": {
+        "1": "They should be able to play on girls' teams if their hormone levels are within set limits",
+    },
+}
 T["trans_school_sports"] = [
     S("Transgender girls should be able to play on high school girls' teams.",
       yes=["Open eligibility for girls' teams"],
       no=["Hormone rules or bans"]),
-    S("Transgender girls can play on girls' teams if they meet medical criteria like hormone levels.",
+    S("Transgender girls can play on girls' teams if their hormone levels are within set limits.",
       yes=["Eligibility based on hormone levels"],
       no=["Open eligibility", "Barring transgender girls outright"]),
     S("Transgender girls should play on boys' teams or in an open category.",

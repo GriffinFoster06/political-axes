@@ -1,6 +1,36 @@
 {
  "tariff_level": {
-  "why": "'Low', 'moderate' and 'high' tariffs had no numbers.",
-  "scope": "Think about trade policy in general, not one country. Roughly: low means 5% or less on most goods, moderate means about 10% to 25% on many goods, high means 25% or more on most imports."
+  "why": "'Low', 'moderate' and 'high' tariffs had no numbers. Ambiguity pass: the size definitions overlapped at 25% and skipped 5% to 10%, and options 0 and 3 bundled reasons with the policy.",
+  "scope": "Trade policy in general, not one country. Low means under 10% on most goods; moderate means 10% to 24% on many goods; high means 25% or more on most imports.",
+  "options": {
+   "0": "Few or no tariffs",
+   "3": "High tariffs on most imports, even if prices rise"
+  }
+ },
+ "tariff_price_tradeoff": {
+  "why": "Ambiguity pass: 'around 2% to 3%' left price rises of 4% to 9% with no option.",
+  "options": {
+   "1": "Only if prices rose by less than about 5%"
+  }
+ },
+ "tariff_authority": {
+  "why": "Ambiguity pass: no context on current law after the 2026 ruling, and 'a true emergency' had no definition.",
+  "context": "In February 2026 the Supreme Court ruled that an emergency-powers law does not let the president set tariffs. Other trade laws still let presidents impose some tariffs.",
+  "options": {
+   "1": "Congress, but the president can add tariffs for a limited time during a declared national emergency"
+  }
+ },
+ "offshoring_penalty": {
+  "why": "Ambiguity pass: option 0 used 'such as', so it was unclear which penalties the answer commits to.",
+  "options": {
+   "0": "Yes: higher taxes or loss of government contracts"
+  }
+ },
+ "friend_shoring": {
+  "why": "Ambiguity pass: 'clearly lower' and 'somewhat lower' had no size.",
+  "options": {
+   "0": "Yes, with tariffs on allies at least 10 points lower than on other countries",
+   "1": "Yes, with tariffs on allies less than 10 points lower"
+  }
  }
 }

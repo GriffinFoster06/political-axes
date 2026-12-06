@@ -51,9 +51,15 @@ T["sex_education"] = [
     S("High schools shouldn't teach sex ed; parents should.", yes=["Ending school sex education"], no=["Any sex ed in schools"]),
 ]
 
+C["student_loan_cancel"] = {
+    "why": "Ambiguity pass: 'about $10,000 to $20,000' left other partial amounts with no option.",
+    "options": {
+        "1": "Cancel part of each borrower's debt, up to a set limit",
+    },
+}
 T["student_loan_cancel"] = [
     S("Cancel all existing federal student loan debt.", yes=["Wiping out all federal student loans"], no=["Requiring borrowers to repay"]),
-    S("Cancel about $10,000 to $20,000 per borrower.", yes=["Partial cancellation for each borrower"], no=["Full cancellation", "No broad cancellation"]),
+    S("Cancel part of each borrower's debt, up to a set limit.", yes=["Partial cancellation for each borrower, such as $10,000 to $20,000"], no=["Full cancellation", "No broad cancellation"]),
     S("Cancel student debt only for people misled by their schools, or after years of public service.", yes=["Fraud relief and Public Service Loan Forgiveness"], no=["Broad cancellation"]),
     S("Don't cancel federal student loan debt.", yes=["Requiring full repayment"], no=["Any cancellation programs"]),
 ]
@@ -71,11 +77,21 @@ T["free_college"] = [
     S("Public college shouldn't be tuition-free.", yes=["Students paying tuition"], no=["Tax-funded free tuition"]),
 ]
 
+C["education_department"] = {
+    "why": "Ambiguity pass: the scope described the department before most of its programs moved to other agencies, so 'Keep it about as it is' could mean two different things.",
+    "scope": "The federal department that has run student aid, school civil rights cases and aid to low-income schools.",
+    "context": "Since 2025 many of its programs have been moved to other agencies, such as Labor and Justice. Congress has not voted to close it.",
+    "options": {
+        "1": "Return it to about its role before 2025",
+        "2": "Keep it small, sending money and control to states",
+        "3": "Close it by law",
+    },
+}
 T["education_department"] = [
-    S("Expand the Department of Education, with more federal school funding.", yes=["More federal money and staff for schools"], no=["Cutting or closing the department"]),
-    S("Keep the Department of Education about as it is.", yes=["Today's department"], no=["Expanding or closing it"]),
-    S("Shrink the Department of Education, sending money and control to states.", yes=["Block grants to states", "Fewer federal staff"], no=["Expanding federal school funding"]),
-    S("Close the Department of Education.", yes=["Abolishing the department"], no=["A federal education department"]),
+    S("Expand the Department of Education, with more federal school funding.", yes=["More federal money and staff for schools", "Bringing moved programs back"], no=["Cutting or closing the department"]),
+    S("Return the Department of Education to about its role before 2025.", yes=["Bringing student aid, civil rights and K-12 programs back to the department"], no=["Expanding it beyond its old role", "Closing the department"]),
+    S("Keep the Department of Education small, sending money and control to states.", yes=["Block grants to states", "Keeping programs in other agencies or with states"], no=["Restoring the department's old role"]),
+    S("Close the Department of Education by law.", yes=["Congress abolishing the department"], no=["A federal education department"]),
 ]
 
 T["school_discipline"] = [

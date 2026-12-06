@@ -45,10 +45,16 @@ T["ally_attacked"] = [
       yes=["No US involvement"], no=["Sanctions, weapons or troops"]),
 ]
 
+C["nato"] = {
+    "why": "Ambiguity pass: 'much more' had no size.",
+    "options": {
+        "1": "Yes, but require allies to spend more on defense than they do now",
+    },
+}
 T["nato"] = [
     S("Stay in NATO and strengthen the US commitment.",
       yes=["More US forces and support for NATO"], no=["Reducing the US role"]),
-    S("Stay in NATO, but require allies to spend much more on defense.",
+    S("Stay in NATO, but require allies to spend more on defense than they do now.",
       yes=["Pressing allies to raise military spending"], no=["Leaving NATO", "Accepting today's ally spending"]),
     S("Stay in NATO, but reduce US forces in Europe.",
       yes=["Bringing some troops home from Europe"], no=["Leaving NATO", "Adding forces"]),
@@ -57,8 +63,8 @@ T["nato"] = [
 ]
 
 C["defense_spending"] = {
-    "why": "'Somewhat' and 'a lot' had no scale.",
-    "scope": "Today it is roughly $900 billion to $1 trillion a year, more than the next several countries combined. “Somewhat” means about 5% to 10%; “a lot” means a quarter or more.",
+    "why": "'Somewhat' and 'a lot' had no scale. Ambiguity pass: 'somewhat' (5% to 10%) and 'a lot' (a quarter or more) left 11% to 24% with no option.",
+    "scope": "Today it is roughly $900 billion to $1 trillion a year, more than the next several countries combined. “A lot” means by a quarter or more; “somewhat” means by less than a quarter.",
 }
 T["defense_spending"] = [
     S("Cut military spending by a quarter or more.", yes=["Cutting $200 billion or more a year"], no=["Keeping or raising spending"]),
@@ -78,8 +84,8 @@ T["troops_abroad"] = [
 T["use_force_cases"] = existing("D22", "use_force_cases")
 
 C["foreign_aid_level"] = {
-    "why": "'A lot' and 'somewhat' had no scale.",
-    "scope": "Economic, health and humanitarian aid, not military aid. It has usually been about 1% of the federal budget. “A lot” means half again or more; “somewhat” means about 10% to 20%.",
+    "why": "'A lot' and 'somewhat' had no scale. Ambiguity pass: 'somewhat' (10% to 20%) and 'a lot' (half or more) left gaps, and 'about the same' didn't say whether it meant today's level, after the 2025 cuts, or the older level.",
+    "scope": "Economic, health and humanitarian aid, not military aid, compared with today's level after the 2025 cuts. “A lot” means by half or more; “somewhat” means by less than half.",
 }
 T["foreign_aid_level"] = [
     S("Raise US foreign aid a lot.", yes=["Raising economic, health and humanitarian aid by half or more"], no=["Cutting foreign aid"]),
@@ -89,11 +95,17 @@ T["foreign_aid_level"] = [
     S("End most US foreign aid.", yes=["Ending most economic, health and humanitarian aid"], no=["Keeping aid programs"]),
 ]
 
+C["global_health_aid"] = {
+    "why": "Ambiguity pass: option 3 bundled a reason with the policy.",
+    "options": {
+        "3": "End funding",
+    },
+}
 T["global_health_aid"] = [
     S("Increase US funding to fight diseases like HIV and malaria abroad.", yes=["More money for programs like PEPFAR and malaria nets"], no=["Cutting global health aid"]),
     S("Keep US global health funding about the same.", yes=["Today's global health programs"], no=["Raising or cutting them"]),
     S("Reduce US global health funding.", yes=["Cuts to global health programs"], no=["Raising funding"]),
-    S("End US global health funding; that's for other countries to handle.", yes=["Ending programs like PEPFAR"], no=["Any US global health funding"]),
+    S("End US global health funding.", yes=["Ending programs like PEPFAR"], no=["Any US global health funding"]),
 ]
 
 T["israel_military_aid"] = [

@@ -154,9 +154,9 @@
    ]
   },
   {
-   "t": "Require a way to unlock encrypted data only in the most serious cases, like terrorism or child exploitation.",
+   "t": "Require a way to unlock encrypted data only for terrorism, child exploitation and violent crimes.",
    "yes": [
-    "Court-ordered access for terrorism and child exploitation cases"
+    "Court-ordered access in terrorism, child exploitation and violent crime cases"
    ],
    "no": [
     "Access in ordinary criminal cases",
@@ -247,7 +247,7 @@
    ]
   },
   {
-   "t": "No new privacy laws; people can choose which services to use.",
+   "t": "No new privacy laws at any level, federal or state.",
    "yes": [
     "Leaving data practices to companies and customers"
    ],
@@ -407,7 +407,7 @@
    ]
   },
   {
-   "t": "Employers can monitor freely; it's their equipment and time.",
+   "t": "Employers can monitor freely, with no requirement to tell workers.",
    "yes": [
     "Keystroke, screen and location tracking on work devices and time"
    ],

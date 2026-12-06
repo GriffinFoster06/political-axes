@@ -1,32 +1,32 @@
 {
  "zoning_density": [
   {
-   "t": "Cities should be required to allow apartment buildings in most neighborhoods.",
+   "t": "Allow apartment buildings in most neighborhoods now zoned for single-family houses.",
    "yes": [
     "Ending single-family-only zoning in high-cost cities and suburbs",
-    "Apartment buildings on most residential streets"
+    "Buildings of 5 or more homes on most residential streets"
    ],
    "no": [
     "Keeping neighborhoods limited to single houses"
    ]
   },
   {
-   "t": "Allow duplexes and townhomes in single-family neighborhoods, but not large apartment buildings.",
+   "t": "Allow duplexes, triplexes and townhomes in single-family neighborhoods, but not apartment buildings.",
    "yes": [
     "Two- to four-unit homes and townhomes on single-family lots"
    ],
    "no": [
-    "Large apartment buildings in those neighborhoods",
+    "Buildings of 5 or more homes in those neighborhoods",
     "Keeping single-family-only zoning"
    ]
   },
   {
-   "t": "Each neighborhood should decide what can be built.",
+   "t": "Allow more homes only where the neighborhood agrees.",
    "yes": [
     "Neighborhood votes or local boards deciding on new housing types"
    ],
    "no": [
-    "City or state rules requiring more housing types"
+    "Allowing more homes over a neighborhood's objection"
    ]
   },
   {
@@ -102,20 +102,19 @@
  ],
  "rent_control": [
   {
-   "t": "Cities should strictly limit rent increases, such as to inflation.",
+   "t": "Rent increases for existing tenants should be capped at inflation.",
    "yes": [
     "Capping yearly rent increases for existing tenants at inflation"
    ],
    "no": [
-    "Exempting new buildings",
+    "Caps above inflation",
     "No limits"
    ]
   },
   {
-   "t": "Moderate limits on rent increases, with new buildings exempt.",
+   "t": "Rent increases should be capped at inflation plus up to about 5 points.",
    "yes": [
-    "Caps of about inflation plus a few percent",
-    "Exempting newly built housing"
+    "Caps of about inflation plus a few points, up to about 5"
    ],
    "no": [
     "Strict inflation-only caps",
@@ -123,7 +122,7 @@
    ]
   },
   {
-   "t": "Limit rent increases only temporarily during emergencies.",
+   "t": "Limit rent increases only temporarily, during declared emergencies.",
    "yes": [
     "Emergency caps after disasters"
    ],
@@ -134,11 +133,10 @@
   {
    "t": "No limits on rent increases.",
    "yes": [
-    "Letting landlords set rents freely",
-    "State bans on local rent control"
+    "Letting landlords set rents freely"
    ],
    "no": [
-    "Any rent control"
+    "Any permanent or emergency rent cap"
    ]
   }
  ],
@@ -373,7 +371,7 @@
    ]
   },
   {
-   "t": "Let large investment firms buy homes to rent; they add rental housing.",
+   "t": "Let large investment firms buy homes to rent, with no special limits.",
    "yes": [
     "No limits on investor purchases"
    ],
@@ -424,42 +422,41 @@
  ],
  "mortgage_deduction": [
   {
-   "t": "End the mortgage interest deduction and use the money for renters or first-time buyers.",
+   "t": "End the mortgage interest deduction.",
    "yes": [
-    "Repealing the deduction",
-    "Aid for renters or first-time buyers"
+    "Repealing the mortgage interest deduction"
    ],
    "no": [
-    "Keeping the deduction"
+    "Keeping the deduction in any form"
    ]
   },
   {
-   "t": "Keep the mortgage interest deduction only for smaller mortgages.",
+   "t": "Keep the mortgage interest deduction, but lower the $750,000 limit.",
    "yes": [
-    "Lowering the cap on mortgages that qualify"
+    "A mortgage limit below $750,000 for the deduction"
    ],
    "no": [
-    "Repealing the deduction",
-    "Keeping it as is"
+    "Ending the deduction",
+    "Keeping today's $750,000 limit"
    ]
   },
   {
    "t": "Keep the mortgage interest deduction as it is.",
    "yes": [
-    "Today's deduction"
+    "Today's deduction, on up to $750,000 of mortgage debt"
    ],
    "no": [
-    "Cutting or expanding it"
+    "Cutting or expanding the deduction"
    ]
   },
   {
    "t": "Expand the mortgage interest deduction to help more homeowners.",
    "yes": [
-    "Letting homeowners who don't itemize claim it",
-    "A higher cap"
+    "Letting homeowners who don't itemize claim the deduction",
+    "A limit above $750,000"
    ],
    "no": [
-    "Limiting or repealing it"
+    "Limiting or repealing the deduction"
    ]
   }
  ],

@@ -91,19 +91,19 @@
    "format": "position",
    "stem": "When a president declares a national emergency to use special powers, how long should it last without Congress voting to approve it?",
    "scope": "Answer for any president of either party.",
-   "context": "Today an emergency lasts until the president ends it, unless Congress passes a law ending it, which the president can veto.",
+   "context": "Today an emergency ends after a year unless the president renews it, which the president can do every year. Congress can end it only by passing a law, which the president can veto.",
    "options": [
     "No special powers until Congress votes to approve",
     "30 days, then Congress must approve",
     "6 months, then Congress must approve",
-    "As long as the president decides, as today"
+    "As long as the president keeps renewing it, as today"
    ],
    "high_pole": "more presidential power",
    "facts": [
     {
-     "claim": "National Emergencies Act: emergency continues until terminated by the president or by joint resolution (subject to veto); annual renewal notice required",
-     "source": "50 U.S.C. sec. 1621-1622",
-     "checked": "2026-10-12",
+     "claim": "National emergencies end on their anniversary unless the president publishes a continuation notice; Congress can end one by joint resolution, subject to veto",
+     "source": "50 U.S.C. 1622(a), (d)",
+     "checked": "2026-12-06",
      "verify": false
     }
    ],
@@ -183,13 +183,13 @@
     "NORMS"
    ],
    "format": "position",
-   "stem": "Some agencies, like the Federal Reserve, are set up so the president can't fire their leaders over policy disagreements. Which comes closest to your view?",
-   "scope": "Answer for any president of either party.",
+   "stem": "Some agencies, like the Federal Trade Commission, were set up so presidents couldn't fire their leaders for disagreeing with them. Which comes closest to your view?",
+   "scope": "Answer for any president of either party, even if your answer would take a change to the Constitution.",
    "options": [
-    "Keep these agencies independent, and make more agencies independent",
-    "Keep the independent agencies we have",
-    "Keep only the Federal Reserve independent",
-    "The president should be able to fire any agency leader"
+    "Make most of these agencies independent again, and make more agencies independent",
+    "Make most of these agencies independent again",
+    "Keep only the Federal Reserve independent, as now",
+    "The president should be able to fire any agency leader, including at the Federal Reserve"
    ],
    "high_pole": "more presidential power",
    "definitions": [
@@ -200,7 +200,16 @@
      "verify": false
     }
    ],
-   "knowledge_heavy": true
+   "knowledge_heavy": true,
+   "context": "In June 2026 the Supreme Court ruled that presidents can fire the leaders of most such agencies at will. The Federal Reserve is the main exception.",
+   "facts": [
+    {
+     "claim": "Humphrey's Executor overruled; president may remove FTC commissioners at will; Federal Reserve treated separately (Trump v. Cook)",
+     "source": "Trump v. Slaughter, No. 25-332 (June 29, 2026)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "prosecute_opponents",
@@ -318,7 +327,7 @@
     "Expand it, so nominations for judges and cabinet posts also need 60 votes",
     "Keep it as it is",
     "Keep it, but make senators who block a bill stay and speak on the floor",
-    "End it for some kinds of bills, such as voting rights or budget bills",
+    "End it for some kinds of bills, but not all",
     "End it; a simple majority should pass bills"
    ],
    "high_pole": "majority rule",

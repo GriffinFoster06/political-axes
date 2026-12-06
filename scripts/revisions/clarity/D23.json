@@ -1,1 +1,18 @@
-{}
+{
+ "student_loan_cancel": {
+  "why": "Ambiguity pass: 'about $10,000 to $20,000' left other partial amounts with no option.",
+  "options": {
+   "1": "Cancel part of each borrower's debt, up to a set limit"
+  }
+ },
+ "education_department": {
+  "why": "Ambiguity pass: the scope described the department before most of its programs moved to other agencies, so 'Keep it about as it is' could mean two different things.",
+  "scope": "The federal department that has run student aid, school civil rights cases and aid to low-income schools.",
+  "context": "Since 2025 many of its programs have been moved to other agencies, such as Labor and Justice. Congress has not voted to close it.",
+  "options": {
+   "1": "Return it to about its role before 2025",
+   "2": "Keep it small, sending money and control to states",
+   "3": "Close it by law"
+  }
+ }
+}

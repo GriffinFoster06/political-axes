@@ -1,1 +1,26 @@
-{}
+{
+ "caregiver_parent": {
+  "why": "Ambiguity pass: option 2 bundled a reason with the answer.",
+  "options": {
+   "2": "The mother, not the father"
+  }
+ },
+ "promote_marriage": {
+  "why": "Ambiguity pass: option 2 used an example ('such as with bonuses') as its definition.",
+  "options": {
+   "2": "Yes, actively, with extra benefits or payments for married couples"
+  }
+ },
+ "childcare_form": {
+  "why": "Ambiguity pass: 'split' didn't say how evenly.",
+  "options": {
+   "1": "About evenly split between both"
+  }
+ },
+ "board_gender_rules": {
+  "why": "Ambiguity pass: 'at least 40%' left people who want a lower quota with no option.",
+  "options": {
+   "0": "Yes, a required minimum share of women"
+  }
+ }
+}

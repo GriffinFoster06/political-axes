@@ -57,8 +57,26 @@ T["state_refusal"] = [
 T["state_refusal_cases"] = existing("D24", "state_refusal_cases")
 
 C["federal_size"] = {
-    "why": "'Bigger' and 'smaller' didn't say in what way.",
+    "why": "'Bigger' and 'smaller' didn't say in what way. Ambiguity pass: 'much' and 'somewhat' had no size.",
     "scope": "Think about what it does and spends, not about any particular administration. Today federal spending is about $7 trillion a year, a little under a quarter of the economy. Bigger means more spending and more programs; smaller means fewer.",
+    "definitions": [
+        {
+            "term": "much bigger",
+            "text": "Federal spending up by a quarter or more.",
+        },
+        {
+            "term": "somewhat bigger",
+            "text": "Federal spending up, but by less than a quarter.",
+        },
+        {
+            "term": "somewhat smaller",
+            "text": "Federal spending down, but by less than a quarter.",
+        },
+        {
+            "term": "much smaller",
+            "text": "Federal spending down by a quarter or more.",
+        },
+    ],
 }
 T["federal_size"] = [
     S("The federal government should be much bigger, doing much more.",

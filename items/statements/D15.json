@@ -11,19 +11,19 @@
    ]
   },
   {
-   "t": "Cut police budgets a lot and move the money to social services.",
+   "t": "Cut police budgets by a quarter or more.",
    "yes": [
-    "Cutting police budgets by a quarter or more",
-    "Funding crisis teams, treatment and youth programs"
+    "Cutting police budgets by 25% or more"
    ],
    "no": [
-    "Keeping or raising police budgets"
+    "Keeping or raising police budgets",
+    "Abolishing police departments"
    ]
   },
   {
-   "t": "Cut police budgets somewhat and move some money to social services.",
+   "t": "Cut police budgets by less than a quarter.",
    "yes": [
-    "Cuts of about 5–10% shifted to social services"
+    "Police budget cuts of under 25%"
    ],
    "no": [
     "Deep cuts",
@@ -36,23 +36,24 @@
     "Today's police budgets"
    ],
    "no": [
-    "Cutting or raising them"
+    "Cutting police budgets",
+    "Raising police budgets"
    ]
   },
   {
-   "t": "Raise police spending somewhat, to hire and train more officers.",
+   "t": "Raise police budgets by less than a quarter.",
    "yes": [
-    "About 5–10% more for hiring and training"
+    "Police budget increases of under 25%"
    ],
    "no": [
-    "Cutting police budgets"
+    "Cutting police budgets",
+    "Raising budgets by a quarter or more"
    ]
   },
   {
-   "t": "Raise police spending a lot, to hire and train many more officers.",
+   "t": "Raise police budgets by a quarter or more.",
    "yes": [
-    "A quarter or more added to police budgets",
-    "Many more officers on the streets"
+    "Adding 25% or more to police budgets"
    ],
    "no": [
     "Cutting police budgets"
@@ -254,9 +255,9 @@
    ]
   },
   {
-   "t": "The death penalty only for the most extreme murders, like killing several people or a child.",
+   "t": "The death penalty only for murders of several people or of a child.",
    "yes": [
-    "Executions limited to the worst murders"
+    "Executions limited to multiple murders and murders of children"
    ],
    "no": [
     "Abolishing the death penalty",
@@ -660,7 +661,7 @@
    ]
   },
   {
-   "t": "Police should stop and frisk suspicious people in high-crime areas.",
+   "t": "Police should be able to stop and frisk anyone they find suspicious in high-crime areas.",
    "yes": [
     "Wide use of stop-and-frisk"
    ],

@@ -12,14 +12,14 @@
    ],
    "format": "position",
    "stem": "Should spending on police in most US cities go up or down?",
-   "scope": "Think about cities in general, not only your own. “A lot” means a quarter or more; “somewhat” means about 5% to 10%. Social services means things like mental health crisis teams, addiction treatment and youth programs.",
+   "scope": "Think about cities in general, not only your own. “A lot” means by a quarter or more; “somewhat” means by less than a quarter.",
    "options": [
     "Replace police departments with other public-safety services",
-    "Cut it a lot and move the money to social services",
-    "Cut it somewhat and move some money to social services",
+    "Cut it a lot",
+    "Cut it somewhat",
     "Keep it about the same",
-    "Increase it somewhat, to hire and train more officers",
-    "Increase it a lot, to hire and train many more officers"
+    "Increase it somewhat",
+    "Increase it a lot"
    ],
    "high_pole": "increase"
   },
@@ -129,7 +129,7 @@
    "scope": "Cases where guilt is not in doubt. Other crimes come next.",
    "options": [
     "Never",
-    "Only for the most extreme murders, such as killing several people or a child",
+    "Only for murders of several people or of a child",
     "For most planned murders"
    ],
    "high_pole": "most murders",
@@ -373,7 +373,7 @@
    "options": [
     "No",
     "Only with specific reasons, recorded and reviewed for bias",
-    "Yes, it helps prevent crime"
+    "Yes, whenever an officer finds someone suspicious"
    ],
    "high_pole": "yes"
   }

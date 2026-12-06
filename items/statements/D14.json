@@ -1,7 +1,7 @@
 {
  "legal_immigration_level": [
   {
-   "t": "Raise green cards to 2 million or more a year.",
+   "t": "Raise permanent legal immigration to 2 million or more a year.",
    "yes": [
     "Doubling or more permanent legal immigration"
    ],
@@ -11,9 +11,9 @@
    ]
   },
   {
-   "t": "Raise green cards to about 1.5 million a year.",
+   "t": "Raise permanent legal immigration to between 1.2 and 2 million a year.",
    "yes": [
-    "A 50% increase in permanent legal immigration"
+    "An increase of roughly 20% to 99% in green cards"
    ],
    "no": [
     "Doubling legal immigration",
@@ -21,18 +21,19 @@
    ]
   },
   {
-   "t": "Keep green cards at about 1 million a year.",
+   "t": "Keep permanent legal immigration around today's level, 800,000 to 1.2 million a year.",
    "yes": [
     "Today's level of permanent legal immigration"
    ],
    "no": [
-    "Raising or cutting it"
+    "Raising it above 1.2 million",
+    "Cutting it below 800,000"
    ]
   },
   {
-   "t": "Cut green cards to about 500,000 a year.",
+   "t": "Cut permanent legal immigration to between 250,000 and 800,000 a year.",
    "yes": [
-    "Halving permanent legal immigration"
+    "Cutting green cards by roughly 20% to 75%"
    ],
    "no": [
     "Keeping today's level",
@@ -40,7 +41,7 @@
    ]
   },
   {
-   "t": "Cut green cards to fewer than 250,000 a year.",
+   "t": "Cut permanent legal immigration below 250,000 a year.",
    "yes": [
     "Cutting permanent legal immigration by three-quarters or more"
    ],
@@ -301,18 +302,18 @@
     "E-Verify for big companies"
    ],
    "no": [
-    "Requiring it of small businesses",
+    "Requiring E-Verify of small businesses",
     "No requirement"
    ]
   },
   {
-   "t": "All employers should use E-Verify, with heavy fines for hiring people without legal status.",
+   "t": "All employers should have to use E-Verify.",
    "yes": [
-    "Mandatory E-Verify",
-    "Heavy fines on employers"
+    "Mandatory E-Verify for every employer"
    ],
    "no": [
-    "Voluntary checks"
+    "Voluntary checks",
+    "Exempting small businesses"
    ]
   }
  ],
@@ -419,41 +420,42 @@
  ],
  "refugee_cap": [
   {
-   "t": "Resettle 125,000 or more refugees a year.",
+   "t": "Resettle 100,000 or more refugees a year.",
    "yes": [
-    "A refugee cap of 125,000+"
+    "A refugee cap of 100,000+"
    ],
    "no": [
-    "Caps below 50,000"
+    "Caps below 30,000"
    ]
   },
   {
-   "t": "Resettle about 50,000 to 100,000 refugees a year.",
+   "t": "Resettle 30,000 to 99,999 refugees a year.",
    "yes": [
     "A middle-sized refugee program"
    ],
    "no": [
-    "A cap of 125,000 or more",
+    "A cap of 100,000 or more",
     "Under 30,000"
    ]
   },
   {
-   "t": "Resettle about 15,000 to 30,000 refugees a year.",
+   "t": "Resettle 10,000 to 29,999 refugees a year.",
    "yes": [
-    "A small refugee program"
+    "A small refugee program, around today's 17,500 limit"
    ],
    "no": [
-    "50,000 or more",
-    "Ending refugee resettlement"
+    "30,000 or more",
+    "Fewer than 10,000"
    ]
   },
   {
-   "t": "Resettle fewer than 10,000 refugees a year.",
+   "t": "Resettle fewer than 10,000 refugees a year, but some.",
    "yes": [
-    "A very small refugee program"
+    "A very small refugee program, below today's limit"
    ],
    "no": [
-    "Caps of 15,000 or more"
+    "Caps of 10,000 or more",
+    "Ending resettlement"
    ]
   },
   {

@@ -21,27 +21,45 @@ T["net_zero_target"] = [
       no=["Any net-zero deadline"]),
 ]
 
+C["climate_willing_to_pay"] = {
+    "why": "Ambiguity pass: '$50 or more', 'about $20' and 'about $5' left gaps; amounts like $10 or $35 fit no option.",
+    "options": {
+        "1": "$10 to $49",
+        "2": "$1 to $9",
+    },
+}
 T["climate_willing_to_pay"] = [
-    S("You'd pay $50 or more a month in higher energy costs for climate policies.",
-      means=["Your household would accept about $600+ a year more on electricity and fuel"]),
-    S("You'd pay about $20 a month more for climate policies.",
-      means=["Your household would accept about $240 a year more on electricity and fuel, but not much beyond that"]),
-    S("You'd pay about $5 a month more for climate policies.",
-      means=["Your household would accept about $60 a year more, but not more"]),
-    S("You wouldn't pay anything more for climate policies.",
-      means=["Climate policies shouldn't raise your household's energy bills at all"]),
+    S("You'd accept paying $50 a month or more in higher energy costs to fight climate change.",
+      yes=["Climate policies that raise your household's energy bills by $50 a month or more"],
+      no=["Limiting climate policies to ones that cost under $50 a month"]),
+    S("You'd accept paying $10 to $49 a month more to fight climate change.",
+      yes=["Climate policies that raise your energy bills by $10 to $49 a month"],
+      no=["Paying $50 a month or more", "Paying under $10 a month"]),
+    S("You'd accept paying $1 to $9 a month more to fight climate change.",
+      yes=["Climate policies that raise your energy bills by under $10 a month"],
+      no=["Paying $10 a month or more", "Paying nothing"]),
+    S("You wouldn't accept paying anything more to fight climate change.",
+      yes=["Climate policies only if they don't raise your energy bills"],
+      no=["Any added monthly energy cost for climate policy"]),
 ]
 
+C["carbon_tax"] = {
+    "why": "Ambiguity pass: 'around $100' and '$25 to $50' left $60 to $90 with no option.",
+    "options": {
+        "0": "Yes, $75 a ton or more, rising over time",
+        "1": "Yes, under $75 a ton",
+    },
+}
 T["carbon_tax"] = [
-    S("A high and rising federal carbon tax, around $100 a ton.",
-      yes=["A carbon tax adding about 90 cents a gallon to gasoline", "Raising it over time"],
+    S("Tax carbon pollution at $75 a ton or more, rising over time.",
+      yes=["A carbon tax of $75+ a ton, adding roughly 65 cents or more to a gallon of gasoline"],
       no=["A small carbon tax", "No carbon tax"]),
-    S("A moderate carbon tax, around $25 to $50 a ton.",
-      yes=["A carbon tax adding about 20 to 45 cents a gallon to gasoline"],
-      no=["A $100 tax", "No carbon tax"]),
-    S("No federal carbon tax.",
-      yes=["Keeping fossil fuels free of a carbon tax"],
-      no=["Any carbon tax"]),
+    S("Tax carbon pollution at under $75 a ton.",
+      yes=["A carbon tax below $75 a ton"],
+      no=["A tax of $75 a ton or more", "No carbon tax"]),
+    S("No carbon tax.",
+      yes=["No federal tax on carbon pollution"],
+      no=["Any federal carbon tax"]),
 ]
 
 T["carbon_tax_use"] = [
@@ -98,6 +116,15 @@ T["coal_plants"] = [
       no=["Closing coal plants"]),
 ]
 
+C["nuclear_power"] = {
+    "why": "Ambiguity pass: options 2 and 3 crossed how many plants with how fast they're approved, so 'many plants under today's rules' had no answer. Approval speed is already asked in permitting_tradeoff, so the options are now only about how many plants. 'Some' and 'many' now have meanings.",
+    "scope": "Plants that make electricity from nuclear energy, whatever the approval process. How fast projects should be approved is asked separately.",
+    "context": "About 94 operating reactors make about 17% of US electricity.",
+    "options": {
+        "2": "Some new plants: about enough to replace the ones that close",
+        "3": "Many new plants: a large expansion of nuclear power",
+    },
+}
 T["nuclear_power"] = [
     S("Phase out nuclear power.",
       yes=["Closing existing nuclear plants over time"],
@@ -105,12 +132,12 @@ T["nuclear_power"] = [
     S("No new nuclear plants, but keep existing ones running.",
       yes=["Keeping today's plants open"],
       no=["New plants", "Closing existing ones"]),
-    S("Build some new nuclear plants under current safety rules.",
-      yes=["New plants with today's approval process"],
-      no=["Phasing out nuclear", "Loosening safety approvals"]),
-    S("Build many new nuclear plants, with faster approvals.",
-      yes=["A large nuclear build-out", "Speeding up licensing"],
-      no=["Phasing out nuclear"]),
+    S("Build enough new nuclear plants to replace the ones that close.",
+      yes=["New plants that keep nuclear's share of power about where it is"],
+      no=["Phasing out nuclear", "A large nuclear expansion"]),
+    S("Build many new nuclear plants, well beyond today's fleet.",
+      yes=["A large nuclear build-out that raises nuclear's share of US power"],
+      no=["Phasing out nuclear", "Only replacing plants that close"]),
 ]
 
 T["nuclear_funding"] = [
@@ -125,8 +152,14 @@ T["nuclear_funding"] = [
       no=["Leaving nuclear to the private market"]),
 ]
 
+C["ev_requirement"] = {
+    "why": "Ambiguity pass: 'by 2035' made a different deadline (2040) fit no option.",
+    "options": {
+        "0": "Yes, by 2035 or another set date",
+    },
+}
 T["ev_requirement"] = [
-    S("Require most new cars sold to be electric by 2035.",
+    S("Require most new cars sold to be electric by 2035 or another set date.",
       yes=["A 2035 electric-vehicle sales requirement"],
       no=["Leaving the car mix to buyers"]),
     S("No electric-car requirement, but keep tightening pollution limits for new cars.",
@@ -137,16 +170,22 @@ T["ev_requirement"] = [
       no=["EV mandates", "Tighter tailpipe limits"]),
 ]
 
+C["ev_tax_credit"] = {
+    "why": "Ambiguity pass: option 1 bundled a smaller amount with an income limit.",
+    "options": {
+        "1": "Yes, a credit under $7,500",
+    },
+}
 T["ev_tax_credit"] = [
-    S("Bring back a federal EV tax credit of $7,500 or more.",
-      yes=["A credit of $7,500+ for buyers of new electric cars"],
-      no=["No federal EV credit"]),
-    S("A smaller EV credit, only for lower- and middle-income buyers.",
-      yes=["An income-limited EV credit"],
-      no=["A $7,500 credit for anyone", "No credit"]),
-    S("No federal EV tax credit, as now.",
-      yes=["Keeping the EV credit repealed"],
-      no=["Any federal EV credit"]),
+    S("Give EV buyers a federal tax credit of $7,500 or more.",
+      yes=["A federal tax credit of at least $7,500 for buying a new electric vehicle"],
+      no=["No credit", "A smaller credit"]),
+    S("Give EV buyers a federal tax credit under $7,500.",
+      yes=["A federal credit below $7,500 for new electric vehicles"],
+      no=["A credit of $7,500 or more", "No credit"]),
+    S("No federal tax credit for buying an electric vehicle, as now.",
+      yes=["No federal EV purchase credit"],
+      no=["Any federal EV purchase credit"]),
 ]
 
 C["env_jobs_tradeoff"] = {
@@ -264,18 +303,19 @@ T["plastic_bags"] = [
 ]
 
 C["climate_action"] = {
-    "why": "'Fast, deep' and 'noticeably' had no scale.",
+    "why": "'Fast, deep' and 'noticeably' had no scale. Ambiguity pass: 'fast, deep cuts' was defined only by example ('such as halving'), and 'gradual' had no contrast point.",
     "options": {
-        "0": "Require fast, deep cuts in greenhouse gas emissions, such as halving them within 10 years, even if energy prices rise noticeably",
+        "0": "Require cuts of about half or more in greenhouse gas emissions within 10 years, even if energy prices rise noticeably",
+        "1": "Require slower cuts in emissions, accepting small increases in energy prices",
     },
 }
 T["climate_action"] = [
-    S("Require fast, deep cuts in emissions, even if energy prices rise noticeably.",
-      yes=["Rules to roughly halve US emissions within 10 years", "Accepting noticeably higher energy bills"],
+    S("Require cuts of about half or more in emissions within 10 years, even if energy prices rise noticeably.",
+      yes=["Rules to cut US emissions by about half or more within 10 years", "Accepting noticeably higher energy bills"],
       no=["Voluntary approaches", "Slower phase-ins"]),
-    S("Require gradual cuts in emissions, accepting small increases in energy prices.",
-      yes=["Steadily tightening emission limits", "Small increases in energy bills"],
-      no=["Fast, costly cuts", "No required cuts"]),
+    S("Require slower emission cuts, accepting small increases in energy prices.",
+      yes=["Steadily tightening emission limits, slower than halving in 10 years", "Small increases in energy bills"],
+      no=["Halving emissions within 10 years", "No required cuts"]),
     S("Fund clean energy research and tax credits, but don't require emission cuts.",
       yes=["Clean energy research and tax credits"],
       no=["Required emission cuts"]),

@@ -1,1 +1,23 @@
-{}
+{
+ "mail_ballot_deadline": {
+  "why": "Ambiguity pass: 'within a week or more' and 'within 3 days' left 4 to 6 days with no option, and there was no context on the 2026 ruling.",
+  "context": "In June 2026 the Supreme Court ruled that states may count ballots postmarked by Election Day that arrive later. Each state sets its own deadline.",
+  "options": {
+   "0": "Yes, if they arrive within a week or longer",
+   "1": "Yes, but only if they arrive within less than a week"
+  }
+ },
+ "congress_term_limits": {
+  "why": "Ambiguity pass: '12 years or less' and 'about 18 to 24' left 13 to 17 years and more than 24 with no option.",
+  "options": {
+   "1": "Yes, but more than 12 years"
+  }
+ },
+ "court_term_limits": {
+  "why": "Ambiguity pass: '18 years' and 'around 25' left other lengths with no option.",
+  "options": {
+   "0": "Yes, 18 years or less",
+   "1": "Yes, but longer than 18 years"
+  }
+ }
+}

@@ -15,9 +15,9 @@
    "context": "Today there are seven federal income tax rates, from 10% on the first part of taxable income to 37% on income above about $640,000 for a single person.",
    "options": [
     "Much more graduated than today, with a top rate above 50% on the highest incomes",
-    "Somewhat more graduated: higher rates on the highest incomes, the same or lower on middle incomes",
+    "Somewhat more graduated: a top rate between 38% and 50%, with middle-income rates the same or lower",
     "Keep today's structure of rates from 10% to 37%",
-    "Fewer rates and a lower top rate, such as two or three rates between 10% and 30%",
+    "Fewer rates (two or three) and a top rate below 37%",
     "One flat rate for everyone on income above a basic tax-free amount",
     "No federal income tax; raise the money another way, such as a national sales tax"
    ],
@@ -47,7 +47,7 @@
    ],
    "format": "position",
    "stem": "Which comes closest to your view on federal income tax for households with low incomes?",
-   "scope": "Federal income tax only. Payroll taxes for Social Security and Medicare are separate.",
+   "scope": "Federal income tax only. Payroll taxes for Social Security and Medicare are separate. “Households with low incomes” means the roughly 4 in 10 households that owe no federal income tax today.",
    "context": "In a typical year about 4 in 10 households owe no federal income tax, often because of credits for children and low-wage work.",
    "options": [
     "Owe nothing, and get larger refundable credits than today",
@@ -89,7 +89,21 @@
     "Everyone should pay the same share of their income above a basic tax-free amount",
     "Everyone should pay the same share of all their income, with no tax-free amount"
    ],
-   "high_pole": "same share for all"
+   "high_pole": "same share for all",
+   "definitions": [
+    {
+     "term": "much larger share",
+     "text": "At least twice the share of income that a middle earner pays, for example 40% against 20%.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat larger share",
+     "text": "A bigger share of income than a middle earner pays, but less than twice as big.",
+     "source": "descriptive",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "top_rate_number",
@@ -103,11 +117,11 @@
    "context": "Today the top rate is 37%.",
    "options": [
     "70% or higher",
-    "About 50% to 60%",
-    "About 40% to 45%",
+    "50% to 69%",
+    "38% to 49%",
     "37%, as today",
-    "About 25% to 30%",
-    "20% or lower"
+    "25% to 36%",
+    "Below 25%"
    ],
    "high_pole": "lower",
    "facts": [
@@ -131,10 +145,10 @@
    "scope": "Think about profitable companies in general, large and small.",
    "context": "The rate has been 21% since 2018. Before that it was 35%.",
    "options": [
-    "35% or higher",
-    "About 28%",
+    "30% or higher",
+    "22% to 29%",
     "21%, as today",
-    "About 15%"
+    "Below 21%"
    ],
    "high_pole": "lower",
    "facts": [
@@ -157,9 +171,9 @@
    "scope": "Assume the tax applies only to wealth above $50 million, a tiny fraction of households.",
    "options": [
     "Yes, 3% or more a year on wealth above $50 million",
-    "Yes, about 1% to 2% a year",
-    "No yearly wealth tax, but tax large gains in value when wealth is passed on at death",
-    "No; tax income, not wealth"
+    "Yes, less than 3% a year",
+    "No yearly wealth tax, but tax the richest more through income, estate or investment-gains taxes",
+    "No yearly wealth tax and no new taxes aimed at the richest"
    ],
    "high_pole": "no wealth tax",
    "definitions": [
@@ -241,9 +255,9 @@
    "stem": "Which comes closest to your view of taxing very large inheritances?",
    "scope": "Think about inheritances of several million dollars or more, not ordinary family savings.",
    "options": [
-    "A large share should go to the public, so wealth doesn't build up across generations",
-    "A moderate tax on them is fair",
-    "Only a small tax, on the very largest",
+    "More than half should go to the public, so wealth doesn't build up across generations",
+    "A tax of roughly 20% to 50% is fair",
+    "A tax under 20%, and only on inheritances above about $10 million",
     "No tax at all; the money was already taxed when it was earned"
    ],
    "high_pole": "no tax"
@@ -312,9 +326,9 @@
    "scope": "Programs like food stamps (SNAP), the Earned Income Tax Credit and cash welfare. Health coverage is asked separately.",
    "options": [
     "Guarantee every household enough to stay above the poverty line",
-    "Spend more than today, mainly for families with children and people who can't work",
+    "Spend more than today, but without guaranteeing every household",
     "Keep spending at about today's level",
-    "Spend less than today; more help should come from charities, churches and families",
+    "Spend less than today",
     "End most federal cash and food aid; leave it to states, charities and families"
    ],
    "high_pole": "less aid",
@@ -334,7 +348,7 @@
     "Mostly cash; people decide for themselves how to spend it",
     "A mix of cash and benefits for specific needs, as today",
     "Mostly benefits for specific needs, like food and rent, so money goes to essentials",
-    "Benefits for specific needs, with limits on what can be bought, such as no soda or candy with food aid"
+    "Benefits for specific needs, and bar soda, candy and similar junk food from food aid"
    ],
    "high_pole": "more limits on use"
   },
@@ -406,7 +420,7 @@
    "scope": "Assume taxes would rise to pay for any payment.",
    "options": [
     "Yes, enough to live on: about $1,500 a month or more",
-    "Yes, a smaller payment of about $500 a month",
+    "Yes, a smaller payment, under $1,500 a month",
     "No universal payment, but a guaranteed minimum income for anyone below a set level",
     "No guaranteed income of any kind"
    ],
@@ -433,7 +447,7 @@
    "context": "Today parents can get a tax credit of up to $2,200 per child. Families with low earnings get only part of it.",
    "options": [
     "A monthly payment of about $300 for every child, whatever the parents' income",
-    "A larger credit than today, with the full amount for low-income families",
+    "Today's credit or a larger one, with the full amount paid to low-income families too",
     "Keep about today's credit",
     "A smaller credit, only for families who owe income tax",
     "No federal child credit"
@@ -550,7 +564,7 @@
    "options": [
     "An economic system that is unfair to them, such as low wages, too few good jobs, or discrimination",
     "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck",
-    "A mix of their circumstances and their own choices",
+    "About equally their circumstances and their own choices",
     "Their own choices, like dropping out of school or not working",
     "Lack of effort"
    ],
@@ -590,7 +604,16 @@
     "Exempt it for everyone"
    ],
    "high_pole": "exempt for everyone",
-   "notes": "Popular across parties; a POP candidate as much as REDIS."
+   "notes": "Popular across parties; a POP candidate as much as REDIS.",
+   "context": "From 2025 through 2028, workers can deduct up to $25,000 of tips and $12,500 of overtime pay from income tax. The break phases out above $150,000 of income for single filers.",
+   "facts": [
+    {
+     "claim": "Deductions for tips (up to $25,000) and overtime premium pay (up to $12,500 single) for 2025-2028, phasing out above $150,000 MAGI single",
+     "source": "P.L. 119-21; IRS Publication 6133",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   }
  ]
 }

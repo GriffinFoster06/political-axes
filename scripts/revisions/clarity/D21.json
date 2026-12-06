@@ -1,7 +1,7 @@
 {
  "trust_fed_motives": {
-  "why": "'Special interests' and 'decisions' had no examples.",
-  "scope": "Agencies like the FDA, EPA, IRS and Department of Education, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision."
+  "why": "'Special interests' and 'decisions' had no examples. Ambiguity pass: the Department of Education has moved most of its programs to other agencies, so it no longer works as a familiar example.",
+  "scope": "Agencies like the FDA, EPA, IRS and Social Security, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision."
  },
  "hidden_power": {
   "why": "'A small group of powerful people' was undefined.",
@@ -10,5 +10,11 @@
  "expertise_vs_experience": {
   "why": "'The country's problems' had no examples.",
   "scope": "National problems like inflation, health care costs, crime, failing schools or a pandemic."
+ },
+ "budget_office_reliance": {
+  "why": "Ambiguity pass: option 3 bundled a reason with the answer.",
+  "options": {
+   "3": "Mostly ignore them"
+  }
  }
 }

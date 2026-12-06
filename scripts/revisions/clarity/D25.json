@@ -91,8 +91,11 @@
   }
  },
  "get_ahead": {
-  "why": "'Gets ahead' was undefined.",
-  "scope": "Getting ahead means earning a good income, owning a home, or doing better than your parents. Think about people in general, not any one person."
+  "why": "'Gets ahead' was undefined. Ambiguity pass: 'a mix' overlapped every other answer; it now means about equal weight.",
+  "scope": "Getting ahead means earning a good income, owning a home, or doing better than your parents. Think about people in general, not any one person.",
+  "options": {
+   "2": "About equally background, luck and effort"
+  }
  },
  "child_independence": {
   "why": "'Question rules' and 'respect authority' had no concrete behavior.",

@@ -1,1 +1,14 @@
-{}
+{
+ "election_deepfakes": {
+  "why": "Ambiguity pass: 'in the months before an election' had no length.",
+  "options": {
+   "0": "Yes, for anyone sharing it in the 90 days before an election"
+  }
+ },
+ "automation_tax": {
+  "why": "Ambiguity pass: option 2 was a reason rather than a policy.",
+  "options": {
+   "2": "No special tax and no change to tax breaks"
+  }
+ }
+}

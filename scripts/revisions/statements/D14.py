@@ -6,26 +6,75 @@ from statement_kit import S, trade, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["legal_immigration_level"] = {
+    "why": "Ambiguity pass: 'about' figures left numbers like 750,000 or 1.25 million with no option. The ranges now cover every number.",
+    "options": {
+        "1": "1.2 million to just under 2 million",
+        "2": "800,000 to 1.2 million, around today's level",
+        "3": "250,000 to just under 800,000",
+    },
+}
 T["legal_immigration_level"] = [
-    S("Raise green cards to 2 million or more a year.",
-      yes=["Doubling or more permanent legal immigration"], no=["Keeping it at about 1 million", "Cutting legal immigration"]),
-    S("Raise green cards to about 1.5 million a year.",
-      yes=["A 50% increase in permanent legal immigration"], no=["Doubling legal immigration", "Keeping or cutting it"]),
-    S("Keep green cards at about 1 million a year.",
-      yes=["Today's level of permanent legal immigration"], no=["Raising or cutting it"]),
-    S("Cut green cards to about 500,000 a year.",
-      yes=["Halving permanent legal immigration"], no=["Keeping today's level", "Deeper cuts below 250,000"]),
-    S("Cut green cards to fewer than 250,000 a year.",
-      yes=["Cutting permanent legal immigration by three-quarters or more"], no=["Today's level"]),
+    S("Raise permanent legal immigration to 2 million or more a year.",
+      yes=["Doubling or more permanent legal immigration"],
+      no=["Keeping it at about 1 million", "Cutting legal immigration"]),
+    S("Raise permanent legal immigration to between 1.2 and 2 million a year.",
+      yes=["An increase of roughly 20% to 99% in green cards"],
+      no=["Doubling legal immigration", "Keeping or cutting it"]),
+    S("Keep permanent legal immigration around today's level, 800,000 to 1.2 million a year.",
+      yes=["Today's level of permanent legal immigration"],
+      no=["Raising it above 1.2 million", "Cutting it below 800,000"]),
+    S("Cut permanent legal immigration to between 250,000 and 800,000 a year.",
+      yes=["Cutting green cards by roughly 20% to 75%"],
+      no=["Keeping today's level", "Deeper cuts below 250,000"]),
+    S("Cut permanent legal immigration below 250,000 a year.",
+      yes=["Cutting permanent legal immigration by three-quarters or more"],
+      no=["Today's level"]),
 ]
 
 C["temp_workers_seasonal"] = {
-    "why": "'More' and 'fewer' had no baseline.",
+    "why": "'More' and 'fewer' had no baseline. Ambiguity pass: 'many' and 'somewhat' had no size.",
     "context": "Today roughly 400,000 seasonal farm jobs and about 66,000 or more seasonal non-farm jobs a year are filled through these visas.",
+    "definitions": [
+        {
+            "term": "many more than today",
+            "text": "Half again as many or more.",
+        },
+        {
+            "term": "somewhat more",
+            "text": "More than today, but less than half again as many.",
+        },
+        {
+            "term": "somewhat fewer",
+            "text": "Fewer than today, but more than half as many.",
+        },
+        {
+            "term": "many fewer",
+            "text": "Half as many as today or fewer.",
+        },
+    ],
 }
 C["temp_workers_skilled"] = {
-    "why": "'More' and 'fewer' had no baseline.",
+    "why": "'More' and 'fewer' had no baseline. Ambiguity pass: 'many' and 'somewhat' had no size.",
     "context": "Today 85,000 new skilled-worker (H-1B) visas a year are issued under the main cap, with more at universities and research groups.",
+    "definitions": [
+        {
+            "term": "many more than today",
+            "text": "Half again as many or more.",
+        },
+        {
+            "term": "somewhat more",
+            "text": "More than today, but less than half again as many.",
+        },
+        {
+            "term": "somewhat fewer",
+            "text": "Fewer than today, but more than half as many.",
+        },
+        {
+            "term": "many fewer",
+            "text": "Half as many as today or fewer.",
+        },
+    ],
 }
 for iid, what in (("temp_workers_seasonal", "seasonal farm and service"), ("temp_workers_skilled", "skilled")):
     T[iid] = [
@@ -81,13 +130,20 @@ T["military_border"] = [
       yes=["Soldiers stopping and turning back crossers"], no=["Limiting troops to support roles"]),
 ]
 
+C["everify"] = {
+    "why": "Ambiguity pass: option 0 was a reason, and option 2 bundled heavy fines with the requirement.",
+    "options": {
+        "0": "No; keep it voluntary for all employers",
+        "2": "Yes, all employers",
+    },
+}
 T["everify"] = [
     S("Employers shouldn't be required to use E-Verify.",
       yes=["Keeping E-Verify voluntary"], no=["A nationwide E-Verify mandate"]),
     S("Only large employers should have to use E-Verify.",
-      yes=["E-Verify for big companies"], no=["Requiring it of small businesses", "No requirement"]),
-    S("All employers should use E-Verify, with heavy fines for hiring people without legal status.",
-      yes=["Mandatory E-Verify", "Heavy fines on employers"], no=["Voluntary checks"]),
+      yes=["E-Verify for big companies"], no=["Requiring E-Verify of small businesses", "No requirement"]),
+    S("All employers should have to use E-Verify.",
+      yes=["Mandatory E-Verify for every employer"], no=["Voluntary checks", "Exempting small businesses"]),
 ]
 
 T["local_police_cooperation"] = [
@@ -119,14 +175,29 @@ T["asylum_grounds"] = [
       yes=["Excluding gang and domestic violence claims"], no=["Asylum for gang or abuse victims"]),
 ]
 
+C["refugee_cap"] = {
+    "why": "Ambiguity pass: the ranges left gaps (40,000, 110,000 and 12,000 fit no option), and the question didn't say where the limit is now.",
+    "context": "Since 1980 the yearly limit has ranged from 7,500 to over 200,000. The limit for the year that began in October 2026 is 17,500.",
+    "options": {
+        "0": "100,000 or more",
+        "1": "30,000 to 99,999",
+        "2": "10,000 to 29,999",
+        "3": "Fewer than 10,000, but some",
+    },
+}
 T["refugee_cap"] = [
-    S("Resettle 125,000 or more refugees a year.", yes=["A refugee cap of 125,000+"], no=["Caps below 50,000"]),
-    S("Resettle about 50,000 to 100,000 refugees a year.", yes=["A middle-sized refugee program"], no=["A cap of 125,000 or more", "Under 30,000"]),
-    S("Resettle about 15,000 to 30,000 refugees a year.", yes=["A small refugee program"], no=["50,000 or more", "Ending refugee resettlement"]),
-    S("Resettle fewer than 10,000 refugees a year.", yes=["A very small refugee program"], no=["Caps of 15,000 or more"]),
+    S("Resettle 100,000 or more refugees a year.", yes=["A refugee cap of 100,000+"], no=["Caps below 30,000"]),
+    S("Resettle 30,000 to 99,999 refugees a year.", yes=["A middle-sized refugee program"], no=["A cap of 100,000 or more", "Under 30,000"]),
+    S("Resettle 10,000 to 29,999 refugees a year.", yes=["A small refugee program, around today's 17,500 limit"], no=["30,000 or more", "Fewer than 10,000"]),
+    S("Resettle fewer than 10,000 refugees a year, but some.", yes=["A very small refugee program, below today's limit"], no=["Caps of 10,000 or more", "Ending resettlement"]),
     S("Resettle no refugees.", yes=["Ending refugee resettlement"], no=["Any refugee admissions"]),
 ]
 
+C["birthright_citizenship"] = {
+    "why": "Ambiguity pass: no context on the June 2026 Supreme Court ruling, so people couldn't tell whether options 1 and 2 meant a law or an amendment.",
+    "scope": "Children born on US soil, whatever their parents' situation. Answer for the rule you want, even if it would take a constitutional amendment.",
+    "context": "In June 2026 the Supreme Court ruled that the Constitution makes almost everyone born here a citizen. Options 2 and 3 would need a constitutional amendment.",
+}
 T["birthright_citizenship"] = [
     S("All children born in the US should be citizens automatically.",
       yes=["Birthright citizenship for every child born here"], no=["Limits based on parents' status"]),
@@ -210,6 +281,10 @@ T["us_exceptional"] = [
     S("The US stands above all other countries.", means=["No other country matches it"]),
 ]
 
+C["english_official"] = {
+    "why": "Ambiguity pass: no context on where things stand.",
+    "context": "A 2025 executive order named English the official language. No federal law does.",
+}
 T["english_official"] = [
     S("No official language; government should offer services in many languages.",
       yes=["Multilingual ballots, forms and services"], no=["English-only government"]),

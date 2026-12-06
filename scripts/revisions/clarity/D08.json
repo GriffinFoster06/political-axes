@@ -2,5 +2,24 @@
  "surveillance_tradeoff": {
   "why": "'Monitoring' and 'broad' were undefined.",
   "scope": "Monitoring to find terrorists and spies, under any administration: for example, collecting records of who calls or emails whom, when and for how long, for millions of Americans at once."
+ },
+ "encryption_access": {
+  "why": "Ambiguity pass: option 0 was a reason rather than a policy, and option 1 defined 'most serious cases' only by example.",
+  "options": {
+   "0": "No; never require a way to unlock encrypted phones or messages",
+   "1": "Only for terrorism, child exploitation and violent crimes"
+  }
+ },
+ "data_privacy_law": {
+  "why": "Ambiguity pass: option 3 was a reason rather than a policy, so it was unclear how it differed from option 2.",
+  "options": {
+   "3": "No new privacy laws at any level, federal or state"
+  }
+ },
+ "workplace_monitoring": {
+  "why": "Ambiguity pass: option 2 was a reason rather than a rule.",
+  "options": {
+   "2": "Yes, freely, with no requirement to tell workers"
+  }
  }
 }

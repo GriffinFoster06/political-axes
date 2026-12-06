@@ -37,11 +37,19 @@ T["mail_voting"] = [
       yes=["In-person voting with rare exceptions"], no=["Widespread mail voting"]),
 ]
 
+C["mail_ballot_deadline"] = {
+    "why": "Ambiguity pass: 'within a week or more' and 'within 3 days' left 4 to 6 days with no option, and there was no context on the 2026 ruling.",
+    "context": "In June 2026 the Supreme Court ruled that states may count ballots postmarked by Election Day that arrive later. Each state sets its own deadline.",
+    "options": {
+        "0": "Yes, if they arrive within a week or longer",
+        "1": "Yes, but only if they arrive within less than a week",
+    },
+}
 T["mail_ballot_deadline"] = [
-    S("Count mail ballots postmarked by Election Day that arrive within a week or more.",
-      yes=["A grace period of a week or longer"], no=["Election Day receipt deadlines"]),
-    S("Count postmarked mail ballots that arrive within 3 days.",
-      yes=["A 3-day grace period"], no=["Longer grace periods", "No grace period"]),
+    S("Count mail ballots postmarked by Election Day that arrive within a week or longer.",
+      yes=["A grace period of a week or longer"], no=["Election Day receipt deadlines", "Grace periods shorter than a week"]),
+    S("Count postmarked mail ballots only if they arrive within less than a week.",
+      yes=["A grace period of a few days, under a week"], no=["Grace periods of a week or longer", "No grace period"]),
     S("Count only mail ballots received by Election Day.",
       yes=["Election Day receipt deadlines"], no=["Counting ballots that arrive later"]),
 ]
@@ -115,15 +123,28 @@ T["public_financing"] = [
       yes=["Ending public campaign financing"], no=["Any taxpayer money for campaigns"]),
 ]
 
+C["congress_term_limits"] = {
+    "why": "Ambiguity pass: '12 years or less' and 'about 18 to 24' left 13 to 17 years and more than 24 with no option.",
+    "options": {
+        "1": "Yes, but more than 12 years",
+    },
+}
 T["congress_term_limits"] = [
     S("Members of Congress should be limited to 12 years or less.", yes=["Term limits of 12 years or less"], no=["Unlimited terms"]),
-    S("Members of Congress should be limited to about 18 to 24 years.", yes=["Long term limits"], no=["Short limits", "Unlimited terms"]),
+    S("Members of Congress should have term limits longer than 12 years.", yes=["Term limits of more than 12 years"], no=["Short limits", "Unlimited terms"]),
     S("No term limits for Congress; voters can remove members.", yes=["Unlimited terms"], no=["Congressional term limits"]),
 ]
 
+C["court_term_limits"] = {
+    "why": "Ambiguity pass: '18 years' and 'around 25' left other lengths with no option.",
+    "options": {
+        "0": "Yes, 18 years or less",
+        "1": "Yes, but longer than 18 years",
+    },
+}
 T["court_term_limits"] = [
-    S("Future Supreme Court justices should serve 18-year terms.", yes=["18-year terms"], no=["Life tenure"]),
-    S("Future justices should serve fixed terms of about 25 years.", yes=["Terms of about 25 years"], no=["18-year terms", "Life tenure"]),
+    S("Future Supreme Court justices should serve terms of 18 years or less.", yes=["Terms of 18 years or less"], no=["Life tenure"]),
+    S("Future justices should serve fixed terms longer than 18 years.", yes=["Fixed terms longer than 18 years"], no=["Terms of 18 years or less", "Life tenure"]),
     S("Keep life terms for Supreme Court justices.", yes=["Life tenure"], no=["Term limits for justices"]),
 ]
 

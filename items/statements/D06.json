@@ -1,71 +1,70 @@
 {
  "tariff_level": [
   {
-   "t": "Few or no tariffs; free trade benefits most people.",
+   "t": "Few or no tariffs on imports.",
    "yes": [
-    "Removing most tariffs on imports"
+    "Free trade with few or no tariffs"
    ],
    "no": [
     "Tariffs to protect US industries"
    ]
   },
   {
-   "t": "Low tariffs, used mainly against countries that break trade rules.",
+   "t": "Low tariffs, under 10%, used mainly against countries that break trade rules.",
    "yes": [
-    "Tariffs of about 5% or less on most goods",
-    "Targeted tariffs on rule-breakers, like countries dumping cheap steel"
+    "Tariffs under 10% on most goods",
+    "Targeted tariffs on rule-breaking countries"
    ],
    "no": [
-    "Broad tariffs to protect industries"
+    "Broad tariffs of 10% or more"
    ]
   },
   {
-   "t": "Moderate tariffs on many goods to protect key US industries.",
+   "t": "Moderate tariffs of 10% to 24% on many goods to protect key US industries.",
    "yes": [
-    "Tariffs of about 10–25% on goods like steel, cars and electronics"
+    "Tariffs of 10% to 24% on many imports"
    ],
    "no": [
     "Free trade",
-    "High tariffs on most imports"
+    "Tariffs of 25% or more on most imports"
    ]
   },
   {
-   "t": "High tariffs on most imports to bring manufacturing back, even if prices rise.",
+   "t": "High tariffs of 25% or more on most imports, even if prices rise.",
    "yes": [
-    "Tariffs of 25% or more on most imports",
-    "Accepting higher prices for US-made goods"
+    "Tariffs of 25% or more on most imports"
    ],
    "no": [
-    "Lowering tariffs to keep prices down"
+    "Low or moderate tariffs"
    ]
   }
  ],
  "tariff_price_tradeoff": [
   {
-   "t": "Lower prices matter more than protecting factory jobs with tariffs.",
+   "t": "Lower prices matter more than the protected jobs.",
    "yes": [
-    "Keeping tariffs low so cars and appliances stay cheaper"
+    "Avoiding tariffs that raise prices"
    ],
    "no": [
-    "Tariffs that raise those prices by 10%"
+    "Tariffs that raise prices about 10% to protect factory jobs"
    ]
   },
   {
-   "t": "Tariffs to protect factory jobs are worth it only if prices rise about 2% to 3%.",
+   "t": "Support job-protecting tariffs only if prices rose less than about 5%.",
    "yes": [
-    "Small tariffs with a small price effect"
+    "Tariffs that raise prices by under about 5%"
    ],
    "no": [
-    "Tariffs that raise prices by 10%"
+    "Tariffs that raise prices about 10%"
    ]
   },
   {
-   "t": "Protecting factory jobs is worth prices about 10% higher on goods like cars and appliances.",
+   "t": "Protecting factory jobs is worth prices about 10% higher.",
    "yes": [
-    "Tariffs that add about 10% to cars and appliances to keep factory jobs here"
+    "Tariffs that raise prices of cars and appliances about 10%"
    ],
    "no": [
-    "Dropping tariffs to lower prices"
+    "Putting lower prices ahead of factory jobs"
    ]
   }
  ],
@@ -80,9 +79,9 @@
    ]
   },
   {
-   "t": "Congress sets tariffs, but the president can add them in a true emergency.",
+   "t": "Congress sets tariffs, but the president can add them for a limited time in a declared national emergency.",
    "yes": [
-    "Emergency tariffs by a president, with Congress setting the rest"
+    "Time-limited emergency tariffs by a president, with Congress setting the rest"
    ],
    "no": [
     "Presidents setting tariffs whenever they choose",
@@ -327,7 +326,7 @@
   {
    "t": "Companies that move US jobs abroad should face penalties.",
    "yes": [
-    "Higher taxes and losing government contracts for offshoring"
+    "Higher taxes or loss of government contracts for offshoring"
    ],
    "no": [
     "Letting companies move jobs freely"
@@ -385,21 +384,21 @@
  ],
  "friend_shoring": [
   {
-   "t": "Allies should get clearly lower tariffs than other countries.",
+   "t": "Allies should get tariffs at least 10 points lower than other countries.",
    "yes": [
-    "Much lower tariffs for Canada, Japan and European countries"
+    "Tariffs on Canada, Japan and European countries at least 10 points below others"
    ],
    "no": [
     "Treating allies like everyone else"
    ]
   },
   {
-   "t": "Allies should get somewhat lower tariffs.",
+   "t": "Allies should get tariffs less than 10 points lower than other countries.",
    "yes": [
-    "Modest tariff preferences for allies"
+    "Tariff preferences for allies of under 10 points"
    ],
    "no": [
-    "Large preferences",
+    "Preferences of 10 points or more",
     "No preference"
    ]
   },

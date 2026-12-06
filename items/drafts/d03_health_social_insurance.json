@@ -164,7 +164,7 @@
     "Only raise taxes, mainly on high earners, and keep or increase benefits",
     "Mostly raise taxes, with small benefit changes",
     "An even mix of tax increases and benefit cuts",
-    "Mostly slow the growth of benefits, such as by raising the retirement age, with small tax increases",
+    "Mostly slow the growth of benefits, with small tax increases",
     "Only slow the growth of benefits; no tax increases"
    ],
    "high_pole": "benefit cuts only",
@@ -217,7 +217,7 @@
    "options": [
     "Yes, on all wages, with no limit",
     "Yes, on wages above $400,000, leaving wages in between untaxed",
-    "Raise the limit somewhat, but keep one",
+    "Raise the limit, but keep one",
     "Keep the limit as it is",
     "Lower the Social Security tax rate, even if future benefits must shrink"
    ],
@@ -265,7 +265,21 @@
    ],
    "high_pole": "same for all",
    "notes": "Direction relative to G unclear; means-testing appeals to some on both sides. Keep only if it loads.",
-   "issue_map_only": true
+   "issue_map_only": true,
+   "definitions": [
+    {
+     "term": "much more",
+     "text": "Something like doubling what higher-income retirees pay today.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat more",
+     "text": "A smaller increase than doubling, or starting the higher premiums at a lower income.",
+     "source": "descriptive",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "ss_private_accounts",
@@ -322,7 +336,7 @@
    "context": "Since 2014 federal law has banned both.",
    "options": [
     "No, never, as today",
-    "They can charge somewhat more, but not refuse coverage",
+    "They can charge more, but not refuse coverage",
     "Yes, with a separate government-funded plan for people insurers turn down"
    ],
    "high_pole": "allow",

@@ -147,7 +147,7 @@
    ]
   },
   {
-   "t": "Stay in NATO, but require allies to spend much more on defense.",
+   "t": "Stay in NATO, but require allies to spend more on defense than they do now.",
    "yes": [
     "Pressing allies to raise military spending"
    ],
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "t": "End US global health funding; that's for other countries to handle.",
+   "t": "End US global health funding.",
    "yes": [
     "Ending programs like PEPFAR"
    ],

@@ -1,10 +1,38 @@
 {
+ "gap_cause_wealth": {
+  "why": "Ambiguity pass: 'a mix' overlapped every other answer; it now means about equal weight.",
+  "options": {
+   "2": "About equally past discrimination and differences in choices, families and culture"
+  }
+ },
+ "gap_cause_arrests": {
+  "why": "Ambiguity pass: options 2 and 3 switched to a second question (what drives crime rates), so the answers no longer ran from one end to the other. They now measure one thing: how much of the gap is bias and how much is crime-rate differences. What drives crime is asked in the poverty and family questions.",
+  "options": {
+   "2": "Mostly differences in crime rates, with some bias",
+   "3": "Almost entirely differences in crime rates"
+  }
+ },
+ "gap_cause_tests": {
+  "why": "Ambiguity pass: the four causes were separate ideas rather than steps on one scale, so the scoring treated 'family income and neighborhoods' as halfway to the family-culture answer. The options now run from causes outside the family to causes inside it.",
+  "options": {
+   "0": "Mostly unfair tests or unequal schools",
+   "1": "Mostly family income and neighborhood conditions",
+   "2": "About equally money and neighborhoods, and family structure and culture",
+   "3": "Mostly differences in family structure and culture"
+  }
+ },
  "hate_crime_sentences": {
-  "why": "'Much longer' and 'somewhat longer' had no scale.",
-  "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means something like double; “somewhat longer” means a modest addition."
+  "why": "'Much longer' and 'somewhat longer' had no scale. Ambiguity pass: 'somewhat longer' was defined as 'a modest addition', which is circular.",
+  "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means about double or more; “somewhat longer” means longer, but less than double."
  },
  "teach_institutional_racism": {
   "why": "'Built into laws and institutions' had no examples.",
   "scope": "High school classes. For example, the claim that lending, policing, school funding or hiring practices disadvantage Black Americans today even when no one intends it."
+ },
+ "college_admissions_race": {
+  "why": "Ambiguity pass: 'a minor factor, such as a tie-breaker' defined the option only by example.",
+  "options": {
+   "1": "Yes, but only as a tie-breaker between otherwise equal applicants"
+  }
  }
 }

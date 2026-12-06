@@ -4,17 +4,17 @@
  "party_auc": 0.9997,
  "party_G": {
   "D_min": -0.824,
-  "D_max": -0.023,
+  "D_max": -0.025,
   "R_min": -0.035,
-  "R_max": 0.791,
-  "D_mean": -0.461,
+  "R_max": 0.79,
+  "D_mean": -0.46,
   "R_mean": 0.518
  },
  "party_overlap": [
   [
    "Henry Cuellar",
    "D",
-   -0.023
+   -0.025
   ],
   [
    "Tulsi Gabbard",
@@ -25,7 +25,7 @@
  "order_hits": 20,
  "order_total": 20,
  "order_misses": [],
- "sig_hits": 397,
+ "sig_hits": 398,
  "sig_total": 442,
  "sig_unscored": 0,
  "sig_by_axis": {
@@ -42,7 +42,7 @@
   "EDUC": "10/11",
   "GUNS": "12/13",
   "GLOBAL": "14/15",
-  "G": "121/128",
+  "G": "122/128",
   "NORMS": "23/24",
   "ORDER": "15/15",
   "SOCINS": "5/5",
@@ -70,13 +70,13 @@
    "Bill Clinton",
    "G",
    "-",
-   -0.046
+   -0.043
   ],
   [
    "Jon Tester",
    "G",
    "-",
-   -0.051
+   -0.048
   ],
   [
    "Jon Tester",
@@ -154,7 +154,7 @@
    "Josh Gottheimer",
    "G",
    "-",
-   -0.056
+   -0.053
   ],
   [
    "Chris Van Hollen",
@@ -173,12 +173,6 @@
    "RELIGION",
    "+",
    -0.059
-  ],
-  [
-   "Michael Bloomberg",
-   "G",
-   "0",
-   -0.35
   ],
   [
    "Dean Phillips",
@@ -268,7 +262,7 @@
    "Spencer Cox",
    "G",
    "+",
-   0.139
+   0.136
   ],
   [
    "Spencer Cox",
@@ -286,7 +280,7 @@
    "Chris Sununu",
    "G",
    "+",
-   0.132
+   0.133
   ],
   [
    "Bill Cassidy",
@@ -316,7 +310,7 @@
    "John Kasich",
    "G",
    "+",
-   0.14
+   0.137
   ],
   [
    "Andrew Yang",
@@ -442,7 +436,7 @@
  },
  "reliability": {
   "G": {
-   "items": 373,
+   "items": 372,
    "alpha": 0.998
   },
   "REDIS": {
@@ -699,7 +693,7 @@
   [
    "G",
    "cameras_tradeoff",
-   -0.04
+   -0.039
   ],
   [
    "SPEECH",
@@ -714,7 +708,7 @@
   [
    "G",
    "carbon_tax",
-   -0.003
+   -0.002
   ],
   [
    "TRADE",
@@ -729,7 +723,7 @@
   [
    "G",
    "wealth_tax",
-   0.059
+   0.058
   ],
   [
    "TRUST",
@@ -1180,19 +1174,19 @@
   "RELIGION": 0.979,
   "FAMILY": 0.974,
   "EQUITY": 0.993,
-  "IMMIG": 0.936,
+  "IMMIG": 0.937,
   "NATION": 0.944,
   "ORDER": 0.908,
   "GUNS": 0.966,
   "LIBERTY": 0.598,
   "PUBHEALTH": -0.876,
-  "SPEECH": 0.391,
+  "SPEECH": 0.392,
   "NORMS": 0.577,
   "VOTING": 0.98,
   "TRUST": 0.663,
   "ESTAB": 0.788,
   "POP": -0.115,
-  "FED": 0.651,
+  "FED": 0.65,
   "EDUC": 0.991,
   "GLOBAL": 0.796,
   "HAWK": 0.521,
@@ -1272,7 +1266,7 @@
   "G": {
    "min": -0.85,
    "max": 0.79,
-   "sd": 0.535
+   "sd": 0.534
   },
   "REDIS": {
    "min": -0.96,
@@ -1711,8 +1705,8 @@
  },
  "map_dim_corr_with_G": {
   "econ": 0.943,
-  "cult": 0.985,
-  "auth": 0.23,
+  "cult": 0.986,
+  "auth": 0.231,
   "popu": 0.472
  },
  "axes_missing": {}

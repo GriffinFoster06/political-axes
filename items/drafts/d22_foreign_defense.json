@@ -69,7 +69,7 @@
    "scope": "Members promise to defend each other if attacked.",
    "options": [
     "Yes, and strengthen the US commitment",
-    "Yes, but require allies to spend much more on defense",
+    "Yes, but require allies to spend more on defense than they do now",
     "Yes, but reduce US forces in Europe",
     "No; withdraw from NATO and bring US forces home from Europe"
    ],
@@ -83,7 +83,7 @@
    ],
    "format": "position",
    "stem": "Should US military spending go up or down?",
-   "scope": "Today it is roughly $900 billion to $1 trillion a year, more than the next several countries combined. “Somewhat” means about 5% to 10%; “a lot” means a quarter or more.",
+   "scope": "Today it is roughly $900 billion to $1 trillion a year, more than the next several countries combined. “A lot” means by a quarter or more; “somewhat” means by less than a quarter.",
    "options": [
     "Cut it by a quarter or more",
     "Cut it somewhat",
@@ -164,7 +164,7 @@
    ],
    "format": "position",
    "stem": "Should US spending on foreign aid go up or down?",
-   "scope": "Economic, health and humanitarian aid, not military aid. It has usually been about 1% of the federal budget. “A lot” means half again or more; “somewhat” means about 10% to 20%.",
+   "scope": "Economic, health and humanitarian aid, not military aid, compared with today's level after the 2025 cuts. “A lot” means by half or more; “somewhat” means by less than half.",
    "options": [
     "Increase it a lot",
     "Increase it somewhat",
@@ -179,6 +179,12 @@
      "source": "KFF; Congressional Research Service",
      "checked": "2026-10-12",
      "verify": true
+    },
+    {
+     "claim": "USAID ceased operations July 1, 2025, remaining programs moved to State; Rescissions Act of 2025 canceled about $8 billion in foreign aid",
+     "source": "State Department; H.R. 4, Rescissions Act of 2025",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -195,7 +201,7 @@
     "Increase funding",
     "Keep funding about the same",
     "Reduce funding",
-    "End funding; that's for other countries to handle"
+    "End funding"
    ],
    "high_pole": "end"
   },

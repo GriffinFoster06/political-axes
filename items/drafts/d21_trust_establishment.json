@@ -12,7 +12,7 @@
    ],
    "format": "frequency",
    "stem": "When federal agencies make decisions, how often are they trying to serve the public rather than themselves or special interests?",
-   "scope": "Agencies like the FDA, EPA, IRS and Department of Education, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision.",
+   "scope": "Agencies like the FDA, EPA, IRS and Social Security, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision.",
    "options": [
     "Almost always (9 or more times in 10)",
     "Most of the time (about 7 in 10)",
@@ -633,7 +633,7 @@
     "Treat them as the final word",
     "Rely on them heavily, along with other evidence",
     "Treat them as one opinion among many",
-    "Mostly ignore them; they're often wrong"
+    "Mostly ignore them"
    ],
    "high_pole": "ignore"
   },

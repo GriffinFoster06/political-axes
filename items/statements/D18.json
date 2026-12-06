@@ -10,9 +10,9 @@
    ]
   },
   {
-   "t": "Only the most extreme public hateful speech should be a crime, such as calling a group subhuman.",
+   "t": "Only dehumanizing public speech about a group should be a crime, like calling the group subhuman or vermin.",
    "yes": [
-    "Narrow hate speech laws for the most extreme speech"
+    "Narrow hate speech laws covering dehumanizing speech only"
    ],
    "no": [
     "Broad hate speech laws",
@@ -104,7 +104,7 @@
  ],
  "protest_masks": [
   {
-   "t": "Masks at protests should be legal; anonymity protects protesters from retaliation.",
+   "t": "Masks should be legal at any protest.",
    "yes": [
     "Allowing masked protest"
    ],
@@ -382,9 +382,9 @@
    ]
   },
   {
-   "t": "Make it somewhat easier for public figures to sue news outlets.",
+   "t": "Public figures should be able to win by proving the outlet was careless with the facts.",
    "yes": [
-    "Lowering the bar somewhat"
+    "A negligence standard instead of actual malice"
    ],
    "no": [
     "Today's high bar",

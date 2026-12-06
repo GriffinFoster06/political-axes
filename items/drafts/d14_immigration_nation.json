@@ -15,9 +15,9 @@
    "scope": "Permanent legal immigration only, not temporary visas or refugees.",
    "options": [
     "2 million or more",
-    "About 1.5 million",
-    "About 1 million, as now",
-    "About 500,000",
+    "1.2 million to just under 2 million",
+    "800,000 to 1.2 million, around today's level",
+    "250,000 to just under 800,000",
     "Fewer than 250,000"
    ],
    "high_pole": "fewer",
@@ -47,7 +47,33 @@
     "Many fewer"
    ],
    "high_pole": "fewer",
-   "context": "Today roughly 400,000 seasonal farm jobs and about 66,000 or more seasonal non-farm jobs a year are filled through these visas."
+   "context": "Today roughly 400,000 seasonal farm jobs and about 66,000 or more seasonal non-farm jobs a year are filled through these visas.",
+   "definitions": [
+    {
+     "term": "many more than today",
+     "text": "Half again as many or more.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat more",
+     "text": "More than today, but less than half again as many.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat fewer",
+     "text": "Fewer than today, but more than half as many.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "many fewer",
+     "text": "Half as many as today or fewer.",
+     "source": "descriptive",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "temp_workers_skilled",
@@ -67,7 +93,33 @@
    ],
    "high_pole": "fewer",
    "notes": "Split from temp_workers in review: views on skilled and seasonal visas differ, including within parties.",
-   "context": "Today 85,000 new skilled-worker (H-1B) visas a year are issued under the main cap, with more at universities and research groups."
+   "context": "Today 85,000 new skilled-worker (H-1B) visas a year are issued under the main cap, with more at universities and research groups.",
+   "definitions": [
+    {
+     "term": "many more than today",
+     "text": "Half again as many or more.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat more",
+     "text": "More than today, but less than half again as many.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "somewhat fewer",
+     "text": "Fewer than today, but more than half as many.",
+     "source": "descriptive",
+     "verify": false
+    },
+    {
+     "term": "many fewer",
+     "text": "Half as many as today or fewer.",
+     "source": "descriptive",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "skills_vs_family",
@@ -154,9 +206,9 @@
    "stem": "Should all employers be required to check electronically that new hires are allowed to work in the US?",
    "scope": "Using a federal online system called E-Verify.",
    "options": [
-    "No; it burdens workers and businesses",
+    "No; keep it voluntary for all employers",
     "Only large employers",
-    "Yes, all employers, with heavy fines for hiring people without legal status"
+    "Yes, all employers"
    ],
    "high_pole": "all employers"
   },
@@ -227,22 +279,21 @@
    "format": "position",
    "stem": "How many refugees should the US resettle each year?",
    "scope": "Refugees are screened abroad before they come, unlike asylum seekers.",
-   "context": "Since 1980 the yearly limit has ranged from under 10,000 to over 200,000.",
+   "context": "Since 1980 the yearly limit has ranged from 7,500 to over 200,000. The limit for the year that began in October 2026 is 17,500.",
    "options": [
-    "125,000 or more",
-    "About 50,000 to 100,000",
-    "About 15,000 to 30,000",
-    "Fewer than 10,000",
+    "100,000 or more",
+    "30,000 to 99,999",
+    "10,000 to 29,999",
+    "Fewer than 10,000, but some",
     "None"
    ],
    "high_pole": "fewer",
    "facts": [
     {
-     "claim": "Refugee ceilings range from 7,500 (FY2026, record low) to 231,700 (FY1980)",
-     "source": "Presidential Determination on Refugee Admissions for FY2026 (Oct 2025); State Department Refugee Processing Center",
-     "checked": "2026-10-12",
-     "verify": false,
-     "note": "FY1980 figure from historical ceilings table; spot-check."
+     "claim": "Refugee ceilings: 7,500 initially for FY2026 (raised to 17,500 in May 2026), 17,500 for FY2027, 231,700 in FY1980",
+     "source": "Presidential Determinations 2025-13, 2026-14, 2026-24; CRS IF13277",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -255,13 +306,22 @@
    ],
    "format": "position",
    "stem": "Should children born in the US automatically be citizens?",
-   "scope": "Children born on US soil, whatever their parents' situation.",
+   "scope": "Children born on US soil, whatever their parents' situation. Answer for the rule you want, even if it would take a constitutional amendment.",
    "options": [
     "Yes, all children born here",
     "Only if at least one parent is a citizen or has legal permanent residence",
     "Only if at least one parent is a citizen"
    ],
-   "high_pole": "narrower"
+   "high_pole": "narrower",
+   "context": "In June 2026 the Supreme Court ruled that the Constitution makes almost everyone born here a citizen. Options 2 and 3 would need a constitutional amendment.",
+   "facts": [
+    {
+     "claim": "Executive order limiting birthright citizenship struck down 6-3 under the 14th Amendment",
+     "source": "Supreme Court, June 30, 2026 (opinion by Roberts, C.J.)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "assimilation",
@@ -447,7 +507,16 @@
     "Official language, but keep things like ballots and health information in other languages",
     "Yes, English only for government business"
    ],
-   "high_pole": "English only"
+   "high_pole": "English only",
+   "context": "A 2025 executive order named English the official language. No federal law does.",
+   "facts": [
+    {
+     "claim": "Executive Order 14224 designated English the official language; first such designation, not by statute",
+     "source": "EO 14224, 90 FR 11363 (Mar. 6, 2025)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "citizens_first",

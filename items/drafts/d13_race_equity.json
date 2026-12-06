@@ -16,7 +16,7 @@
    "options": [
     "Mostly discrimination that continues today",
     "Mostly the lasting effects of past discrimination, like slavery and segregation",
-    "A mix of past discrimination and differences in choices, families and culture",
+    "About equally past discrimination and differences in choices, families and culture",
     "Mostly differences in choices, families and culture, not discrimination"
    ],
    "high_pole": "individual explanations",
@@ -42,8 +42,8 @@
    "options": [
     "Mostly bias in policing and courts",
     "Both bias and differences in crime rates, about equally",
-    "Mostly differences in crime rates, driven by poverty and neighborhood conditions",
-    "Mostly differences in crime rates, driven by family and culture"
+    "Mostly differences in crime rates, with some bias",
+    "Almost entirely differences in crime rates"
    ],
    "high_pole": "individual explanations"
   },
@@ -58,9 +58,9 @@
    "stem": "Average test scores differ between racial groups in US schools. What do you think is the main reason?",
    "scope": "Think about national averages on standardized tests.",
    "options": [
-    "Mostly that the tests are biased",
-    "Mostly unequal schools and resources",
-    "Mostly differences in family income and neighborhood conditions",
+    "Mostly unfair tests or unequal schools",
+    "Mostly family income and neighborhood conditions",
+    "About equally money and neighborhoods, and family structure and culture",
     "Mostly differences in family structure and culture"
    ],
    "high_pole": "individual explanations",
@@ -174,7 +174,7 @@
    ],
    "format": "position",
    "stem": "Should crimes motivated by hatred of someone's race, religion, sexual orientation or gender identity carry longer sentences?",
-   "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means something like double; “somewhat longer” means a modest addition.",
+   "scope": "Crimes like assault or vandalism, compared with the same crime without that motive. “Much longer” means about double or more; “somewhat longer” means longer, but less than double.",
    "options": [
     "Yes, much longer",
     "Somewhat longer",

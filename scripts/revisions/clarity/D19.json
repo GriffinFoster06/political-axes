@@ -1,4 +1,23 @@
 {
+ "emergency_duration": {
+  "why": "Ambiguity pass: the context said an emergency simply lasts until the president ends it; by law it ends after a year unless the president renews it.",
+  "context": "Today an emergency ends after a year unless the president renews it, which the president can do every year. Congress can end it only by passing a law, which the president can veto.",
+  "options": {
+   "3": "As long as the president keeps renewing it, as today"
+  }
+ },
+ "independent_agencies": {
+  "why": "Ambiguity pass: the stem described the law before the June 2026 ruling. After Trump v. Slaughter, 'Keep the independent agencies we have' no longer had a clear meaning, and option 2 had become roughly current law.",
+  "stem": "Some agencies, like the Federal Trade Commission, were set up so presidents couldn't fire their leaders for disagreeing with them. Which comes closest to your view?",
+  "scope": "Answer for any president of either party, even if your answer would take a change to the Constitution.",
+  "context": "In June 2026 the Supreme Court ruled that presidents can fire the leaders of most such agencies at will. The Federal Reserve is the main exception.",
+  "options": {
+   "0": "Make most of these agencies independent again, and make more agencies independent",
+   "1": "Make most of these agencies independent again",
+   "2": "Keep only the Federal Reserve independent, as now",
+   "3": "The president should be able to fire any agency leader, including at the Federal Reserve"
+  }
+ },
  "checks_vs_action": {
   "why": "'Checks' and 'act quickly' had no examples.",
   "scope": "The federal government in general, whichever party is in charge. Checks include Congress approving laws and spending, courts reviewing actions, and the Senate confirming appointments."
@@ -6,5 +25,11 @@
  "courts_vs_majority": {
   "why": "'Takes away some people's rights' had no examples.",
   "scope": "Laws in general, including ones you like and dislike: for example, popular laws on gun limits, school prayer, policing powers or speech that courts say violate the Constitution."
+ },
+ "filibuster": {
+  "why": "Ambiguity pass: option 3's examples included budget bills, which can already pass with 51 votes through reconciliation.",
+  "options": {
+   "3": "End it for some kinds of bills, but not all"
+  }
  }
 }

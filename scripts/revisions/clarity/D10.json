@@ -1,1 +1,8 @@
-{}
+{
+ "trans_school_sports": {
+  "why": "Ambiguity pass: 'medical criteria, such as hormone levels' defined the rule only by example.",
+  "options": {
+   "1": "They should be able to play on girls' teams if their hormone levels are within set limits"
+  }
+ }
+}

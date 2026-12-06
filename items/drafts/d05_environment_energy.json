@@ -32,8 +32,8 @@
    "scope": "Think of your own household's electricity and fuel bills.",
    "options": [
     "$50 or more",
-    "About $20",
-    "About $5",
+    "$10 to $49",
+    "$1 to $9",
     "Nothing"
    ],
    "high_pole": "nothing"
@@ -48,8 +48,8 @@
    "stem": "Should there be a federal tax on the carbon pollution from fossil fuels?",
    "scope": "A tax of $100 per ton would add about 90 cents to a gallon of gasoline.",
    "options": [
-    "Yes, a high and rising tax, around $100 a ton",
-    "Yes, a moderate tax, around $25 to $50 a ton",
+    "Yes, $75 a ton or more, rising over time",
+    "Yes, under $75 a ton",
     "No carbon tax"
    ],
    "high_pole": "no tax",
@@ -139,16 +139,25 @@
    ],
    "format": "position",
    "stem": "Should the US build more nuclear power plants?",
-   "scope": "Plants that make electricity from nuclear energy.",
+   "scope": "Plants that make electricity from nuclear energy, whatever the approval process. How fast projects should be approved is asked separately.",
    "options": [
     "Phase out nuclear power",
     "No new plants, but keep existing ones running",
-    "Some new plants, under current safety rules",
-    "Many new plants, with faster approvals"
+    "Some new plants: about enough to replace the ones that close",
+    "Many new plants: a large expansion of nuclear power"
    ],
    "high_pole": "many more",
    "notes": "Cross-cutting candidate: support is high among both climate hawks and fossil-fuel supporters.",
-   "testlet": "nuclear"
+   "testlet": "nuclear",
+   "context": "About 94 operating reactors make about 17% of US electricity.",
+   "facts": [
+    {
+     "claim": "94 operating commercial reactors as of March 2026; nuclear about 17% of US generation in 2025",
+     "source": "US Energy Information Administration, Nuclear explained and FAQ 207",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "nuclear_funding",
@@ -177,7 +186,7 @@
    "stem": "Should government require most new cars sold to be electric by a set date?",
    "scope": "New passenger cars and SUVs.",
    "options": [
-    "Yes, by 2035",
+    "Yes, by 2035 or another set date",
     "No requirement, but keep tightening pollution limits for new cars",
     "No requirement and no tighter limits"
    ],
@@ -195,7 +204,7 @@
    "context": "There is currently no federal tax credit for buying an electric vehicle.",
    "options": [
     "Yes, $7,500 or more",
-    "Yes, a smaller credit, only for lower- and middle-income buyers",
+    "Yes, a credit under $7,500",
     "No credit, as now"
    ],
    "high_pole": "no credit",
