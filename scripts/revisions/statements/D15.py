@@ -49,15 +49,22 @@ T["crisis_responders"] = [
       no=["Civilian-only response"]),
 ]
 
+C["qualified_immunity"] = {
+    "why": "Overhaul: the background line said the rule blocks most suits, but studies find few cases are dismissed on these grounds; it now says what the rule requires. Option 2 matched to it.",
+    "context": "Under a court-made rule called qualified immunity, officers don't have to pay unless earlier court rulings had made clear that what they did was illegal. Courts often look for an earlier case with very similar facts.",
+    "options": {
+        "1": "Narrow it, so officers can be sued for serious violations even without an earlier case with very similar facts",
+    },
+}
 T["qualified_immunity"] = [
     S("End qualified immunity so people can sue officers who violate their rights.",
       yes=["Letting people sue officers for money damages over rights violations"],
       no=["Today's protection for officers"]),
     S("Narrow qualified immunity so officers can be sued for serious violations.",
-      yes=["Suits for serious violations even without an identical earlier case"],
+      yes=["Suits for serious violations even without an earlier case with very similar facts"],
       no=["Ending qualified immunity", "Keeping it as is"]),
     S("Keep qualified immunity as it is.",
-      yes=["Today's rule blocking most suits"],
+      yes=["Today's protection for officers"],
       no=["Narrowing or ending it"]),
     S("Expand legal protections for police officers.",
       yes=["Stronger shields against lawsuits for officers"],

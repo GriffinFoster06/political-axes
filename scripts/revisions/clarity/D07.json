@@ -1,4 +1,9 @@
 {
+ "ai_regulation_level": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "How should the federal government regulate AI?",
+  "scope": "AI means artificial intelligence: chatbots, and computer systems that make decisions about people. Think about AI in general."
+ },
  "ai_licensing": {
   "why": "Overhaul: plainer wording; the meaning is unchanged.",
   "stem": "Should companies need government approval before they release the most powerful AI systems?",

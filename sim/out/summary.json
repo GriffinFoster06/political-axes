@@ -4,22 +4,22 @@
  "party_auc": 0.9997,
  "party_G": {
   "D_min": -0.824,
-  "D_max": -0.025,
-  "R_min": -0.035,
+  "D_max": -0.026,
+  "R_min": -0.036,
   "R_max": 0.79,
   "D_mean": -0.46,
-  "R_mean": 0.518
+  "R_mean": 0.517
  },
  "party_overlap": [
   [
    "Henry Cuellar",
    "D",
-   -0.025
+   -0.026
   ],
   [
    "Tulsi Gabbard",
    "R",
-   -0.035
+   -0.036
   ]
  ],
  "order_hits": 20,
@@ -154,7 +154,7 @@
    "Josh Gottheimer",
    "G",
    "-",
-   -0.053
+   -0.054
   ],
   [
    "Chris Van Hollen",
@@ -280,7 +280,7 @@
    "Chris Sununu",
    "G",
    "+",
-   0.133
+   0.132
   ],
   [
    "Bill Cassidy",
@@ -310,7 +310,7 @@
    "John Kasich",
    "G",
    "+",
-   0.137
+   0.136
   ],
   [
    "Andrew Yang",
@@ -423,9 +423,8 @@
    "Consistent": 8
   },
   "RM": {
-   "Mostly consistent": 5,
-   "Cross-pressured": 2,
-   "Consistent": 1
+   "Mostly consistent": 6,
+   "Cross-pressured": 2
   },
   "RR": {
    "Consistent": 5
@@ -1169,7 +1168,7 @@
   "REG": 0.938,
   "SOCINS": 0.919,
   "HOUSING": 0.431,
-  "TRADE": -0.229,
+  "TRADE": -0.228,
   "ENV": 0.982,
   "TECH": 0.77,
   "PRIVACY": 0.697,
@@ -1179,7 +1178,7 @@
   "FAMILY": 0.974,
   "EQUITY": 0.993,
   "IMMIG": 0.937,
-  "NATION": 0.944,
+  "NATION": 0.942,
   "ORDER": 0.908,
   "GUNS": 0.966,
   "LIBERTY": 0.598,
@@ -1189,7 +1188,7 @@
   "VOTING": 0.98,
   "TRUST": 0.663,
   "ESTAB": 0.788,
-  "POP": -0.115,
+  "POP": -0.114,
   "FED": 0.65,
   "EDUC": 0.991,
   "GLOBAL": 0.796,
@@ -1216,16 +1215,16 @@
   [
    "IMMIG",
    "NATION",
-   0.985
-  ],
-  [
-   "EQUITY",
-   "VALUES",
-   0.983
+   0.984
   ],
   [
    "FAMILY",
    "EQUITY",
+   0.983
+  ],
+  [
+   "EQUITY",
+   "VALUES",
    0.982
   ],
   [
@@ -1262,7 +1261,7 @@
  "eigen_share": [
   0.664,
   0.159,
-  0.116,
+  0.117,
   0.024,
   0.01
  ],
@@ -1335,7 +1334,7 @@
   "EQUITY": {
    "min": -0.88,
    "max": 0.9,
-   "sd": 0.579
+   "sd": 0.578
   },
   "IMMIG": {
    "min": -0.84,
@@ -1709,9 +1708,9 @@
  },
  "map_dim_corr_with_G": {
   "econ": 0.943,
-  "cult": 0.986,
+  "cult": 0.985,
   "auth": 0.231,
-  "popu": 0.472
+  "popu": 0.473
  },
  "axes_missing": {}
 }

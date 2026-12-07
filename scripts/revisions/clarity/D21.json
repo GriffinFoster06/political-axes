@@ -3,6 +3,11 @@
   "why": "'Special interests' and 'decisions' had no examples. Ambiguity pass: the Department of Education has moved most of its programs to other agencies, so it no longer works as a familiar example.",
   "scope": "Agencies like the FDA, EPA, IRS and Social Security, whichever party is in charge. Special interests means industries, donors, unions or advocacy groups with a stake in the decision."
  },
+ "trust_vote_count": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "In US federal elections, how often do local officials count the votes correctly?",
+  "scope": "Think about recent elections all over the country, whoever won."
+ },
  "hidden_power": {
   "why": "'A small group of powerful people' was undefined. Overhaul: plainer wording; the meaning is unchanged.",
   "scope": "Think about national decisions in general. A small group means people like big donors, company bosses, bankers or unelected officials, out of public view.",

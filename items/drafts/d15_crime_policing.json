@@ -1,6 +1,6 @@
 {
  "domain_id": "D15",
- "domain": "Crime policing & punishment",
+ "domain": "Crime, policing & punishment",
  "status": "DRAFT v0.1: not yet reviewed, pretested or calibrated.",
  "notes": "High pole is consistently 'more punitive / more police power'.",
  "items": [
@@ -48,10 +48,10 @@
    "format": "position",
    "stem": "Should people be able to sue individual police officers who violate their constitutional rights?",
    "scope": "Lawsuits for money damages, not criminal charges.",
-   "context": "A legal rule called qualified immunity blocks most such suits unless an earlier court case found nearly identical conduct illegal.",
+   "context": "Under a court-made rule called qualified immunity, officers don't have to pay unless earlier court rulings had made clear that what they did was illegal. Courts often look for an earlier case with very similar facts.",
    "options": [
     "Yes; end qualified immunity",
-    "Narrow it, so officers can be sued for serious violations even without an identical earlier case",
+    "Narrow it, so officers can be sued for serious violations even without an earlier case with very similar facts",
     "Keep it as it is",
     "Expand legal protections for officers"
    ],
@@ -64,7 +64,21 @@
      "verify": false
     }
    ],
-   "knowledge_heavy": true
+   "knowledge_heavy": true,
+   "facts": [
+    {
+     "claim": "Officials are shielded from money damages unless they violated clearly established law; no case directly on point is required, but precedent must place the question beyond debate",
+     "source": "Harlow v. Fitzgerald, 457 U.S. 800 (1982); Ashcroft v. al-Kidd, 563 U.S. 731, 741 (2011)",
+     "checked": "2026-12-06",
+     "verify": false
+    },
+    {
+     "claim": "In a study of 1,183 suits against police, under 4% of cases where the defense could be raised were dismissed on qualified immunity grounds",
+     "source": "Schwartz, 'How Qualified Immunity Fails,' 127 Yale L.J. 2 (2017)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "misconduct_records",

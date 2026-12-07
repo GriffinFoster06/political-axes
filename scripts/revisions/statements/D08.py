@@ -7,8 +7,9 @@ from statement_kit import S, trade, existing, write, write_clarity  # noqa: E402
 C, T = {}, {}
 
 C["surveillance_tradeoff"] = {
-    "why": "'Monitoring' and 'broad' were undefined.",
-    "scope": "Monitoring to find terrorists and spies, under any administration: for example, collecting records of who calls or emails whom, when and for how long, for millions of Americans at once.",
+    "why": "'Monitoring' and 'broad' were undefined. Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Which comes closer to your view of the government collecting phone and internet records?",
+    "scope": "Records collected to find terrorists and spies, under any president. For example: records of who calls or emails whom, when, and for how long, for millions of Americans at once.",
 }
 T["surveillance_tradeoff"] = trade(
     S("Limit government monitoring of phone and internet records, even if some attacks are harder to stop.",

@@ -6,6 +6,11 @@ from statement_kit import S, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["ai_regulation_level"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "How should the federal government regulate AI?",
+    "scope": "AI means artificial intelligence: chatbots, and computer systems that make decisions about people. Think about AI in general.",
+}
 T["ai_regulation_level"] = [
     S("Pause the most advanced AI until safety rules are in place.",
       yes=["A halt on training the most powerful AI systems", "Safety rules before work resumes"],

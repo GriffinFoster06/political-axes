@@ -277,8 +277,8 @@ T["gains_at_death"] = [
 ]
 
 C["cash_aid_level"] = {
-    "why": "'Enough to stay above the poverty line' had no figure. Ambiguity pass: options 1 and 3 bundled a reason or a target group with the spending level.",
-    "context": "The federal poverty line is about $32,000 a year for a family of four.",
+    "why": "'Enough to stay above the poverty line' had no figure. Ambiguity pass: options 1 and 3 bundled a reason or a target group with the spending level. Overhaul: the 2026 poverty guideline.",
+    "context": "The federal poverty line is $33,000 a year for a family of four (2026).",
     "options": {
         "1": "Spend more than today, but without guaranteeing every household",
         "3": "Spend less than today",
@@ -286,7 +286,7 @@ C["cash_aid_level"] = {
 }
 T["cash_aid_level"] = [
     S("Guarantee every household enough to stay above the poverty line.",
-      yes=["Cash and food aid topping up any household below about $32,000 a year for a family of four"],
+      yes=["Cash and food aid topping up any household below $33,000 a year for a family of four"],
       no=["Leaving any household below the poverty line", "Cutting today's aid"]),
     S("Spend more on cash and food aid than today, without guaranteeing every household.",
       yes=["Larger food stamp, Earned Income Tax Credit or cash welfare budgets"],
@@ -445,11 +445,13 @@ T["balanced_budget_amendment"] = [
 ]
 
 C["poverty_cause"] = {
-    "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight.",
+    "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight. Overhaul: option 3's example 'not working' overlapped 'lack of effort'; option 4 now says what it means.",
     "options": {
         "0": "An economic system that is unfair to them, such as low wages, too few good jobs, or discrimination",
         "1": "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck",
         "2": "About equally their circumstances and their own choices",
+        "3": "Their own choices, like dropping out of school or having children young",
+        "4": "Lack of effort: not trying hard enough to get ahead",
     },
 }
 T["poverty_cause"] = [
@@ -460,7 +462,7 @@ T["poverty_cause"] = [
     S("Poverty comes about equally from circumstances and choices.",
       means=["Both what happens to people and what they decide, like schooling and work, matter about equally"]),
     S("Poverty is mainly caused by people's own choices.",
-      means=["Choices like dropping out of school, not working or having children early explain most poverty among able adults"]),
+      means=["Choices like dropping out of school or having children young explain most poverty among able adults"]),
     S("Poverty is mainly caused by lack of effort.",
       means=["Most able adults who are poor could get out of poverty if they tried harder"]),
 ]

@@ -66,8 +66,8 @@
   }
  },
  "cash_aid_level": {
-  "why": "'Enough to stay above the poverty line' had no figure. Ambiguity pass: options 1 and 3 bundled a reason or a target group with the spending level.",
-  "context": "The federal poverty line is about $32,000 a year for a family of four.",
+  "why": "'Enough to stay above the poverty line' had no figure. Ambiguity pass: options 1 and 3 bundled a reason or a target group with the spending level. Overhaul: the 2026 poverty guideline.",
+  "context": "The federal poverty line is $33,000 a year for a family of four (2026).",
   "options": {
    "1": "Spend more than today, but without guaranteeing every household",
    "3": "Spend less than today"
@@ -100,11 +100,13 @@
   "context": "In fiscal year 2026 the federal government spent about $2 trillion more than it collected."
  },
  "poverty_cause": {
-  "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight.",
+  "why": "'An unfair economic system' and 'circumstances' had no examples. Ambiguity pass: 'a mix' overlaps every other answer; it now means about equal weight. Overhaul: option 3's example 'not working' overlapped 'lack of effort'; option 4 now says what it means.",
   "options": {
    "0": "An economic system that is unfair to them, such as low wages, too few good jobs, or discrimination",
    "1": "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck",
-   "2": "About equally their circumstances and their own choices"
+   "2": "About equally their circumstances and their own choices",
+   "3": "Their own choices, like dropping out of school or having children young",
+   "4": "Lack of effort: not trying hard enough to get ahead"
   }
  },
  "tips_overtime_tax": {

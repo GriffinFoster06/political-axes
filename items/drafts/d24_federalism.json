@@ -227,7 +227,7 @@
    ],
    "format": "position",
    "stem": "Overall, how big should the federal government be?",
-   "scope": "Think about what it does and spends, not about any particular administration. Today federal spending is about $7 trillion a year, a little under a quarter of the economy. Bigger means more spending and more programs; smaller means fewer.",
+   "scope": "Think about what it does and spends, not about any particular administration. Federal spending was $7.4 trillion in 2026, a little under a quarter of the economy. Bigger means more spending and more programs; smaller means fewer.",
    "options": [
     "Much bigger, doing much more",
     "Somewhat bigger",
@@ -259,6 +259,14 @@
      "term": "much smaller",
      "text": "Federal spending down by a quarter or more.",
      "source": "descriptive",
+     "verify": false
+    }
+   ],
+   "facts": [
+    {
+     "claim": "Federal outlays were $7.4 trillion in fiscal year 2026, about 23% of GDP",
+     "source": "Congressional Budget Office, Monthly Budget Review: Summary for Fiscal Year 2026 (Nov. 9, 2026); CBO Budget and Economic Outlook 2026-2036",
+     "checked": "2026-12-06",
      "verify": false
     }
    ]

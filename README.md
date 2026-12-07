@@ -34,7 +34,8 @@ Every rule here is in `app/src/app.js` and mirrored line for line in
 2. **Answers map to a straight line.** On a question with n ordered answers,
    answer c scores `2c/(n−1) − 1`, from −1 to +1, times the key's sign.
 3. **An axis score is the average** of the answers keyed to it, shown from
-   −100 to +100. Two axes, Free speech and Federalism, weight answers that
+   −100 to +100. Each exception-follow-up case counts half as much as a full
+   question. Two axes, Free speech and Federalism, weight answers that
    favor the left's and the right's causes equally, so the score reflects the
    principle rather than which side's cases came up.
 4. **Scores appear only with 5 or more answers** on that axis. Each one shows
@@ -42,13 +43,13 @@ Every rule here is in `app/src/app.js` and mirrored line for line in
    toward a typical spread when there are few answers, so a score built on 5
    answers is visibly less certain than one built on 30.
 5. **Closest matches** compare your scores with 84 reference profiles: 19
-   parties and factions today, Pew's 9 voter types, 16 presidents (placed from
-   their record in office), 20 groups from US history, 10 ideologies and 10
+   parties and factions today, Pew's 9 voter types, 16 presidents (as they
+   governed), 20 groups from US history, 10 ideologies and 10
    parties abroad. 19 of them (13 of today's parties and factions, 5
    presidents and 1 historical group) are placed by answering every question
    the way their members do in the politician simulation below; the rest are
-   placed by hand on each axis from their documented positions, and the
-   results page says which is which.
+   placed by hand on each axis from their documented positions. A group's
+   page names the politicians behind a simulated placement.
 
 The 31 axes, in eight families:
 
@@ -87,9 +88,12 @@ answer.
   their votes than in the quiz, and are flagged for review.
 - **Question rules** (`scripts/validate_items.py`): word limits, a scope line,
   no party cues, every answer statement specific, every fact sourced and dated.
-  0 errors; the 101 warnings are mostly reading level above grade 8.
-- **Balance audit** (`reports/item_audit.md`): where the status quo sits on
-  each ladder, lopsided answer wording, near-duplicate questions.
+  0 errors; the 96 warnings are all reading level above grade 8 (mostly
+  grades 9–10).
+- **Balance audit** (`reports/item_audit.md`): where today's law sits on each
+  answer ladder, lopsided answer wording, near-duplicate questions. Every flag
+  has a recorded decision (`items/audit_decisions.json`); a new flag shows as
+  OPEN.
 - **Browser tests** (`tests/test_app.py`): every length clicked through end to
   end, scoring checked against the Python port, accessibility checked with
   axe-core (WCAG 2.2 AA, light and dark, phone and desktop widths) under the
@@ -104,9 +108,13 @@ address. Details in [`docs/privacy-notice.md`](docs/privacy-notice.md).
 
 ## Status
 
-The question bank is a draft that has had three full passes (an ambiguity
-pass, an accuracy pass and an overhaul; see `scripts/revisions/`). It hasn't
-been taken by real respondents at scale. The next steps, if it ever gets them,
+The question bank is a draft that has had three full passes in December 2026
+(an ambiguity pass, an accuracy pass and an overhaul). Every change is listed
+question by question in
+[`reports/december_2026_changes.md`](reports/december_2026_changes.md) and
+logged in `items/review_log.csv`. It hasn't been taken by real respondents at
+scale; what that leaves uncertain is in
+[`docs/limitations.md`](docs/limitations.md). The next steps, if it ever gets them,
 are in [`docs/question-bank-plan.md`](docs/question-bank-plan.md) §8–9 and
 [`docs/preregistration.md`](docs/preregistration.md); the reviewer kit is in
 `review/`.
@@ -141,6 +149,8 @@ python3 scripts/build_app.py              # writes app/dist; open app/dist/index
 python3 scripts/validate_items.py
 python3 scripts/coverage.py
 python3 scripts/audit_items.py
+python3 scripts/make_review_kit.py        # reviewer packet and sheet in review/
+python3 scripts/changes_report.py         # reports/december_2026_changes.md
 python3 sim/evaluate.py > sim/out/evaluation.txt
 python3 sim/voteview_check.py             # needs the data branch's Voteview file
 npm test
@@ -162,7 +172,7 @@ Deploying on Netlify, and downloading saved responses, are covered in
 | `items/pilot_design.json` | The core plus 9 balanced blocks behind the Standard length |
 | `scripts/revisions/` | Every change to the bank, as scripts that rebuild it from source |
 | `scripts/build_app.py` | Builds the site into `app/dist` |
-| `scripts/validate_items.py`, `coverage.py`, `audit_items.py` | Question rules, coverage, balance audit |
+| `scripts/validate_items.py`, `coverage.py`, `audit_items.py` | Question rules, coverage, balance audit (decisions in `items/audit_decisions.json`) |
 | `app/` | The site: `src/app.js`, `src/style.css`, `src/config.js` |
 | `netlify/functions/` | Saving responses (`submit.mjs`) and downloading them (`export.mjs`) |
 | `scripts/download_responses.py`, `scripts/pilot_responses.py` | Download saved responses; turn them into analysis files |

@@ -17,8 +17,9 @@ them.
 
 1. Which draft questions work well enough to keep?
 2. How many dimensions does US political opinion need, measured with these
-   questions? Specifically, which of the 29 candidate axes
-   ([`question-bank-plan.md`](question-bank-plan.md) §3) pass the five checks
+   questions? Specifically, which of the 31 candidate axes (the 29 in
+   [`question-bank-plan.md`](question-bank-plan.md) §3, after the October 2026
+   split of personal freedom and the separate China axis) pass the five checks
    in [`how-many-dimensions.md`](how-many-dimensions.md)?
 3. Does a bifactor structure (one general factor G plus specific axes) predict
    held-out answers better than correlated axes, two axes, or one axis?

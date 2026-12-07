@@ -11,8 +11,8 @@
     "TECH"
    ],
    "format": "position",
-   "stem": "How should the federal government regulate artificial intelligence?",
-   "scope": "Think about AI in general, including chatbots and systems that make decisions about people.",
+   "stem": "How should the federal government regulate AI?",
+   "scope": "AI means artificial intelligence: chatbots, and computer systems that make decisions about people. Think about AI in general.",
    "options": [
     "Pause development of the most advanced AI until safety rules are in place",
     "Strict rules: testing and approval before major new AI systems are released",
@@ -219,7 +219,15 @@
     "16",
     "18"
    ],
-   "high_pole": "older"
+   "high_pole": "older",
+   "facts": [
+    {
+     "claim": "Major platforms require users to be at least 13, the age below which the federal children's privacy law requires parental consent to collect data",
+     "source": "Children's Online Privacy Protection Act, 15 U.S.C. 6501-6506; platform terms of service",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "age_verification",

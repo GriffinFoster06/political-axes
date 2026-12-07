@@ -63,8 +63,14 @@ T["minors_transition"] = [
 ]
 T["minors_transition_cases"] = existing("D10", "minors_transition_cases")
 
+C["trans_adult_sports"] = {
+    "why": "Overhaul: a bare 'Yes' next to 'Yes, if they meet hormone-level rules' left its conditions unstated.",
+    "options": {
+        "0": "Yes, with no hormone or other extra rules",
+    },
+}
 T["trans_adult_sports"] = [
-    S("Transgender women should compete in women's college events.",
+    S("Transgender women should compete in women's college events, with no hormone or other extra rules.",
       yes=["Open eligibility in women's college sports"],
       no=["Hormone rules or bans"]),
     S("Transgender women can compete in women's college events if they meet hormone-level rules.",

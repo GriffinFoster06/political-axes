@@ -10,8 +10,8 @@
   "context": "About 1.3 million people got green cards in each of 2024 and 2025."
  },
  "temp_workers_seasonal": {
-  "why": "'More' and 'fewer' had no baseline. Ambiguity pass: 'many' and 'somewhat' had no size.",
-  "context": "Today roughly 400,000 seasonal farm jobs and about 66,000 or more seasonal non-farm jobs a year are filled through these visas.",
+  "why": "'More' and 'fewer' had no baseline. Ambiguity pass: 'many' and 'somewhat' had no size. Overhaul: 2026 figures; certified jobs, not jobs filled.",
+  "context": "In 2026, employers were approved to fill about 436,000 seasonal farm jobs with these visas, and up to about 131,000 seasonal non-farm visas were available.",
   "definitions": [
    {
     "term": "many more than today",
@@ -32,8 +32,8 @@
   ]
  },
  "temp_workers_skilled": {
-  "why": "'More' and 'fewer' had no baseline. Ambiguity pass: 'many' and 'somewhat' had no size.",
-  "context": "Today 85,000 new skilled-worker (H-1B) visas a year are issued under the main cap, with more at universities and research groups.",
+  "why": "'More' and 'fewer' had no baseline. Ambiguity pass: 'many' and 'somewhat' had no size. Overhaul: universities hire outside the cap rather than getting extra visas.",
+  "context": "Each year 85,000 new skilled-worker (H-1B) visas go to employers under a cap; universities and research groups can hire more outside it.",
   "definitions": [
    {
     "term": "many more than today",

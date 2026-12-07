@@ -12,8 +12,8 @@
   }
  },
  "medicare_means_test": {
-  "why": "Didn't say how much more higher-income retirees pay today. Ambiguity pass: 'much more' and 'somewhat more' had no size.",
-  "scope": "Today single retirees with incomes over about $100,000 pay higher premiums for doctor visits, rising to about three times the standard premium at the top.",
+  "why": "Didn't say how much more higher-income retirees pay today. Ambiguity pass: 'much more' and 'somewhat more' had no size. Overhaul: 2026 threshold and top premium.",
+  "scope": "Today single retirees with incomes over $109,000 pay higher premiums for doctor visits, rising to more than three times the standard premium at the top.",
   "definitions": [
    {
     "term": "much more",
@@ -30,6 +30,10 @@
   "options": {
    "1": "They can charge more, but not refuse coverage"
   }
+ },
+ "outbreak_gov_mandate": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "During a serious outbreak of a disease that spreads easily, should government require most workers to get vaccinated?"
  },
  "immigrant_health_benefits": {
   "why": "Overhaul: since October 2026 refugees, asylees and most other immigrants without green cards are no longer eligible, so 'most legal immigrants after 5 years' no longer described today's rule.",

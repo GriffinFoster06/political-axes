@@ -371,7 +371,8 @@
     "Remove them",
     "Move them to museums with historical context",
     "Keep them, but add historical context",
-    "Keep them as they are"
+    "Keep them as they are",
+    "Put back ones that were removed, and keep the rest as they are"
    ],
    "high_pole": "keep"
   }

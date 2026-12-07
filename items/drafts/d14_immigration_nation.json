@@ -48,7 +48,7 @@
     "Many fewer"
    ],
    "high_pole": "fewer",
-   "context": "Today roughly 400,000 seasonal farm jobs and about 66,000 or more seasonal non-farm jobs a year are filled through these visas.",
+   "context": "In 2026, employers were approved to fill about 436,000 seasonal farm jobs with these visas, and up to about 131,000 seasonal non-farm visas were available.",
    "definitions": [
     {
      "term": "many more than today",
@@ -74,6 +74,20 @@
      "source": "descriptive",
      "verify": false
     }
+   ],
+   "facts": [
+    {
+     "claim": "435,980 H-2A seasonal farm positions certified in fiscal year 2026",
+     "source": "DOL Office of Foreign Labor Certification, H-2A Selected Statistics FY2026 Q4",
+     "checked": "2026-12-06",
+     "verify": false
+    },
+    {
+     "claim": "H-2B seasonal non-farm cap is 66,000 a year; DHS added 64,716 supplemental visas for fiscal 2026",
+     "source": "INA 214(g)(1)(B); DHS-DOL temporary final rule, Federal Register 2026-02131 (Feb. 3, 2026)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
    ]
   },
   {
@@ -94,7 +108,7 @@
    ],
    "high_pole": "fewer",
    "notes": "Split from temp_workers in review: views on skilled and seasonal visas differ, including within parties.",
-   "context": "Today 85,000 new skilled-worker (H-1B) visas a year are issued under the main cap, with more at universities and research groups.",
+   "context": "Each year 85,000 new skilled-worker (H-1B) visas go to employers under a cap; universities and research groups can hire more outside it.",
    "definitions": [
     {
      "term": "many more than today",
@@ -118,6 +132,14 @@
      "term": "many fewer",
      "text": "Half as many as today or fewer.",
      "source": "descriptive",
+     "verify": false
+    }
+   ],
+   "facts": [
+    {
+     "claim": "H-1B cap is 65,000 a year plus 20,000 for holders of US master's degrees or higher; universities and nonprofit research groups are exempt from the cap",
+     "source": "INA 214(g)(1)(A), (g)(5); USCIS FY2027 cap announcement (July 2026)",
+     "checked": "2026-12-06",
      "verify": false
     }
    ]

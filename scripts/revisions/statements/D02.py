@@ -307,9 +307,13 @@ T["public_ownership"] = [
       no=["Government-owned utilities"]),
 ]
 
+C["workers_on_boards"] = {
+    "why": "Overhaul: 'Germany requires this' didn't say what Germany requires.",
+    "scope": "Companies with more than 1,000 employees. Germany gives workers a third of board seats at companies with over 500 workers, and half at over 2,000.",
+}
 T["workers_on_boards"] = [
     S("Workers should elect about half the board at large companies.",
-      yes=["Requiring companies with 1,000+ workers to give employees half the board seats, as Germany does for its largest firms"],
+      yes=["Requiring companies with 1,000+ workers to give employees half the board seats, as Germany does above 2,000 workers"],
       no=["Boards elected only by shareholders"]),
     S("Workers should elect about a third of the board at large companies.",
       yes=["Requiring a third of board seats be elected by employees"],

@@ -367,14 +367,22 @@
    ],
    "format": "position",
    "stem": "Should workers at large companies elect some members of the company's board of directors?",
-   "scope": "Companies with more than 1,000 employees. Germany requires this.",
+   "scope": "Companies with more than 1,000 employees. Germany gives workers a third of board seats at companies with over 500 workers, and half at over 2,000.",
    "options": [
     "Yes, about half the board",
     "Yes, about a third of the board",
     "Allow it if companies choose, but don't require it",
     "No"
    ],
-   "high_pole": "no"
+   "high_pole": "no",
+   "facts": [
+    {
+     "claim": "Germany: employees elect one third of the supervisory board at companies with more than 500 workers and half at companies with more than 2,000",
+     "source": "One-Third Participation Act (DrittelbG) and Codetermination Act 1976 (MitbestG); German federal administration portal",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "noncompetes",

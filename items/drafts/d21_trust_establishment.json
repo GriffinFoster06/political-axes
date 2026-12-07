@@ -140,8 +140,8 @@
     "VOTING"
    ],
    "format": "frequency",
-   "stem": "In US federal elections, how often do local election officials count the votes accurately?",
-   "scope": "Think about recent elections across the country, regardless of who won.",
+   "stem": "In US federal elections, how often do local officials count the votes correctly?",
+   "scope": "Think about recent elections all over the country, whoever won.",
    "options": [
     "Almost always (9 or more times in 10)",
     "Most of the time (about 7 in 10)",

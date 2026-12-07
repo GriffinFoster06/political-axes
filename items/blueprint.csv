@@ -112,17 +112,17 @@ D14,Immigration & national identity,Refugee admissions,IMMIG,1,1,position,core,
 D14,Immigration & national identity,Birthright citizenship,IMMIG,1,1,position,core,
 D14,Immigration & national identity,Language and assimilation,NATION,1,1,position,core,
 D14,Immigration & national identity,What makes someone American,NATION,2,1,position,core,Civic vs ethnic/cultural nationhood
-D15,Crime policing & punishment,Police funding and role,ORDER,2,1,position,core,
-D15,Crime policing & punishment,Police accountability and qualified immunity,ORDER,2,1,position,core,
-D15,Crime policing & punishment,Sentence length and mandatory minimums,ORDER,2,1,position,core,
-D15,Crime policing & punishment,Death penalty,ORDER,2,1,position+exceptions,core,
-D15,Crime policing & punishment,Bail and pretrial detention,ORDER,1,1,position,core,pretrial_danger removed in review (duplicated cash_bail option)
-D15,Crime policing & punishment,Prison: punishment vs rehabilitation,ORDER,2,1,tradeoff,core,
-D15,Crime policing & punishment,Juvenile justice,ORDER,1,1,position,core,
-D15,Crime policing & punishment,Private prisons,ORDER,1,1,position,core,
-D15,Crime policing & punishment,Protests and public order,ORDER,2,1,position,core,
-D15,Crime policing & punishment,Military in domestic law enforcement,ORDER,1,1,position,core,Also tested against NORMS
-D15,Crime policing & punishment,Victims' rights and restitution,ORDER,1,1,position,core,
+D15,"Crime, policing & punishment",Police funding and role,ORDER,2,1,position,core,
+D15,"Crime, policing & punishment",Police accountability and qualified immunity,ORDER,2,1,position,core,
+D15,"Crime, policing & punishment",Sentence length and mandatory minimums,ORDER,2,1,position,core,
+D15,"Crime, policing & punishment",Death penalty,ORDER,2,1,position+exceptions,core,
+D15,"Crime, policing & punishment",Bail and pretrial detention,ORDER,1,1,position,core,pretrial_danger removed in review (duplicated cash_bail option)
+D15,"Crime, policing & punishment",Prison: punishment vs rehabilitation,ORDER,2,1,tradeoff,core,
+D15,"Crime, policing & punishment",Juvenile justice,ORDER,1,1,position,core,
+D15,"Crime, policing & punishment",Private prisons,ORDER,1,1,position,core,
+D15,"Crime, policing & punishment",Protests and public order,ORDER,2,1,position,core,
+D15,"Crime, policing & punishment",Military in domestic law enforcement,ORDER,1,1,position,core,Also tested against NORMS
+D15,"Crime, policing & punishment",Victims' rights and restitution,ORDER,1,1,position,core,
 D16,Guns,Rules for buying a handgun,GUNS,1,1,position,core,Drafted: handgun_purchase
 D16,Guns,Private-sale background checks,GUNS,1,1,position,core,
 D16,Guns,Semi-automatic rifles with military-style features,GUNS,2,1,position,core,Define the category; avoid either side's label
@@ -197,14 +197,14 @@ D24,Federalism & local control,State preemption of cities,FED,1,1,position,core,
 D24,Federalism & local control,Conditions on federal grants,FED,1,1,position,core,
 D24,Federalism & local control,States refusing federal law,FED,1,1,position,core,
 D24,Federalism & local control,Size of the federal government,FED,1,1,position,core,
-D25,Values (cross-cutting),Equality vs freedom,VALUES,4,2,agree_defined+tradeoff,core,Two balanced pairs
-D25,Values (cross-cutting),Order vs liberty,VALUES,2,1,tradeoff,core,
-D25,Values (cross-cutting),Tradition vs change,VALUES,2,1,agree_defined,core,Balanced pair
-D25,Values (cross-cutting),Individual vs collective responsibility,VALUES,2,1,agree_defined,core,Balanced pair; drafted: gov_role_values (+_rev)
-D25,Values (cross-cutting),Hierarchy vs equality between groups,VALUES,2,1,agree_defined,core,Balanced pair
-D25,Values (cross-cutting),Authority in child-rearing,VALUES,2,1,tradeoff,core,Own forced-choice pairs
-D25,Values (cross-cutting),Universal vs national loyalty,VALUES,2,1,tradeoff,core,
-D25,Values (cross-cutting),Views of human nature,VALUES,2,1,agree_defined,core,Balanced pair
+D25,Underlying values,Equality vs freedom,VALUES,4,2,agree_defined+tradeoff,core,Two balanced pairs
+D25,Underlying values,Order vs liberty,VALUES,2,1,tradeoff,core,
+D25,Underlying values,Tradition vs change,VALUES,2,1,agree_defined,core,Balanced pair
+D25,Underlying values,Individual vs collective responsibility,VALUES,2,1,agree_defined,core,Balanced pair; drafted: gov_role_values (+_rev)
+D25,Underlying values,Hierarchy vs equality between groups,VALUES,2,1,agree_defined,core,Balanced pair
+D25,Underlying values,Authority in child-rearing,VALUES,2,1,tradeoff,core,Own forced-choice pairs
+D25,Underlying values,Universal vs national loyalty,VALUES,2,1,tradeoff,core,
+D25,Underlying values,Views of human nature,VALUES,2,1,agree_defined,core,Balanced pair
 D21,Trust & anti-establishment,Trust in Congress,TRUST,2,1,frequency,core,
 D21,Trust & anti-establishment,Trust in state and local government,TRUST,2,1,frequency,core,
 D21,Trust & anti-establishment,Trust in the police,TRUST,1,1,frequency,core,Also tested against ORDER
@@ -261,8 +261,8 @@ D12,Family & gender roles,Nature vs culture in gender roles (belief),FAMILY,1,1,
 D13,Race & equity,Monuments and names,EQUITY,1,1,position,core,Added in review 2026-10-12
 D14,Immigration & national identity,Immigrant selection by culture or religion,NATION,1,1,position,core,Added in review 2026-10-12
 D14,Immigration & national identity,Enforcement methods,IMMIG,2,1,exceptions,core,Added in review 2026-10-12
-D15,Crime policing & punishment,Civil asset forfeiture,ORDER,1,1,position,core,Added in review 2026-10-12
-D15,Crime policing & punishment,Stop-and-frisk,ORDER,1,1,position,core,Added in review 2026-10-12
+D15,"Crime, policing & punishment",Civil asset forfeiture,ORDER,1,1,position,core,Added in review 2026-10-12
+D15,"Crime, policing & punishment",Stop-and-frisk,ORDER,1,1,position,core,Added in review 2026-10-12
 D16,Guns,Self-defense laws,GUNS,1,1,position,core,Added in review 2026-10-12
 D16,Guns,Gun maker liability,GUNS,1,1,position,core,Added in review 2026-10-12
 D16,Guns,Gun registration,GUNS,1,1,position,core,Added in review 2026-10-12
@@ -289,9 +289,9 @@ D21,Trust & anti-establishment,Congressional stock trading,POP,1,1,position,core
 D22,Foreign policy & defense,Iran,HAWK,1,1,position,current,Added in review 2026-10-12; rotating module
 D22,Foreign policy & defense,Acquiring territory,HAWK,1,1,position,current,Added in review 2026-10-12; rotating module
 D23,Education,Legacy and donor admissions,EDUC,1,1,position,core,Added in review 2026-10-12
-D25,Values (cross-cutting),Purity and sanctity,VALUES,2,1,agree_defined,core,Added in review 2026-10-12
-D25,Values (cross-cutting),Zero-sum thinking,VALUES,2,1,agree_defined,core,Added in review 2026-10-12
-D25,Values (cross-cutting),Proportionality vs need,VALUES,1,1,tradeoff,core,Added in review 2026-10-12
-D25,Values (cross-cutting),What decides who gets ahead,VALUES,3,1,position,core,Added in review 2026-10-12
+D25,Underlying values,Purity and sanctity,VALUES,2,1,agree_defined,core,Added in review 2026-10-12
+D25,Underlying values,Zero-sum thinking,VALUES,2,1,agree_defined,core,Added in review 2026-10-12
+D25,Underlying values,Proportionality vs need,VALUES,1,1,tradeoff,core,Added in review 2026-10-12
+D25,Underlying values,What decides who gets ahead,VALUES,3,1,position,core,Added in review 2026-10-12
 D04,Housing & land use,Permits and building rules,HOUSING,4,2,position,core,Added in accuracy pass 2026-12-06
 D22,Foreign policy & defense,China: students and human rights,HAWK,2,1,position,core,Added in accuracy pass 2026-12-06

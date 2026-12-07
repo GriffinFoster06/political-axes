@@ -9,6 +9,13 @@
    "5": "Increase it a lot"
   }
  },
+ "qualified_immunity": {
+  "why": "Overhaul: the background line said the rule blocks most suits, but studies find few cases are dismissed on these grounds; it now says what the rule requires. Option 2 matched to it.",
+  "context": "Under a court-made rule called qualified immunity, officers don't have to pay unless earlier court rulings had made clear that what they did was illegal. Courts often look for an earlier case with very similar facts.",
+  "options": {
+   "1": "Narrow it, so officers can be sued for serious violations even without an earlier case with very similar facts"
+  }
+ },
  "death_penalty": {
   "why": "Ambiguity pass: 'the most extreme murders' was defined only by example.",
   "options": {

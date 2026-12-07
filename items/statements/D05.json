@@ -643,12 +643,13 @@
    ]
   },
   {
-   "t": "No special priority for any neighborhood in pollution cleanup.",
+   "t": "Pollution cleanup should set no priority for any kind of area, and judge each project on its cost and health benefit.",
    "yes": [
-    "Treating all areas alike"
+    "Funding the projects with the most health benefit for the money"
    ],
    "no": [
-    "Priority by pollution level or by who lives there"
+    "Set-asides by income or race",
+    "Ranking areas by pollution level alone"
    ]
   }
  ],

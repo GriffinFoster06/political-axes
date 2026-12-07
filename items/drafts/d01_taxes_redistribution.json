@@ -325,7 +325,15 @@
     "End most federal cash and food aid; leave it to states, charities and families"
    ],
    "high_pole": "less aid",
-   "context": "The federal poverty line is about $32,000 a year for a family of four."
+   "context": "The federal poverty line is $33,000 a year for a family of four (2026).",
+   "facts": [
+    {
+     "claim": "HHS poverty guideline for a family of four is $33,000 in 2026 (48 states and DC)",
+     "source": "HHS 2026 Poverty Guidelines, Federal Register 2026-00755 (Jan. 15, 2026)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "aid_form",
@@ -497,7 +505,15 @@
     "Clearly B"
    ],
    "high_pole": "Clearly B",
-   "testlet": "equality_freedom"
+   "testlet": "equality_freedom",
+   "facts": [
+    {
+     "claim": "Top 10% of families received 48.3% of pre-tax income (including capital gains) in 2024",
+     "source": "Saez, 'Striking it Richer: The Evolution of Top Incomes in the United States' (2024 estimates)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "deficit_approach",
@@ -558,8 +574,8 @@
     "An economic system that is unfair to them, such as low wages, too few good jobs, or discrimination",
     "Circumstances they didn't choose, such as where they grew up, illness in the family, or bad luck",
     "About equally their circumstances and their own choices",
-    "Their own choices, like dropping out of school or not working",
-    "Lack of effort"
+    "Their own choices, like dropping out of school or having children young",
+    "Lack of effort: not trying hard enough to get ahead"
    ],
    "high_pole": "individual causes"
   },

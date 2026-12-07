@@ -256,7 +256,7 @@
    ],
    "format": "position",
    "stem": "Should retirees with higher incomes pay more for Medicare than others?",
-   "scope": "Today single retirees with incomes over about $100,000 pay higher premiums for doctor visits, rising to about three times the standard premium at the top.",
+   "scope": "Today single retirees with incomes over $109,000 pay higher premiums for doctor visits, rising to more than three times the standard premium at the top.",
    "options": [
     "Yes, much more than today",
     "Somewhat more than today",
@@ -277,6 +277,14 @@
      "term": "somewhat more",
      "text": "A smaller increase than doubling, or starting the higher premiums at a lower income.",
      "source": "descriptive",
+     "verify": false
+    }
+   ],
+   "facts": [
+    {
+     "claim": "2026 Part B standard premium $202.90 a month; income-related surcharges start above $109,000 (single), reaching $689.90 a month at the top",
+     "source": "CMS 2026 Medicare Parts A and B premiums fact sheet; SSA POMS HI 01101.020",
+     "checked": "2026-12-06",
      "verify": false
     }
    ]
@@ -405,7 +413,7 @@
     "LIBERTY"
    ],
    "format": "position",
-   "stem": "During a serious outbreak of a contagious disease, should government require most workers to be vaccinated?",
+   "stem": "During a serious outbreak of a disease that spreads easily, should government require most workers to get vaccinated?",
    "scope": "Assume a vaccine widely judged safe and effective. Medical exemptions always apply.",
    "options": [
     "Yes, most workers",

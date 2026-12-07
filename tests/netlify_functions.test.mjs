@@ -6,7 +6,8 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 const MOCK = `const __mem = globalThis.__mem || (globalThis.__mem = new Map());
-const getStore = (name) => {
+const getStore = (opts) => {
+  const name = typeof opts === "string" ? opts : opts.name;
   const m = __mem.get(name) || (__mem.set(name, new Map()), __mem.get(name));
   return { set: async (k, v) => m.set(k, v), get: async (k) => m.get(k), delete: async (k) => m.delete(k),
     list: async ({ prefix = "" } = {}) => ({ blobs: [...m.keys()].filter(k => k.startsWith(prefix)).map(key => ({ key })) }) };

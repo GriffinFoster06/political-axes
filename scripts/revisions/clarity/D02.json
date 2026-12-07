@@ -64,6 +64,10 @@
    "3": "Private businesses and markets, with modest rules and a basic safety net, roughly like the US today"
   }
  },
+ "workers_on_boards": {
+  "why": "Overhaul: 'Germany requires this' didn't say what Germany requires.",
+  "scope": "Companies with more than 1,000 employees. Germany gives workers a third of board seats at companies with over 500 workers, and half at over 2,000."
+ },
  "business_incentives": {
   "why": "Ambiguity pass: option 0 was a reason ('they bring jobs') rather than a policy.",
   "options": {

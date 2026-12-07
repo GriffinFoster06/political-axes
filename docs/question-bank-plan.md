@@ -54,8 +54,9 @@ people engaged.
 
 **Two modes, one scale:**
 - **Full mode** asks every question: the complete issue map. About 2 hours
-  after the 2026-10-12 review (469 questions); taken in several sittings. Was 60–75
-  minutes.
+  (475 questions as of 2026-12-06); taken in several sittings. Was 60–75
+  minutes in the first plan. The site also has Quick (123 questions, about 30
+  minutes) and Standard (172, about 45 minutes) lengths; see `app/README.md`.
 - **Precision mode** asks questions adaptively until every axis reaches the
   precision target (§5), always covering every subtopic at least once.
   Expected 40–60 minutes (revised after the review added questions). Scores are on the same scale; only the error bands
@@ -64,6 +65,11 @@ people engaged.
 ---
 
 ## 3. The axes: 29 candidates, tested, not assumed
+
+> **Update (2026-10-14):** the 135-politician simulation split two of these, so
+> the site now scores **31 axes**: personal freedom became Drugs and vice laws
+> (LIBERTY) plus Health and safety rules (PUBHEALTH), and China (CHINA) moved
+> off Use of force (HAWK). See `scripts/revisions/rev_2026_10_14_sim_fixes.py`.
 
 Every subtopic in the blueprint is tagged with the candidate axis it tests.
 These are **hypotheses**. The pilot (§9) decides which survive, merge or split
@@ -154,18 +160,22 @@ issue map.
 | D25 | Values (cross-cutting) | 8 | 18 | 9 | VALUES |
 | | **Total** | **230** | **383** | **248** | **29 candidates** |
 
-**Status (2026-10-12, after the review in `reports/question_review.md`):**
-the bank is **469 questions** in 26 files under `items/drafts/`, worth **555
-scored units** (each exception case is scored on its own) across 294
-subtopics: the original 230 plus 64 added to close coverage gaps. The first
+**Status (2026-12-06, after the ambiguity, accuracy and overhaul passes):**
+the bank is **475 questions** in 26 files under `items/drafts/`, worth **561
+scored units** (each exception case is scored on its own) across 296
+subtopics. On 2026-10-12, after the review in `reports/question_review.md`, it
+was 469 questions / 555 units across 294 subtopics: the original 230
+subtopics plus 64 added to close coverage gaps. The first
 draft was 379 questions / 425 units. Every
 subtopic meets or exceeds its planned count and every candidate axis has at
 least 10 units. `scripts/coverage.py` checks this against the blueprint
 (written per subtopic: `items/coverage.csv`); `scripts/audit_items.py` writes
 the balance review list to `reports/item_audit.md`.
 
-Final format mix of scored units: position 286, exceptions 63, tradeoff 33,
-frequency 25, agree/disagree pairs 10, belief 8. Exceptions came out higher
+Format mix of scored units (2026-12-06): position 363, exceptions 113,
+tradeoff 34, frequency 25, agree/disagree 14, belief 12. (On 2026-10-12:
+position 286, exceptions 63, tradeoff 33, frequency 25, agree/disagree pairs
+10, belief 8.) Exceptions came out higher
 than planned because several follow-ups list 3–6 cases; each case is short
 (~5 s), so the time cost is small.
 
@@ -286,7 +296,7 @@ since those are where existing quizzes are weakest:
 
 ## 9. Pilot design
 
-No single person can sensibly answer 469 draft questions, and nobody has to.
+No single person can sensibly answer 475 draft questions, and nobody has to.
 The pilot uses a **planned-missing design**: the IRT model handles questions a
 person wasn't shown.
 
@@ -361,10 +371,10 @@ results can't be tuned after the fact.
 
 | # | Deliverable | Done when | Status |
 |---|---|---|---|
-| M1 | All 25 domains drafted (383 questions planned) | Validator passes; balance check done per domain | **Done** 2026-10-12; revised after self-review: 469 questions / 555 scored units, 0 validator errors; review in `reports/question_review.md`, audit in `reports/item_audit.md` |
+| M1 | All 25 domains drafted (383 questions planned) | Validator passes; balance check done per domain | **Done** 2026-10-12 (469 questions / 555 units); revised again 2026-12-06 in the ambiguity, accuracy and overhaul passes: 475 questions / 561 units, 0 validator errors, every fact sourced, every audit flag decided (`items/audit_decisions.json`) |
 | M2 | Two-sided review + think-alouds | Every question rated; revisions logged | **Kit ready** (`review/`); needs readers and interviewees |
 | M3 | Priorities, values, about-you and quality modules | Validator passes | **Drafted** 2026-10-12: values in `items/drafts/d25_values.json`; other modules in `items/modules/` |
-| M4 | Quiz app (pilot version) | Planned-missing blocks, save/resume, timing, free-text capture | **Built** 2026-10-12 (`app/`, browser-tested); needs hosting and a collector URL |
+| M4 | Quiz app (pilot version) | Planned-missing blocks, save/resume, timing, free-text capture | **Built** 2026-10-12 (`app/`, browser-tested); 2026-12-06: opt-in saving to its own Netlify endpoint, accessibility checked (WCAG 2.2 AA), security headers |
 | M5 | Pilot A | 300+ complete; item screening report | |
 | M6 | Thresholds pre-registered in repo | Committed before Pilot B | **Drafted** (`docs/preregistration.md`); tag `prereg-v1` before Pilot B |
 | M7 | Pilot B + retest | Data in; structure, axis decisions, selection report | |

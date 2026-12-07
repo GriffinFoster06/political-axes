@@ -307,8 +307,8 @@
     "IMMIG"
    ],
    "format": "position",
-   "stem": "Should legal permanent residents who aren't citizens be able to vote in local elections, like school board races?",
-   "scope": "Federal elections are citizens-only under every option.",
+   "stem": "Should green card holders (legal permanent residents) be able to vote in local elections, like for school board?",
+   "scope": "Only citizens can vote in federal elections under every option.",
    "options": [
     "Yes",
     "Let each city decide",

@@ -425,7 +425,15 @@
     "No; keep it at 9"
    ],
    "high_pole": "keep 9",
-   "notes": "High pole here is 'keep' (more restraint), the reverse of most NORMS items."
+   "notes": "High pole here is 'keep' (more restraint), the reverse of most NORMS items.",
+   "facts": [
+    {
+     "claim": "The Supreme Court has had nine seats since the Judiciary Act of 1869",
+     "source": "Judiciary Act of 1869 (16 Stat. 44); Federal Judicial Center",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "presidential_immunity",

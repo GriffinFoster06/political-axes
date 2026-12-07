@@ -1,4 +1,8 @@
 {
+ "marijuana_law": {
+  "why": "Overhaul: since April 2026 federal law allows state-licensed medical marijuana, so 'federal law still bans it' now needs to say recreational use.",
+  "context": "About half the states allow adults to buy it legally. Federal law still bans recreational use."
+ },
  "supervised_sites": {
   "why": "Ambiguity pass: option 2 bundled a reason with the rule.",
   "options": {
@@ -6,10 +10,11 @@
   }
  },
  "aid_in_dying": {
-  "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example. Overhaul: count updated (Delaware, Illinois and New York passed laws in 2025-26).",
+  "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example. Overhaul: count updated (Delaware, Illinois and New York passed laws in 2025-26); the bare 'No' now says it holds whatever the safeguards.",
   "options": {
    "0": "Yes, with one doctor's approval and a waiting period of about two weeks or less",
-   "1": "Yes, with stricter safeguards: two doctors' approval and a longer wait"
+   "1": "Yes, with stricter safeguards: two doctors' approval and a longer wait",
+   "2": "No, not even with safeguards"
   },
   "context": "13 states and Washington, DC allow this."
  },

@@ -1,6 +1,6 @@
 {
  "domain_id": "D25",
- "domain": "Values (cross-cutting)",
+ "domain": "Underlying values",
  "status": "DRAFT v0.1: not yet reviewed, pretested or calibrated.",
  "notes": "The values layer: reported separately as 'the values behind your views'. Agree/disagree statements come only in reverse-keyed pairs with defined scale points (Rule 6), so agreement bias cancels. Tradeoffs name what each side gives up. Written fresh for this project; none are copied from published scales.",
  "items": [
@@ -13,7 +13,7 @@
    ],
    "format": "agree_defined",
    "stem": "\"A fair society keeps the differences in wealth between people small.\"",
-   "scope": "The richest 1% of US households own about 30% of all wealth; the bottom half own about 2.5%. Small gaps would take much higher taxes on large incomes, fortunes and inheritances, spent on everyone else.",
+   "scope": "The richest 1% of US households own about 32% of all wealth; the bottom half own about 2%. Small gaps would take much higher taxes on large incomes, fortunes and inheritances, spent on everyone else.",
    "options": [
     "Strongly agree",
     "Agree",
@@ -30,7 +30,15 @@
    ],
    "high_pole": "Strongly disagree",
    "pair": "fair_keep_earnings",
-   "testlet": "equality_freedom"
+   "testlet": "equality_freedom",
+   "facts": [
+    {
+     "claim": "Top 1% of households held 32.5% of household net worth in Q2 2026; the bottom 50% held 2.3%",
+     "source": "Federal Reserve Distributional Financial Accounts (FRED series WFRBST01134), released Sept. 2026",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "fair_keep_earnings",

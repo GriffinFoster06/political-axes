@@ -38,6 +38,11 @@ T["trust_expert_consensus"] = freq("trust_expert_consensus",
     "When most experts agree, they {f} turn out to be right.",
     ["Out of 10 things most doctors, economists or engineers agree on, {n} turn out right"])
 
+C["trust_vote_count"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "In US federal elections, how often do local officials count the votes correctly?",
+    "scope": "Think about recent elections all over the country, whoever won.",
+}
 T["trust_vote_count"] = freq("trust_vote_count",
     "Local election officials {f} count votes accurately.",
     ["Out of 10 federal elections, officials count the votes accurately in {n}"])

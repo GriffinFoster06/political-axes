@@ -253,7 +253,7 @@
    ],
    "format": "tradeoff",
    "stem": "For big projects like pipelines, power lines and solar farms, which comes closer to your view?",
-   "scope": "Projects of any kind of energy. Reviews study effects on wildlife, water, air and nearby residents, and today can take 4 years or more for major projects.",
+   "scope": "Projects of any kind of energy. Reviews study effects on wildlife, water, air and nearby residents. Full reviews recently took a median of about 2½ years, and many take far longer.",
    "sides": [
     {
      "label": "Thorough review",
@@ -271,7 +271,15 @@
     "Clearly B"
    ],
    "high_pole": "Clearly B",
-   "notes": "Cross-cutting candidate: clean-energy builders and fossil-fuel producers both favor speed."
+   "notes": "Cross-cutting candidate: clean-energy builders and fossil-fuel producers both favor speed.",
+   "facts": [
+    {
+     "claim": "Environmental impact statements completed 2021-2024 took a median 2.4 years from notice of intent to final statement; 2010-2018 reviews averaged 4.5 years to decision",
+     "source": "Council on Environmental Quality, EIS Timelines report (Jan. 13, 2025) and 2020 report",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "land_protection",
@@ -364,7 +372,7 @@
    "options": [
     "Yes, with a set share of funding for those areas",
     "Prioritize the most polluted areas, whoever lives there",
-    "No special priority"
+    "No set priority for any kind of area; judge each project on its cost and health benefit"
    ],
    "high_pole": "no priority"
   },

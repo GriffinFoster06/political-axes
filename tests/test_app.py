@@ -360,8 +360,8 @@ def test_accessibility_and_csp(built):
     axe_js = ROOT / "node_modules" / "axe-core" / "axe.min.js"
     if not axe_js.exists():
         pytest.skip("run npm install to get axe-core")
-    csp = next(h["values"]["Content-Security-Policy"] for h in tomllib.loads((ROOT / "netlify.toml").read_text())["headers"]
-               if "Content-Security-Policy" in h["values"])
+    site_headers = next(h["values"] for h in tomllib.loads((ROOT / "netlify.toml").read_text())["headers"] if h["for"] == "/*")
+    assert "Content-Security-Policy" in site_headers
 
     class WithCSP(http.server.SimpleHTTPRequestHandler):
         def do_GET(self):
@@ -376,7 +376,8 @@ def test_accessibility_and_csp(built):
             super().do_GET()
 
         def end_headers(self):
-            self.send_header("Content-Security-Policy", csp)
+            for k, v in site_headers.items():  # every header Netlify will send
+                self.send_header(k, v)
             super().end_headers()
 
         def log_message(self, *a):
@@ -398,7 +399,7 @@ def test_accessibility_and_csp(built):
             browser = p.chromium.launch()
             for theme, width in (("light", 1280), ("dark", 390)):
                 page = browser.new_page(color_scheme=theme, viewport={"width": width, "height": 900})
-                page.on("console", lambda m: m.type == "error" and problems.append(f"console: {m.text}"))
+                page.on("console", lambda m: m.type in ("error", "warning") and problems.append(f"console {m.type}: {m.text}"))
                 page.on("pageerror", lambda e: problems.append(f"pageerror: {e}"))
                 page.route("**/api/submit", lambda r: r.fulfill(status=200, body="{}"))
                 page.goto(url)

@@ -166,6 +166,11 @@ T["voting_age"] = [
     S("The voting age should be 21.", yes=["Raising the voting age to 21"], no=["Voting at 18"]),
 ]
 
+C["noncitizen_local_voting"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "Should green card holders (legal permanent residents) be able to vote in local elections, like for school board?",
+    "scope": "Only citizens can vote in federal elections under every option.",
+}
 T["noncitizen_local_voting"] = [
     S("Legal permanent residents should vote in local elections like school board races.",
       yes=["Noncitizen voting in local elections"], no=["Bans on noncitizen local voting"]),

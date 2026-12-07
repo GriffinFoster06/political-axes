@@ -7,8 +7,8 @@ from statement_kit import S, trade, existing, write, write_clarity  # noqa: E402
 C, T = {}, {}
 
 C["church_state_tradeoff"] = {
-    "why": "'Separate' and 'support and reflect religion' had no examples.",
-    "scope": "Government at every level, in things like prayers before city council meetings, nativity scenes or the Ten Commandments on public property, “In God We Trust” on money, and public money for religious schools and charities.",
+    "why": "'Separate' and 'support and reflect religion' had no examples. Overhaul: plainer wording; the meaning is unchanged.",
+    "scope": "Government at every level. For example: prayers before city council meetings, nativity scenes or the Ten Commandments on public property, “In God We Trust” on money, and public money for religious schools and charities.",
 }
 T["church_state_tradeoff"] = trade(
     S("Keep religion and government strictly separate, even if public life has less room for religious expression.",

@@ -6,9 +6,13 @@ from statement_kit import S, existing, write, write_clarity  # noqa: E402
 
 C, T = {}, {}
 
+C["marijuana_law"] = {
+    "why": "Overhaul: since April 2026 federal law allows state-licensed medical marijuana, so 'federal law still bans it' now needs to say recreational use.",
+    "context": "About half the states allow adults to buy it legally. Federal law still bans recreational use.",
+}
 T["marijuana_law"] = [
     S("Marijuana should be legal to grow and sell to adults, regulated like alcohol.",
-      yes=["Licensed marijuana stores in every state", "Ending the federal ban"], no=["Fines or jail for adult use"]),
+      yes=["Licensed marijuana stores in every state", "Ending the federal ban on recreational use"], no=["Fines or jail for adult use"]),
     S("Adults should be able to have small amounts of marijuana, but not buy it in stores.",
       yes=["Legal possession and home growing"], no=["Commercial marijuana stores", "Penalties for small amounts"]),
     S("Marijuana should be legal only for medical use with a doctor's recommendation.",
@@ -99,10 +103,11 @@ T["adult_content"] = [
 ]
 
 C["aid_in_dying"] = {
-    "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example. Overhaul: count updated (Delaware, Illinois and New York passed laws in 2025-26).",
+    "why": "Ambiguity pass: 'a short waiting period' had no length, and 'strict safeguards' was defined only by example. Overhaul: count updated (Delaware, Illinois and New York passed laws in 2025-26); the bare 'No' now says it holds whatever the safeguards.",
     "options": {
         "0": "Yes, with one doctor's approval and a waiting period of about two weeks or less",
         "1": "Yes, with stricter safeguards: two doctors' approval and a longer wait",
+        "2": "No, not even with safeguards",
     },
     "context": "13 states and Washington, DC allow this.",
 }

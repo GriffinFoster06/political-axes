@@ -214,7 +214,15 @@
      "millionaire_tax"
     ]
    },
-   "testlet": "top_tax"
+   "testlet": "top_tax",
+   "facts": [
+    {
+     "claim": "Top federal individual income tax rate is 37%, made permanent by Public Law 119-21 (July 2025)",
+     "source": "IRS; Public Law 119-21",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "climate_action",

@@ -32,13 +32,15 @@ function shapeError(data) {
 }
 
 async function overLimit(ip) {
-  const store = getStore("ratelimit");
+  // Strong consistency: Netlify Blobs is eventually consistent by default (updates can take
+  // up to 60 seconds to reach every edge), which would let quick repeat saves slip through.
+  const store = getStore({ name: "ratelimit", consistency: "strong" });
   const hour = new Date().toISOString().slice(0, 13);
   const key = `${hour}/${await visitorKey(ip)}`;
   const n = Number((await store.get(key)) || 0) + 1;
   await store.set(key, String(n));
   // Clear out counters from earlier hours now and then (about 1 in 50 requests).
-  if (Math.random() < 0.02 && store.list) {
+  if (Math.random() < 0.02) {
     const { blobs } = await store.list();
     await Promise.all(blobs.filter((b) => b.key.slice(0, 13) < hour).map((b) => store.delete(b.key)));
   }

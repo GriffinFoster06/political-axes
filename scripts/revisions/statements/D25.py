@@ -9,14 +9,14 @@ T = {}  # statements
 
 # ---------- fairness and wealth ----------
 C["fair_small_gaps"] = {
-    "why": "'Small' and the means of keeping gaps small were undefined.",
-    "scope": "The richest 1% of US households own about 30% of all wealth; the bottom half own about 2.5%. Small gaps would take much higher taxes on large incomes, fortunes and inheritances, spent on everyone else.",
+    "why": "'Small' and the means of keeping gaps small were undefined. Overhaul: 2026 wealth shares.",
+    "scope": "The richest 1% of US households own about 32% of all wealth; the bottom half own about 2%. Small gaps would take much higher taxes on large incomes, fortunes and inheritances, spent on everyone else.",
 }
 T["fair_small_gaps"] = agree_item("fair_small_gaps",
     S("A fair society keeps wealth gaps small, using taxes and benefits to do it.",
       yes=["Much higher taxes on top incomes, large fortunes and big inheritances",
            "Spending that money on benefits and services for people with less",
-           "Treating today's gap (the top 1% owning about 30% of wealth) as unfair in itself"],
+           "Treating today's gap (the top 1% owning about 32% of wealth) as unfair in itself"],
       no=["Leaving the gap alone as long as people at the bottom are getting richer",
           "Cutting taxes on high earners or large estates"]),
     S("A fair society doesn't need small wealth gaps; how the money was gained matters more than the size of the gap.",

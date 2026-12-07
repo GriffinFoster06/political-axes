@@ -184,8 +184,8 @@ T["medicare_structure"] = [
 ]
 
 C["medicare_means_test"] = {
-    "why": "Didn't say how much more higher-income retirees pay today. Ambiguity pass: 'much more' and 'somewhat more' had no size.",
-    "scope": "Today single retirees with incomes over about $100,000 pay higher premiums for doctor visits, rising to about three times the standard premium at the top.",
+    "why": "Didn't say how much more higher-income retirees pay today. Ambiguity pass: 'much more' and 'somewhat more' had no size. Overhaul: 2026 threshold and top premium.",
+    "scope": "Today single retirees with incomes over $109,000 pay higher premiums for doctor visits, rising to more than three times the standard premium at the top.",
     "definitions": [
         {
             "term": "much more",
@@ -205,7 +205,7 @@ T["medicare_means_test"] = [
       yes=["Modestly higher premiums for high-income retirees"],
       no=["Much steeper premiums", "Equal premiums for all"]),
     S("Keep today's income-based Medicare premiums.",
-      yes=["Today's higher premiums above about $100,000"],
+      yes=["Today's higher premiums above $109,000"],
       no=["Raising or removing them"]),
     S("Everyone paid in and should pay the same for Medicare.",
       yes=["One Medicare premium for all retirees"],
@@ -270,6 +270,10 @@ T["school_vaccines"] = [
 ]
 T["vaccine_exemptions"] = existing("D03", "vaccine_exemptions")
 
+C["outbreak_gov_mandate"] = {
+    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "stem": "During a serious outbreak of a disease that spreads easily, should government require most workers to get vaccinated?",
+}
 T["outbreak_gov_mandate"] = [
     S("During a serious outbreak, government should require most workers to be vaccinated.",
       yes=["Vaccine mandates for most workers in a serious outbreak"],

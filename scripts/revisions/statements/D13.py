@@ -261,6 +261,9 @@ T["confederate_monuments"] = [
       no=["Removing or relocating them"]),
     S("Keep Confederate monuments as they are.",
       yes=["Leaving statues and names unchanged"],
+      no=["Removing, moving or adding context to them", "Putting back ones already removed"]),
+    S("Put back Confederate monuments that were removed, and keep the rest as they are.",
+      yes=["Reinstalling removed statues and restoring earlier names"],
       no=["Removing, moving or adding context to them"]),
 ]
 

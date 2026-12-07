@@ -82,9 +82,9 @@
    "high_pole": "no permit",
    "facts": [
     {
-     "claim": "29 states allow permitless concealed carry",
-     "source": "US Concealed Carry Association; state statutes (2026)",
-     "checked": "2026-10-12",
+     "claim": "29 states allow permitless concealed carry; none added since South Carolina in March 2024 (North Carolina's bill has not become law)",
+     "source": "US Concealed Carry Association list (2026); Bearing Arms (May 2026)",
+     "checked": "2026-12-06",
      "verify": false
     }
    ]

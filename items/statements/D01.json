@@ -586,7 +586,7 @@
   {
    "t": "Guarantee every household enough to stay above the poverty line.",
    "yes": [
-    "Cash and food aid topping up any household below about $32,000 a year for a family of four"
+    "Cash and food aid topping up any household below $33,000 a year for a family of four"
    ],
    "no": [
     "Leaving any household below the poverty line",
@@ -994,7 +994,7 @@
   {
    "t": "Poverty is mainly caused by people's own choices.",
    "means": [
-    "Choices like dropping out of school, not working or having children early explain most poverty among able adults"
+    "Choices like dropping out of school or having children young explain most poverty among able adults"
    ]
   },
   {

@@ -13,7 +13,7 @@
    "format": "position",
    "stem": "What should the law be on marijuana for adults 21 and older?",
    "scope": "Recreational use, not medical. Driving while impaired stays illegal under every option.",
-   "context": "About half the states allow adults to buy it legally. Federal law still bans it.",
+   "context": "About half the states allow adults to buy it legally. Federal law still bans recreational use.",
    "options": [
     "Legal to grow and sell, regulated like alcohol",
     "Legal to have small amounts, but not sold in stores",
@@ -24,11 +24,16 @@
    "high_pole": "stricter",
    "facts": [
     {
-     "claim": "24 states plus DC have legalized adult use (as of March 2026); marijuana remains Schedule I federally (2024 proposal to move to Schedule III not finalized as of March 2026)",
-     "source": "Congressional Research Service IF12270 (updated March 10, 2026)",
-     "checked": "2026-10-12",
-     "verify": false,
-     "note": "Re-check federal scheduling before release."
+     "claim": "24 states plus DC allow adult recreational use; no state was added in the November 2026 elections",
+     "source": "Ballotpedia; Ohio State Moritz College of Law Drug Enforcement and Policy Center (2026)",
+     "checked": "2026-12-06",
+     "verify": false
+    },
+    {
+     "claim": "Since April 2026, FDA-approved and state-licensed medical marijuana is in Schedule III; recreational marijuana remains in Schedule I while a broader rescheduling is considered",
+     "source": "DOJ/DEA final rule, 91 Fed. Reg. 22714 (Apr. 28, 2026)",
+     "checked": "2026-12-06",
+     "verify": false
     }
    ]
   },
@@ -168,7 +173,7 @@
    "options": [
     "Yes, with one doctor's approval and a waiting period of about two weeks or less",
     "Yes, with stricter safeguards: two doctors' approval and a longer wait",
-    "No"
+    "No, not even with safeguards"
    ],
    "high_pole": "no",
    "followup": "aid_in_dying_cases",

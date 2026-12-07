@@ -45,7 +45,21 @@
     "No; require an in-person visit with a doctor",
     "No; abortion pills should not be available at all"
    ],
-   "high_pole": "not available"
+   "high_pole": "not available",
+   "facts": [
+    {
+     "claim": "FDA label approves mifepristone with misoprostol through 70 days (10 weeks) of pregnancy",
+     "source": "Mifeprex prescribing information (FDA, 2023)",
+     "checked": "2026-12-06",
+     "verify": false
+    },
+    {
+     "claim": "Telehealth prescribing and mail dispensing remain allowed under FDA's 2023 rules; the Supreme Court stayed a Fifth Circuit order reinstating in-person dispensing on May 14, 2026, and an FDA review is under way",
+     "source": "Louisiana v. FDA; KFF (May 2026); UCLA Center on Reproductive Health mifepristone tracker (Aug. 2026)",
+     "checked": "2026-12-06",
+     "verify": false
+    }
+   ]
   },
   {
    "id": "abortion_shield_laws",

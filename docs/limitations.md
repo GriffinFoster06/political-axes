@@ -1,7 +1,72 @@
-# Known limitations (v0.2: GSS model + ANES 2024 bifactor model)
+# Known limitations
 
 Honest list, kept current. Every item here should either get fixed or stay
-visible on the results page.
+visible on the results page. The first part is about the quiz the site runs;
+the second is about the national survey models (v0.2: GSS model + ANES 2024
+bifactor model), which the site doesn't use.
+
+# Part 1: The quiz on the site (as of 2026-12-07)
+
+## How it scores
+
+- **Keys are set by hand, not estimated.** Which axes each question counts
+  toward, and in which direction, is a judgment written in
+  `items/keying.txt`. No real answers have tested it. The politician
+  simulation and the roll-call check (below) can catch keys that turn known
+  positions into wrong scores, but not keys that are merely weak.
+- **Every answer step counts the same.** An answer ladder is scored as evenly
+  spaced points from −1 to +1. Real people may treat the step from "keep
+  today's law" to "small change" as bigger or smaller than the next step.
+  Estimating step sizes needs real answers.
+- **Questions count equally.** A question that tells left from right well and
+  one that barely does get the same weight. Follow-up cases count half.
+- **The ranges aren't calibrated.** The shaded band is a rough 80% range from
+  the number of answers and how much they agree, pulled toward a typical
+  spread when there are few answers. Without retest data it can't be checked.
+- **Axes are hypotheses.** The 31 axes come from the question-bank plan and
+  the national survey models, not from factor analysis of quiz answers. Some
+  may merge once real answers exist (for example Trust in
+  government and Trust in experts and media).
+
+## How it's checked
+
+- **The simulation checks consistency, not validity.** The 135 simulated
+  politicians answer from their public records, coded by the same person who
+  wrote the questions. Good agreement shows the keys turn those records into
+  the expected scores; it doesn't show how ordinary people read the questions.
+- **The roll-call check has its own blind spots.** DW-NOMINATE rates some
+  members who vote no from the far left or the libertarian right as moderate
+  or extreme for reasons unrelated to their views. Of the 79 members compared,
+  a few centrist Democrats sit further left in their votes than in the quiz;
+  they are flagged, not adjusted.
+- **No think-aloud interviews yet.** The ambiguity pass checked every
+  question for one meaning, but only real readers can confirm two people read
+  a question the same way (`review/README.md`).
+
+## Wording and facts
+
+- **Reading level.** 96 questions read above grade 8 on the Flesch–Kincaid
+  formula, mostly at grades 9–10, because policy words like "government",
+  "federal" and "immigration" count as hard words. The hardest were rewritten
+  in December 2026; the rest are listed in `reports/item_audit.md`.
+- **Facts date.** Every stated fact is sourced and dated (last full check
+  2026-12-06). Numbers like federal spending, wealth shares, visa counts and
+  state-law counts change every year and need re-checking; the validator
+  warns when a fact record is missing.
+- **Answer wording is sometimes uneven in length.** 56 questions have one
+  side's answers noticeably longer, almost always because those answers carry
+  conditions the other side doesn't need. Each has a recorded decision in
+  `items/audit_decisions.json`.
+
+## Comparison groups
+
+- **Most groups are placed by hand.** 19 of 84 groups are placed by having
+  their leading politicians answer the whole quiz; the rest (voter types,
+  earlier presidents, historical groups, ideologies, parties abroad and six
+  of today's factions) are placed by hand on each axis from documented
+  positions, and compared only on the axes they took positions on.
+
+# Part 2: The national survey models
 
 ## What the current model is
 

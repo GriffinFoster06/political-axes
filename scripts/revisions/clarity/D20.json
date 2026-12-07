@@ -23,5 +23,10 @@
    "0": "Yes, 18 years or less",
    "1": "Yes, but longer than 18 years"
   }
+ },
+ "noncitizen_local_voting": {
+  "why": "Overhaul: plainer wording; the meaning is unchanged.",
+  "stem": "Should green card holders (legal permanent residents) be able to vote in local elections, like for school board?",
+  "scope": "Only citizens can vote in federal elections under every option."
  }
 }

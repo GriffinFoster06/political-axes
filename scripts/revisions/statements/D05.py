@@ -203,8 +203,8 @@ T["env_jobs_tradeoff"] = trade(
       means=["You'd judge each rule by how much protection it buys and how many jobs it costs"]))
 
 C["permitting_tradeoff"] = {
-    "why": "'Thorough review' and 'harms' were undefined.",
-    "scope": "Projects of any kind of energy. Reviews study effects on wildlife, water, air and nearby residents, and today can take 4 years or more for major projects.",
+    "why": "'Thorough review' and 'harms' were undefined. Overhaul: current review times (median about 2.4 years, many far longer), replacing an older average.",
+    "scope": "Projects of any kind of energy. Reviews study effects on wildlife, water, air and nearby residents. Full reviews recently took a median of about 2½ years, and many take far longer.",
 }
 T["permitting_tradeoff"] = trade(
     S("Keep thorough environmental reviews, even if pipelines, power lines and solar farms take many years.",
@@ -269,9 +269,12 @@ T["climate_belief"] = [
 ]
 
 C["environmental_justice"] = {
-    "why": "Overhaul: plainer wording; the meaning is unchanged.",
+    "why": "Overhaul: plainer wording. Option 2 ('No special priority') didn't say how cleanup would be ranked, so it read the same as option 1; it now says.",
     "stem": "Should federal pollution cleanup give extra weight to low-income and minority neighborhoods?",
     "scope": "Cleanup money and enforcement of pollution rules.",
+    "options": {
+        "2": "No set priority for any kind of area; judge each project on its cost and health benefit",
+    },
 }
 T["environmental_justice"] = [
     S("Pollution cleanup should set aside a share of money for low-income and minority neighborhoods.",
@@ -280,9 +283,9 @@ T["environmental_justice"] = [
     S("Pollution cleanup should go to the most polluted areas, whoever lives there.",
       yes=["Ranking cleanup by how polluted a place is"],
       no=["Set-asides by income or race"]),
-    S("No special priority for any neighborhood in pollution cleanup.",
-      yes=["Treating all areas alike"],
-      no=["Priority by pollution level or by who lives there"]),
+    S("Pollution cleanup should set no priority for any kind of area, and judge each project on its cost and health benefit.",
+      yes=["Funding the projects with the most health benefit for the money"],
+      no=["Set-asides by income or race", "Ranking areas by pollution level alone"]),
 ]
 
 T["adaptation_tradeoff"] = trade(
